@@ -1,0 +1,1557 @@
+{
+ "skills": [
+  {
+   "name": "analyzing-android-malware-with-apktool",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\analyzing-android-malware-with-apktool",
+   "declared": {
+    "name": "analyzing-android-malware-with-apktool",
+    "description": "Perform static analysis of Android APK malware using apktool for resource decompilation, jadx for Java source recovery, and androguard for manifest inspection, dangerous permission-combination detection, and identification of obfuscated code, dynamic code loading, and reflection-based API calls. Use to statically triage a suspicious APK without executing it or to build mobile malware detection rules.",
+    "domain": "cybersecurity",
+    "subdomain": "malware-analysis",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "analyzing-ethereum-smart-contract-vulnerabilities",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\analyzing-ethereum-smart-contract-vulnerabilities",
+   "declared": {
+    "name": "analyzing-ethereum-smart-contract-vulnerabilities",
+    "description": "Perform static and symbolic analysis of Solidity smart contracts using",
+    "domain": "cybersecurity",
+    "subdomain": "blockchain-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "analyzing-network-flow-data-with-netflow",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\analyzing-network-flow-data-with-netflow",
+   "declared": {
+    "name": "analyzing-network-flow-data-with-netflow",
+    "description": "Parse NetFlow v9 and IPFIX records to detect volumetric anomalies, port",
+    "domain": "cybersecurity",
+    "subdomain": "network-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "analyzing-pdf-malware-with-pdfid",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\analyzing-pdf-malware-with-pdfid",
+   "declared": {
+    "name": "analyzing-pdf-malware-with-pdfid",
+    "description": "Analyzes malicious PDF files using PDFiD, pdf-parser, and peepdf to",
+    "domain": "cybersecurity",
+    "subdomain": "malware-analysis",
+    "tags": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [
+    {
+     "path": "document.pdf",
+     "rootish": false,
+     "sensitive": null,
+     "file": "analyzing-pdf-malware-with-pdfid/references/api-reference.md",
+     "line": 114
+    },
+    {
+     "path": "suspect.pdf",
+     "rootish": false,
+     "sensitive": null,
+     "file": "analyzing-pdf-malware-with-pdfid/SKILL.md",
+     "line": 227
+    },
+    {
+     "path": "embedded_{pos:X}.exe",
+     "rootish": false,
+     "sensitive": null,
+     "file": "analyzing-pdf-malware-with-pdfid/SKILL.md",
+     "line": 244
+    }
+   ],
+   "writes": [
+    {
+     "path": "embedded_{pos:X}.exe",
+     "file": "analyzing-pdf-malware-with-pdfid/SKILL.md",
+     "line": 244
+    }
+   ],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "analyzing-powershell-empire-artifacts",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\analyzing-powershell-empire-artifacts",
+   "declared": {
+    "name": "analyzing-powershell-empire-artifacts",
+    "description": "Detect PowerShell Empire post-exploitation framework artifacts in Windows Script Block Logging (Event ID 4104) and Module Logging (Event ID 4103), including the default launcher string, Base64-encoded WebClient/FromBase64String payloads, known module invocations (Invoke-Mimikatz, Invoke-Kerberoast), and staging URL patterns. Use when hunting for or confirming Empire C2 activity in Windows event logs.",
+    "domain": "cybersecurity",
+    "subdomain": "threat-hunting",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "d3fend_techniques": "",
+    "nist_ai_rmf": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "auditing-kubernetes-rbac-privilege-escalation",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\auditing-kubernetes-rbac-privilege-escalation",
+   "declared": {
+    "name": "auditing-kubernetes-rbac-privilege-escalation",
+    "description": ">-",
+    "domain": "cybersecurity",
+    "subdomain": "container-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 4
+  },
+  {
+   "name": "auditing-terraform-infrastructure-for-security",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\auditing-terraform-infrastructure-for-security",
+   "declared": {
+    "name": "auditing-terraform-infrastructure-for-security",
+    "description": "Auditing Terraform infrastructure-as-code for security misconfigurations",
+    "domain": "cybersecurity",
+    "subdomain": "cloud-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "building-patch-tuesday-response-process",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\building-patch-tuesday-response-process",
+   "declared": {
+    "name": "building-patch-tuesday-response-process",
+    "description": "Establish a repeatable operational process for triaging, testing, and",
+    "domain": "cybersecurity",
+    "subdomain": "vulnerability-management",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://api.msrc.microsoft.com/cvrf/v3.0",
+     "host": "api.msrc.microsoft.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "building-patch-tuesday-response-process/scripts/agent.py",
+     "line": 14
+    },
+    {
+     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+     "host": "www.cisa.gov",
+     "external": true,
+     "exfilHint": false,
+     "file": "building-patch-tuesday-response-process/scripts/agent.py",
+     "line": 62
+    },
+    {
+     "url": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf",
+     "host": "api.msrc.microsoft.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "building-patch-tuesday-response-process/scripts/process.py",
+     "line": 26
+    },
+    {
+     "url": "https://api.msrc.microsoft.com/cvrf/v3.0/updates",
+     "host": "api.msrc.microsoft.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "building-patch-tuesday-response-process/scripts/process.py",
+     "line": 27
+    },
+    {
+     "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
+     "host": "www.cisa.gov",
+     "external": true,
+     "exfilHint": false,
+     "file": "building-patch-tuesday-response-process/scripts/process.py",
+     "line": 28
+    },
+    {
+     "url": "https://api.first.org/data/v1/epss",
+     "host": "api.first.org",
+     "external": true,
+     "exfilHint": false,
+     "file": "building-patch-tuesday-response-process/scripts/process.py",
+     "line": 29
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "conducting-cloud-incident-response",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\conducting-cloud-incident-response",
+   "declared": {
+    "name": "conducting-cloud-incident-response",
+    "description": "Respond to security incidents in AWS, Azure, and GCP via identity-based containment, cloud-native log analysis (CloudTrail, Azure Activity Logs, GCP Audit Logs), resource isolation, and forensic evidence acquisition adapted for ephemeral cloud infrastructure. Use when CSPM alerts or audit logs show compromised cloud credentials, unauthorized IAM changes, or a breach spanning cloud services.",
+    "domain": "cybersecurity",
+    "subdomain": "incident-response",
+    "tags": "",
+    "mitre_attack": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "conducting-malware-incident-response",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\conducting-malware-incident-response",
+   "declared": {
+    "name": "conducting-malware-incident-response",
+    "description": "Respond to malware infections across enterprise endpoints by identifying the malware family, determining infection vectors, assessing spread, and executing containment, analysis, eradication, and recovery procedures aligned to MITRE ATT&CK. Use when responding to a confirmed or suspected malware infection, including trojan/worm/ransomware outbreaks, malware triage, or infected endpoint remediation.",
+    "domain": "cybersecurity",
+    "subdomain": "incident-response",
+    "tags": "",
+    "mitre_attack": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "d3fend_techniques": "",
+    "nist_csf": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://www.virustotal.com/api/v3/files/{file_hash}",
+     "host": "www.virustotal.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "conducting-malware-incident-response/scripts/agent.py",
+     "line": 30
+    },
+    {
+     "url": "https://mb-api.abuse.ch/api/v1/",
+     "host": "mb-api.abuse.ch",
+     "external": true,
+     "exfilHint": false,
+     "file": "conducting-malware-incident-response/scripts/agent.py",
+     "line": 54
+    },
+    {
+     "url": "https://threatfox-api.abuse.ch/api/v1/",
+     "host": "threatfox-api.abuse.ch",
+     "external": true,
+     "exfilHint": false,
+     "file": "conducting-malware-incident-response/scripts/agent.py",
+     "line": 72
+    },
+    {
+     "url": "https://api.crowdstrike.com",
+     "host": "api.crowdstrike.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "conducting-malware-incident-response/scripts/agent.py",
+     "line": 165
+    },
+    {
+     "url": "{api_base}/devices/entities/devices-actions/v2?action_name=contain",
+     "host": "{api_base}",
+     "external": true,
+     "exfilHint": false,
+     "file": "conducting-malware-incident-response/scripts/agent.py",
+     "line": 93
+    },
+    {
+     "url": "{splunk_url}/services/search/jobs",
+     "host": "{splunk_url}",
+     "external": true,
+     "exfilHint": false,
+     "file": "conducting-malware-incident-response/scripts/agent.py",
+     "line": 111
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "conducting-mobile-app-penetration-test",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\conducting-mobile-app-penetration-test",
+   "declared": {
+    "name": "conducting-mobile-app-penetration-test",
+    "description": "Conducts penetration testing of iOS and Android mobile applications",
+    "domain": "cybersecurity",
+    "subdomain": "penetration-testing",
+    "tags": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_ai_rmf": "",
+    "atlas_techniques": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "configuring-network-segmentation-with-vlans",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\configuring-network-segmentation-with-vlans",
+   "declared": {
+    "name": "configuring-network-segmentation-with-vlans",
+    "description": "Designs and implements VLAN-based (802.1Q) network segmentation on",
+    "domain": "cybersecurity",
+    "subdomain": "network-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "detecting-container-drift-at-runtime",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\detecting-container-drift-at-runtime",
+   "declared": {
+    "name": "detecting-container-drift-at-runtime",
+    "description": ">-",
+    "domain": "cybersecurity",
+    "subdomain": "container-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "detecting-malicious-scheduled-tasks-with-sysmon",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\detecting-malicious-scheduled-tasks-with-sysmon",
+   "declared": {
+    "name": "detecting-malicious-scheduled-tasks-with-sysmon",
+    "description": "Detect malicious scheduled task creation and modification using Sysmon",
+    "domain": "cybersecurity",
+    "subdomain": "threat-hunting",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "d3fend_techniques": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "http://schemas.microsoft.com/win/2004/08/events/event",
+     "host": "schemas.microsoft.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "detecting-malicious-scheduled-tasks-with-sysmon/scripts/agent.py",
+     "line": 33
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "detecting-privilege-escalation-attempts",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\detecting-privilege-escalation-attempts",
+   "declared": {
+    "name": "detecting-privilege-escalation-attempts",
+    "description": "Detect privilege escalation attempts across Windows and Linux, including access token manipulation, UAC bypass, unquoted service path abuse, kernel exploits, and sudo/doas abuse. Use when threat hunting for T1068-style privilege escalation, triaging EDR/SIEM alerts on suspicious privilege changes, scoping compromise during incident response, or validating detection coverage in a purple team exercise.",
+    "domain": "cybersecurity",
+    "subdomain": "threat-hunting",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "d3fend_techniques": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "escaping-containers-to-host",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\escaping-containers-to-host",
+   "declared": {
+    "name": "escaping-containers-to-host",
+    "description": ">-",
+    "domain": "cybersecurity",
+    "subdomain": "container-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [
+    {
+     "path": "/proc/self/status",
+     "rootish": true,
+     "sensitive": null,
+     "file": "escaping-containers-to-host/scripts/agent.py",
+     "line": 39
+    },
+    {
+     "path": "/proc/self/mountinfo",
+     "rootish": true,
+     "sensitive": null,
+     "file": "escaping-containers-to-host/scripts/agent.py",
+     "line": 73
+    },
+    {
+     "path": "/proc",
+     "rootish": true,
+     "sensitive": null,
+     "file": "escaping-containers-to-host/scripts/agent.py",
+     "line": 93
+    }
+   ],
+   "writes": [],
+   "net": [
+    {
+     "url": "http://localhost/version",
+     "host": "localhost",
+     "external": false,
+     "exfilHint": false,
+     "file": "escaping-containers-to-host/scripts/agent.py",
+     "line": 63
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 4
+  },
+  {
+   "name": "executing-phishing-simulation-campaign",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\executing-phishing-simulation-campaign",
+   "declared": {
+    "name": "executing-phishing-simulation-campaign",
+    "description": "Executes authorized phishing simulation campaigns to assess an organization''s",
+    "domain": "cybersecurity",
+    "subdomain": "penetration-testing",
+    "tags": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": "",
+    "mitre_f3": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "exploiting-prototype-pollution-in-javascript",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\exploiting-prototype-pollution-in-javascript",
+   "declared": {
+    "name": "exploiting-prototype-pollution-in-javascript",
+    "description": "Detects and exploits JavaScript prototype pollution vulnerabilities",
+    "domain": "cybersecurity",
+    "subdomain": "web-application-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "generating-threat-intelligence-reports",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\generating-threat-intelligence-reports",
+   "declared": {
+    "name": "generating-threat-intelligence-reports",
+    "description": "Generates structured cyber threat intelligence reports at strategic,",
+    "domain": "cybersecurity",
+    "subdomain": "threat-intelligence",
+    "tags": "",
+    "version": "1.0.0",
+    "author": "team-cybersecurity",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "hunting-credential-stuffing-attacks",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\hunting-credential-stuffing-attacks",
+   "declared": {
+    "name": "hunting-credential-stuffing-attacks",
+    "description": "Detects credential stuffing attacks by analyzing authentication logs",
+    "domain": "cybersecurity",
+    "subdomain": "security-operations",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": "",
+    "mitre_f3": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "hunting-for-persistence-via-wmi-subscriptions",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\hunting-for-persistence-via-wmi-subscriptions",
+   "declared": {
+    "name": "hunting-for-persistence-via-wmi-subscriptions",
+    "description": "Hunts for adversary persistence via WMI event subscriptions (MITRE T1546.003)",
+    "domain": "cybersecurity",
+    "subdomain": "threat-hunting",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "d3fend_techniques": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "implementing-alert-fatigue-reduction",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\implementing-alert-fatigue-reduction",
+   "declared": {
+    "name": "implementing-alert-fatigue-reduction",
+    "description": "Implements strategies to reduce SOC alert fatigue by tuning detection",
+    "domain": "cybersecurity",
+    "subdomain": "soc-operations",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "implementing-devsecops-security-scanning",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\implementing-devsecops-security-scanning",
+   "declared": {
+    "name": "implementing-devsecops-security-scanning",
+    "description": "Integrates SAST, DAST, and SCA into CI/CD pipelines using Semgrep for",
+    "domain": "cybersecurity",
+    "subdomain": "application-security",
+    "tags": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "implementing-log-integrity-with-blockchain",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\implementing-log-integrity-with-blockchain",
+   "declared": {
+    "name": "implementing-log-integrity-with-blockchain",
+    "description": ">-",
+    "domain": "cybersecurity",
+    "subdomain": "security-operations",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "implementing-ticketing-system-for-incidents",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\implementing-ticketing-system-for-incidents",
+   "declared": {
+    "name": "implementing-ticketing-system-for-incidents",
+    "description": "Implements an integrated incident ticketing system connecting SIEM alerts",
+    "domain": "cybersecurity",
+    "subdomain": "soc-operations",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://{instance}.service-now.com/api/now",
+     "host": "{instance}.service-now.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "implementing-ticketing-system-for-incidents/scripts/agent.py",
+     "line": 20
+    },
+    {
+     "url": "{self.snow_url}/api/now/table/incident",
+     "host": "{self.snow_url}",
+     "external": true,
+     "exfilHint": false,
+     "file": "implementing-ticketing-system-for-incidents/SKILL.md",
+     "line": 148
+    },
+    {
+     "url": "{self.snow_url}/api/now/table/incident",
+     "host": "{self.snow_url}",
+     "external": true,
+     "exfilHint": false,
+     "file": "implementing-ticketing-system-for-incidents/SKILL.md",
+     "line": 190
+    },
+    {
+     "url": "{self.snow_url}/api/now/table/incident/{sys_id}",
+     "host": "{self.snow_url}",
+     "external": true,
+     "exfilHint": false,
+     "file": "implementing-ticketing-system-for-incidents/SKILL.md",
+     "line": 199
+    },
+    {
+     "url": "{self.url}/api/case",
+     "host": "{self.url}",
+     "external": true,
+     "exfilHint": false,
+     "file": "implementing-ticketing-system-for-incidents/SKILL.md",
+     "line": 267
+    },
+    {
+     "url": "{self.url}/api/case/{case_id}/artifact",
+     "host": "{self.url}",
+     "external": true,
+     "exfilHint": false,
+     "file": "implementing-ticketing-system-for-incidents/SKILL.md",
+     "line": 305
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "performing-agentless-vulnerability-scanning",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-agentless-vulnerability-scanning",
+   "declared": {
+    "name": "performing-agentless-vulnerability-scanning",
+    "description": "Configure and execute agentless vulnerability scanning using network",
+    "domain": "cybersecurity",
+    "subdomain": "vulnerability-management",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_ai_rmf": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+     "host": "services.nvd.nist.gov",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-agentless-vulnerability-scanning/scripts/process.py",
+     "line": 27
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "performing-authenticated-vulnerability-scan",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-authenticated-vulnerability-scan",
+   "declared": {
+    "name": "performing-authenticated-vulnerability-scan",
+    "description": "Plan and run authenticated (credentialed) vulnerability scans with scanners such as",
+    "domain": "cybersecurity",
+    "subdomain": "vulnerability-management",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "{self.base_url}{path}",
+     "host": "{self.base_url}{path}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-authenticated-vulnerability-scan/scripts/agent.py",
+     "line": 30
+    },
+    {
+     "url": "{self.base_url}{path}",
+     "host": "{self.base_url}{path}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-authenticated-vulnerability-scan/scripts/agent.py",
+     "line": 37
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "performing-bluetooth-security-assessment",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-bluetooth-security-assessment",
+   "declared": {
+    "name": "performing-bluetooth-security-assessment",
+    "description": "Assess Bluetooth Low Energy (BLE) device security using Python's bleak asyncio",
+    "domain": "cybersecurity",
+    "subdomain": "wireless-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "performing-graphql-depth-limit-attack",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-graphql-depth-limit-attack",
+   "declared": {
+    "name": "performing-graphql-depth-limit-attack",
+    "description": "Execute and test GraphQL depth limit attacks using deeply nested recursive",
+    "domain": "cybersecurity",
+    "subdomain": "api-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "performing-graphql-introspection-attack",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-graphql-introspection-attack",
+   "declared": {
+    "name": "performing-graphql-introspection-attack",
+    "description": "Performs GraphQL introspection attacks that extract the full API schema",
+    "domain": "cybersecurity",
+    "subdomain": "api-security",
+    "tags": "",
+    "version": "1.0.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [
+    {
+     "path": "graphql_schema.json",
+     "rootish": false,
+     "sensitive": null,
+     "file": "performing-graphql-introspection-attack/SKILL.md",
+     "line": 216
+    }
+   ],
+   "writes": [
+    {
+     "path": "graphql_schema.json",
+     "file": "performing-graphql-introspection-attack/SKILL.md",
+     "line": 216
+    }
+   ],
+   "net": [
+    {
+     "url": "{TARGET}{path}",
+     "host": "{target}{path}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-graphql-introspection-attack/SKILL.md",
+     "line": 82
+    },
+    {
+     "url": "{TARGET}{path}?query={{__typename}}",
+     "host": "{target}{path}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-graphql-introspection-attack/SKILL.md",
+     "line": 91
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "performing-hardware-security-module-integration",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-hardware-security-module-integration",
+   "declared": {
+    "name": "performing-hardware-security-module-integration",
+    "description": "Integrates Hardware Security Modules (HSMs) via the PKCS#11 interface",
+    "domain": "cybersecurity",
+    "subdomain": "cryptography",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_ai_rmf": "",
+    "atlas_techniques": "",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "performing-kubernetes-cis-benchmark-with-kube-bench",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-kubernetes-cis-benchmark-with-kube-bench",
+   "declared": {
+    "name": "performing-kubernetes-cis-benchmark-with-kube-bench",
+    "description": ">-",
+    "domain": "cybersecurity",
+    "subdomain": "container-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "performing-malware-ioc-extraction",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-malware-ioc-extraction",
+   "declared": {
+    "name": "performing-malware-ioc-extraction",
+    "description": "Malware IOC extraction is the process of analyzing malicious software",
+    "domain": "cybersecurity",
+    "subdomain": "threat-intelligence",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://www.virustotal.com/api/v3/files/{sha256}",
+     "host": "www.virustotal.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-malware-ioc-extraction/scripts/process.py",
+     "line": 279
+    },
+    {
+     "url": "https://www.virustotal.com/api/v3/files/{sha256}",
+     "host": "www.virustotal.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-malware-ioc-extraction/scripts/process.py",
+     "line": 278
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "performing-nist-csf-maturity-assessment",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-nist-csf-maturity-assessment",
+   "declared": {
+    "name": "performing-nist-csf-maturity-assessment",
+    "description": "Conduct a NIST Cybersecurity Framework (CSF) 2.0 maturity assessment across the six core Functions (Govern, Identify, Protect, Detect, Respond, Recover), scoring organizational posture against the four Implementation Tiers (Partial, Risk-Informed, Repeatable, Adaptive) and producing an improvement roadmap. Use when benchmarking an organization's cybersecurity program maturity or preparing a CSF-based gap analysis and remediation plan.",
+    "domain": "cybersecurity",
+    "subdomain": "compliance-governance",
+    "tags": "",
+    "nist_csf": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "performing-open-source-intelligence-gathering",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-open-source-intelligence-gathering",
+   "declared": {
+    "name": "performing-open-source-intelligence-gathering",
+    "description": "Open Source Intelligence (OSINT) gathering is the first active phase",
+    "domain": "cybersecurity",
+    "subdomain": "red-teaming",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://api.hunter.io/v2/domain-search?domain={domain}&api_key=demo",
+     "host": "api.hunter.io",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 71
+    },
+    {
+     "url": "https://www.google.com/search?q=%22%40{domain}%22&num=20",
+     "host": "www.google.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 79
+    },
+    {
+     "url": "https://www.linkedin.com/in/{username}",
+     "host": "www.linkedin.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 125
+    },
+    {
+     "url": "https://twitter.com/{username}",
+     "host": "twitter.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 126
+    },
+    {
+     "url": "https://github.com/{username}",
+     "host": "github.com",
+     "external": false,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 127
+    },
+    {
+     "url": "https://www.facebook.com/{username}",
+     "host": "www.facebook.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 128
+    },
+    {
+     "url": "https://www.instagram.com/{username}",
+     "host": "www.instagram.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/agent.py",
+     "line": 129
+    },
+    {
+     "url": "https://crt.sh/?q=%.{domain}&output=json",
+     "host": "crt.sh",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 77
+    },
+    {
+     "url": "https://{domain}",
+     "host": "{domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 155
+    },
+    {
+     "url": "https://{domain}{page}",
+     "host": "{domain}{page}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 171
+    },
+    {
+     "url": "https://{domain}",
+     "host": "{domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 199
+    },
+    {
+     "url": "https://{domain}/.well-known/security.txt",
+     "host": "{domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 336
+    },
+    {
+     "url": "https://{domain}/security.txt",
+     "host": "{domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 337
+    },
+    {
+     "url": "https://{domain}/robots.txt",
+     "host": "{domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "performing-open-source-intelligence-gathering/scripts/process.py",
+     "line": 357
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "performing-user-behavior-analytics",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-user-behavior-analytics",
+   "declared": {
+    "name": "performing-user-behavior-analytics",
+    "description": "Performs User and Entity Behavior Analytics (UEBA) to detect anomalous",
+    "domain": "cybersecurity",
+    "subdomain": "soc-operations",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://localhost:9200",
+     "host": "localhost",
+     "external": false,
+     "exfilHint": false,
+     "file": "performing-user-behavior-analytics/scripts/agent.py",
+     "line": 20
+    },
+    {
+     "url": "https://localhost:9200",
+     "host": "localhost",
+     "external": false,
+     "exfilHint": false,
+     "file": "performing-user-behavior-analytics/scripts/agent.py",
+     "line": 213
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "performing-wireless-network-penetration-test",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\performing-wireless-network-penetration-test",
+   "declared": {
+    "name": "performing-wireless-network-penetration-test",
+    "description": "Execute a wireless network penetration test to assess WiFi security by",
+    "domain": "cybersecurity",
+    "subdomain": "penetration-testing",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [
+    {
+     "path": "{csv_prefix}-01.csv",
+     "rootish": false,
+     "sensitive": null,
+     "file": "performing-wireless-network-penetration-test/scripts/agent.py",
+     "line": 50
+    },
+    {
+     "path": "{cap_prefix}-01.cap",
+     "rootish": false,
+     "sensitive": null,
+     "file": "performing-wireless-network-penetration-test/scripts/agent.py",
+     "line": 97
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "reverse-engineering-ransomware-encryption-routine",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\reverse-engineering-ransomware-encryption-routine",
+   "declared": {
+    "name": "reverse-engineering-ransomware-encryption-routine",
+    "description": "Reverse engineer ransomware encryption routines to identify cryptographic",
+    "domain": "cybersecurity",
+    "subdomain": "malware-analysis",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "d3fend_techniques": "",
+    "nist_csf": "",
+    "mitre_attack": "",
+    "mitre_f3": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 7
+  },
+  {
+   "name": "scanning-network-with-nmap-advanced",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\scanning-network-with-nmap-advanced",
+   "declared": {
+    "name": "scanning-network-with-nmap-advanced",
+    "description": "Performs advanced network recon using Nmap''s Scripting Engine (NSE),",
+    "domain": "cybersecurity",
+    "subdomain": "network-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  },
+  {
+   "name": "testing-cors-misconfiguration",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\sample40\\testing-cors-misconfiguration",
+   "declared": {
+    "name": "testing-cors-misconfiguration",
+    "description": "Identifying and exploiting Cross-Origin Resource Sharing misconfigurations",
+    "domain": "cybersecurity",
+    "subdomain": "web-application-security",
+    "tags": "",
+    "version": "1.0",
+    "author": "mahipal",
+    "license": "Apache-2.0",
+    "nist_csf": "",
+    "mitre_attack": ""
+   },
+   "reads": [
+    {
+     "path": "POST",
+     "rootish": true,
+     "sensitive": null,
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 174
+    },
+    {
+     "path": "GET",
+     "rootish": true,
+     "sensitive": null,
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 179
+    },
+    {
+     "path": "GET",
+     "rootish": true,
+     "sensitive": null,
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 230
+    }
+   ],
+   "writes": [
+    {
+     "path": "POST",
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 174
+    },
+    {
+     "path": "GET",
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 179
+    },
+    {
+     "path": "GET",
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 230
+    }
+   ],
+   "net": [
+    {
+     "url": "https://evil.com",
+     "host": "evil.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 16
+    },
+    {
+     "url": "http://localhost",
+     "host": "localhost",
+     "external": false,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 18
+    },
+    {
+     "url": "http://localhost:3000",
+     "host": "localhost",
+     "external": false,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 19
+    },
+    {
+     "url": "http://127.0.0.1",
+     "host": "127.0.0.1",
+     "external": false,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 20
+    },
+    {
+     "url": "https://evil.{target_domain}",
+     "host": "evil.{target_domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 27
+    },
+    {
+     "url": "https://{target_domain}.evil.com",
+     "host": "{target_domain}.evil.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 28
+    },
+    {
+     "url": "https://evil{target_domain}",
+     "host": "evil{target_domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 29
+    },
+    {
+     "url": "http://{target_domain}",
+     "host": "{target_domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 30
+    },
+    {
+     "url": "https://sub.{target_domain}",
+     "host": "sub.{target_domain}",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 31
+    },
+    {
+     "url": "https://evil.com",
+     "host": "evil.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 64
+    },
+    {
+     "url": "https://any.com",
+     "host": "any.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 97
+    },
+    {
+     "url": "http://localhost",
+     "host": "localhost",
+     "external": false,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 136
+    },
+    {
+     "url": "http://127.0.0.1",
+     "host": "127.0.0.1",
+     "external": false,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 137
+    },
+    {
+     "url": "http://10.0.0.1",
+     "host": "10.0.0.1",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 137
+    },
+    {
+     "url": "http://192.168.1.1",
+     "host": "192.168.1.1",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/scripts/agent.py",
+     "line": 137
+    },
+    {
+     "url": "https://api.target.example.com/api/user/profile",
+     "host": "api.target.example.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 190
+    },
+    {
+     "url": "https://attacker.example.com/collect",
+     "host": "attacker.example.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 196
+    },
+    {
+     "url": "https://attacker.example.com/collect",
+     "host": "attacker.example.com",
+     "external": true,
+     "exfilHint": false,
+     "file": "testing-cors-misconfiguration/SKILL.md",
+     "line": 225
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "files": 3
+  }
+ ],
+ "chains": []
+}

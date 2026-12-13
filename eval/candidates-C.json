@@ -1,0 +1,11 @@
+{
+ "root": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\corpus-C2\\_clone",
+ "N_skills": 411,
+ "N_scripted": 385,
+ "N_scriptFiles": 1197,
+ "N_write_sites": 11,
+ "N_read_sites": 87,
+ "N_shared_basenames": 0,
+ "N_after_filter": 0,
+ "pairs": []
+}

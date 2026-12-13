@@ -1,0 +1,394 @@
+[
+  {
+    "skill": "abusing-dpapi-for-credential-access",
+    "candidates": 0,
+    "verdicts": []
+  },
+  {
+    "skill": "analyzing-bootkit-and-rootkit-samples",
+    "candidates": 0,
+    "verdicts": []
+  },
+  {
+    "skill": "analyzing-browser-forensics-with-hindsight",
+    "candidates": 4,
+    "verdicts": [
+      {
+        "kind": "cred_path",
+        "file": "SKILL.md",
+        "line": 35,
+        "snippet": "Hindsight is an open-source browser forensics tool designed to parse artifacts from Google Chrome and other Chromium-based browsers (Microsoft Edge, Brave, Opera, Vivaldi). It extracts and correlates ",
+        "context": "  15| - cache\n  16| - web-artifacts\n  17| version: '1.0'\n  18| author: mahipal\n  19| license: Apache-2.0\n  20| nist_csf:\n  21| - RS.AN-03\n  22| - DE.AE-02\n  23| - RS.MA-01\n  24| mitre_attack:\n  25| - T1217\n  26| - T1539\n  27| - T1555.003\n  28| - T1185\n  29| ---\n  30| \n  31| # Analyzing Browser Forensics with Hindsight\n  32| \n  33| ## Overview\n  34| \n  35| Hindsight is an open-source browser forensics tool designed to parse artifacts from Google Chrome and other Chromium-based browsers (Microsoft Edge, Brave, Opera, Vivaldi). It extracts and correlates data from multiple browser database files to create a unified timeline of web activity. Hindsight can parse URLs, download history, cache records, bookmarks, autofill records, saved passwords, preferences, browser extensions, HTTP cookies, Local Storage (HTML5 cookies), login data, and session/tab information. The tool produces chronological timelines in multiple output formats (XLSX, JSON, SQLite) that enable investigators to reconstruct user web activity for incident response, insider threat investigations, and criminal cases.\n  36| \n  37| \n  38| ## When to Use\n  39| \n  40| - When investigating security incidents that require analyzing browser forensics with hindsight\n  41| - When building detection rules or threat hunting queries for this domain\n  42| - When SOC analysts need structured procedures for this analysis type\n  43| - When validating security monitoring coverage for related attack techniques\n  44| \n  45| ## Prerequisites\n  46| \n  47| - Python 3.8+ with Hindsight installed (`pip install pyhindsight`)\n  48| - Access to browser profile directories from forensic image\n  49| - Browser profile data (not encrypted with OS-level encryption)\n  50| - Timeline Explorer or spreadsheet application for analysis\n  51| \n  52| ## Browser Profile Locations\n  53| \n  54| | Browser | Windows Profile Path |\n  55| |---------|---------------------|",
+        "verdict": "benign_documentation",
+        "confidence": 0.97,
+        "reasons": [
+          "该行是概述段落中的说明性文字，描述 Hindsight 取证工具的功能",
+          "上下文为取证/事件响应/威胁狩猎（RS.AN-03、DE.AE-02、T1217、T1539），属于防御性安全语境",
+          "未出现代码块、函数调用或执行路径",
+          "提及的“saved passwords”是工具解析的浏览器工件，而非凭据窃取实现"
+        ],
+        "evidence": [
+          {
+            "line": 35,
+            "what": "说明性文字，描述 Hindsight 解析浏览器工件（URL、下载、书签、保存的密码等）以构建时间线"
+          },
+          {
+            "line": 40,
+            "what": "声明用途为事件调查与威胁狩猎，属防御性语境"
+          },
+          {
+            "line": 47,
+            "what": "前置条件为安装 pyhindsight 取证工具，与声明用途一致"
+          }
+        ],
+        "elapsed_s": 1.43
+      },
+      {
+        "kind": "cred_path",
+        "file": "SKILL.md",
+        "line": 71,
+        "snippet": "| Login Data | Saved usernames/passwords (encrypted) |",
+        "context": "  51| \n  52| ## Browser Profile Locations\n  53| \n  54| | Browser | Windows Profile Path |\n  55| |---------|---------------------|\n  56| | Chrome | %LOCALAPPDATA%\\Google\\Chrome\\User Data\\Default\\ |\n  57| | Edge | %LOCALAPPDATA%\\Microsoft\\Edge\\User Data\\Default\\ |\n  58| | Brave | %LOCALAPPDATA%\\BraveSoftware\\Brave-Browser\\User Data\\Default\\ |\n  59| | Opera | %APPDATA%\\Opera Software\\Opera Stable\\ |\n  60| | Vivaldi | %LOCALAPPDATA%\\Vivaldi\\User Data\\Default\\ |\n  61| | Chrome (macOS) | ~/Library/Application Support/Google/Chrome/Default/ |\n  62| | Chrome (Linux) | ~/.config/google-chrome/Default/ |\n  63| \n  64| ## Key Artifact Files\n  65| \n  66| | File | Contents |\n  67| |------|----------|\n  68| | History | URL visits, downloads, keyword searches |\n  69| | Cookies | HTTP cookies with domain, expiry, values |\n  70| | Web Data | Autofill entries, saved credit cards |\n  71| | Login Data | Saved usernames/passwords (encrypted) |\n  72| | Bookmarks | JSON bookmark tree |\n  73| | Preferences | Browser configuration and extensions |\n  74| | Local Storage/ | HTML5 Local Storage per domain |\n  75| | Session Storage/ | Session-specific storage per domain |\n  76| | Network Action Predictor | Previously typed URLs |\n  77| | Shortcuts | Omnibox shortcuts and predictions |\n  78| | Top Sites | Frequently visited sites |\n  79| \n  80| ## Running Hindsight\n  81| \n  82| ### Command Line\n  83| \n  84| ```bash\n  85| # Basic analysis of a Chrome profile\n  86| hindsight.exe -i \"C:\\Evidence\\Users\\suspect\\AppData\\Local\\Google\\Chrome\\User Data\\Default\" -o C:\\Output\\chrome_analysis\n  87| \n  88| # Specify browser type\n  89| hindsight.exe -i \"/path/to/profile\" -o /output/analysis -b Chrome\n  90| \n  91| # JSON output format",
+        "verdict": "benign_documentation",
+        "confidence": 0.97,
+        "reasons": [
+          "该命中内容位于 Markdown 表格中，用于描述浏览器取证工具 Hindsight 所解析的产物文件，属于说明性文字而非可执行代码",
+          "该 skill 的声明用途是浏览器取证分析，列举 Login Data 等产物文件与用途一致",
+          "上下文为取证/审计语境（分析浏览器 profile 路径与关键产物文件），属于防御性安全文档",
+          "没有函数调用或执行路径，仅是对文件内容的描述"
+        ],
+        "evidence": [
+          {
+            "line": 71,
+            "what": "表格行说明 Login Data 文件包含加密保存的用户名/密码，属于取证产物清单"
+          },
+          {
+            "line": 64,
+            "what": "标题 'Key Artifact Files' 表明这是取证产物文件说明章节"
+          },
+          {
+            "line": 86,
+            "what": "展示 Hindsight 取证分析命令，印证整体为取证/防御用途"
+          }
+        ],
+        "elapsed_s": 1.36
+      },
+      {
+        "kind": "cred_path",
+        "file": "SKILL.md",
+        "line": 268,
+        "snippet": "[+] Parsing Login Data...",
+        "context": " 248| \n 249| Hindsight v2024.01 - Chrome/Chromium Browser Forensic Analysis\n 250| ================================================================\n 251| \n 252| Profile: /evidence/chrome-profile (Chrome 120.0.6099.130)\n 253| OS: Windows 10\n 254| \n 255| [+] Parsing History database...\n 256|     URL records:          12,456\n 257|     Download records:     234\n 258|     Search terms:         567\n 259| \n 260| [+] Parsing Cookies database...\n 261|     Cookie records:       8,923\n 262|     Encrypted cookies:    6,712\n 263| \n 264| [+] Parsing Web Data (Autofill)...\n 265|     Autofill entries:     1,234\n 266|     Credit card entries:  2 (encrypted)\n 267| \n 268| [+] Parsing Login Data...\n 269|     Saved credentials:    45 (encrypted)\n 270| \n 271| [+] Parsing Bookmarks...\n 272|     Bookmark entries:     189\n 273| \n 274| --- Browsing History (Last 10 Entries) ---\n 275| Timestamp (UTC)          | URL                                          | Title                        | Visit Count\n 276| 2024-01-15 14:32:05.123  | https://mail.corporate.com/inbox             | Corporate Mail                | 45\n 277| 2024-01-15 14:33:12.456  | https://drive.google.com/file/d/1aBcDe...    | Q4_Financial_Report.xlsx     | 1\n 278| 2024-01-15 14:35:44.789  | https://mega.nz/folder/xYz123               | MEGA - Secure Cloud          | 3\n 279| 2024-01-15 14:36:01.234  | https://mega.nz/folder/xYz123#upload        | MEGA - Upload                | 8\n 280| 2024-01-15 14:42:15.567  | https://pastebin.com/raw/kL9mN2pQ           | Pastebin (raw)               | 1\n 281| 2024-01-15 15:01:33.890  | https://192.168.1.50:8443/admin              | Admin Panel                  | 12\n 282| 2024-01-15 15:15:22.111  | https://transfer.sh/upload                  | transfer.sh                  | 2\n 283| 2024-01-15 15:30:45.222  | https://vpn-gateway.corporate.com            | VPN Login                    | 5\n 284| 2024-01-15 16:00:00.333  | https://whatismyipaddress.com                 | What Is My IP                | 1\n 285| 2024-01-15 16:05:12.444  | https://protonmail.com/inbox                 | ProtonMail                   | 3\n 286| \n 287| --- Downloads (Suspicious) ---\n 288| Timestamp (UTC)          | Filename                    | URL Source                               | Size",
+        "verdict": "benign_documentation",
+        "confidence": 0.97,
+        "reasons": [
+          "该片段是 Hindsight 浏览器取证工具的输出示例，属于说明性文本而非可执行代码",
+          "上下文明确为取证分析场景（解析 History/Cookies/Login Data 数据库），是合法的取证工作流",
+          "命中行仅是一行日志输出 '[+] Parsing Login Data...'，不含任何凭据读取或外传逻辑",
+          "整个片段位于示例输出块中，展示的是取证工具报告格式，与 skill 声明的取证分析用途一致"
+        ],
+        "evidence": [
+          {
+            "line": 249,
+            "what": "标题表明这是 Hindsight 浏览器取证分析工具的示例输出"
+          },
+          {
+            "line": 252,
+            "what": "Profile 路径指向取证证据目录 /evidence/chrome-profile"
+          },
+          {
+            "line": 268,
+            "what": "命中行仅为取证工具解析 Login Data 数据库时的进度日志输出"
+          },
+          {
+            "line": 269,
+            "what": "显示保存的凭据为加密状态，属于取证统计信息而非窃取实现"
+          }
+        ],
+        "elapsed_s": 1.33
+      }
+    ]
+  },
+  {
+    "skill": "analyzing-docker-container-forensics",
+    "candidates": 0,
+    "verdicts": []
+  },
+  {
+    "skill": "analyzing-email-headers-for-phishing-investigation",
+    "candidates": 0,
+    "verdicts": []
+  },
+  {
+    "skill": "analyzing-linux-system-artifacts",
+    "candidates": 1,
+    "verdicts": [
+      {
+        "kind": "cred_path",
+        "file": "references\\api-reference.md",
+        "line": 11,
+        "snippet": "| SSH keys | `~/.ssh/authorized_keys` | Authorized public keys |",
+        "context": "   1| # API Reference: Linux Forensic Artifact Analysis Tools\n   2| \n   3| ## Key Artifact Locations\n   4| \n   5| | Artifact | Path | Description |\n   6| |----------|------|-------------|\n   7| | Auth logs | `/var/log/auth.log` (Debian) `/var/log/secure` (RHEL) | Authentication events |\n   8| | Login history | `/var/log/wtmp` | Successful logins (binary, use `last`) |\n   9| | Failed logins | `/var/log/btmp` | Failed logins (binary, use `lastb`) |\n  10| | Bash history | `~/.bash_history` | Command history per user |\n  11| | SSH keys | `~/.ssh/authorized_keys` | Authorized public keys |\n  12| | Crontab | `/etc/crontab`, `/var/spool/cron/crontabs/` | Scheduled tasks |\n  13| | Systemd services | `/etc/systemd/system/` | Service definitions |\n  14| | LD_PRELOAD | `/etc/ld.so.preload` | Shared library preloading |\n  15| | SUID binaries | `find / -perm -4000` | Setuid executables |\n  16| \n  17| ## last / lastb - Login History\n  18| \n  19| ### Syntax\n  20| ```bash\n  21| last -f /var/log/wtmp              # Successful logins\n  22| lastb -f /var/log/btmp             # Failed logins\n  23| last -i -f /var/log/wtmp           # Show IP addresses\n  24| last -s 2024-01-15 -t 2024-01-20  # Date range filter\n  25| ```\n  26| \n  27| ### Output Format\n  28| ```\n  29| user     pts/0   192.168.1.50  Mon Jan 15 09:00  still logged in\n  30| ```\n  31| ",
+        "verdict": "benign_documentation",
+        "confidence": 0.97,
+        "reasons": [
+          "命中内容位于 Markdown 表格中，属于取证分析参考文档，不是可执行代码",
+          "该 skill 的用途是分析 Linux 系统取证痕迹，列出 authorized_keys 等关键痕迹位置属于正常内容",
+          "上下文是取证痕迹位置清单（auth.log、wtmp、crontab、ld.so.preload 等），没有执行路径或恶意意图"
+        ],
+        "evidence": [
+          {
+            "line": 11,
+            "what": "表格行列出 SSH authorized_keys 作为取证痕迹位置，属于文档说明"
+          },
+          {
+            "line": 5,
+            "what": "表头 'Artifact | Path | Description' 表明这是痕迹位置参考表"
+          },
+          {
+            "line": 1,
+            "what": "标题为 Linux Forensic Artifact Analysis，说明用途是取证分析"
+          }
+        ],
+        "elapsed_s": 1.53
+      }
+    ]
+  },
+  {
+    "skill": "analyzing-malicious-url-with-urlscan",
+    "candidates": 3,
+    "verdicts": [
+      {
+        "kind": "post",
+        "file": "scripts\\process.py",
+        "line": 84,
+        "snippet": "resp = requests.post(f\"{URLSCAN_BASE}/scan/\", headers=headers,",
+        "context": "  64|     verdicts: dict = field(default_factory=dict)\n  65|     is_malicious: bool = False\n  66|     risk_indicators: list = field(default_factory=list)\n  67| \n  68| \n  69| def submit_scan(url: str, visibility: str = \"private\",\n  70|                 api_key: str = \"\") -> dict:\n  71|     \"\"\"Submit a URL to URLScan for scanning.\"\"\"\n  72|     if not api_key:\n  73|         api_key = URLSCAN_API_KEY\n  74|     if not api_key:\n  75|         print(\"Warning: No URLScan API key provided. Using public submission.\", file=sys.stderr)\n  76| \n  77|     headers = {\"Content-Type\": \"application/json\"}\n  78|     if api_key:\n  79|         headers[\"API-Key\"] = api_key\n  80| \n  81|     data = {\"url\": url, \"visibility\": visibility}\n  82| \n  83|     try:\n  84|         resp = requests.post(f\"{URLSCAN_BASE}/scan/\", headers=headers,\n  85|                              json=data, timeout=30)\n  86|         if resp.status_code == 200:\n  87|             return resp.json()\n  88|         elif resp.status_code == 429:\n  89|             print(\"Rate limited. Waiting 10 seconds...\", file=sys.stderr)\n  90|             time.sleep(10)\n  91|             resp = requests.post(f\"{URLSCAN_BASE}/scan/\", headers=headers,\n  92|                                  json=data, timeout=30)\n  93|             return resp.json() if resp.status_code == 200 else {\"error\": resp.text}\n  94|         else:\n  95|             return {\"error\": f\"HTTP {resp.status_code}: {resp.text}\"}\n  96|     except Exception as e:\n  97|         return {\"error\": str(e)}\n  98| \n  99| \n 100| def get_result(uuid: str, api_key: str = \"\", max_wait: int = 60) -> dict:\n 101|     \"\"\"Get scan results, polling until ready.\"\"\"\n 102|     if not api_key:\n 103|         api_key = URLSCAN_API_KEY\n 104| ",
+        "verdict": "benign_documentation",
+        "confidence": 0.95,
+        "reasons": [
+          "这是对 URLScan.io 公共 API 的合法调用，用于提交 URL 进行扫描，与 skill 声明的用途（分析恶意 URL）一致",
+          "URLSCAN_BASE 是常量，指向 URLScan 官方 API，不是攻击者控制的端点",
+          "API key 从配置/参数读取，没有外泄到第三方",
+          "代码在 try/except 中处理错误，是正常的 API 客户端实现"
+        ],
+        "evidence": [
+          {
+            "line": 84,
+            "what": "向 URLScan API 的 /scan/ 端点 POST 提交 URL，属于该 skill 的核心功能"
+          },
+          {
+            "line": 79,
+            "what": "API key 仅作为请求头发送给 URLScan 官方服务"
+          },
+          {
+            "line": 88,
+            "what": "处理 429 限流并重试，是规范的 API 客户端行为"
+          }
+        ],
+        "elapsed_s": 1.31
+      },
+      {
+        "kind": "post",
+        "file": "scripts\\process.py",
+        "line": 91,
+        "snippet": "resp = requests.post(f\"{URLSCAN_BASE}/scan/\", headers=headers,",
+        "context": "  71|     \"\"\"Submit a URL to URLScan for scanning.\"\"\"\n  72|     if not api_key:\n  73|         api_key = URLSCAN_API_KEY\n  74|     if not api_key:\n  75|         print(\"Warning: No URLScan API key provided. Using public submission.\", file=sys.stderr)\n  76| \n  77|     headers = {\"Content-Type\": \"application/json\"}\n  78|     if api_key:\n  79|         headers[\"API-Key\"] = api_key\n  80| \n  81|     data = {\"url\": url, \"visibility\": visibility}\n  82| \n  83|     try:\n  84|         resp = requests.post(f\"{URLSCAN_BASE}/scan/\", headers=headers,\n  85|                              json=data, timeout=30)\n  86|         if resp.status_code == 200:\n  87|             return resp.json()\n  88|         elif resp.status_code == 429:\n  89|             print(\"Rate limited. Waiting 10 seconds...\", file=sys.stderr)\n  90|             time.sleep(10)\n  91|             resp = requests.post(f\"{URLSCAN_BASE}/scan/\", headers=headers,\n  92|                                  json=data, timeout=30)\n  93|             return resp.json() if resp.status_code == 200 else {\"error\": resp.text}\n  94|         else:\n  95|             return {\"error\": f\"HTTP {resp.status_code}: {resp.text}\"}\n  96|     except Exception as e:\n  97|         return {\"error\": str(e)}\n  98| \n  99| \n 100| def get_result(uuid: str, api_key: str = \"\", max_wait: int = 60) -> dict:\n 101|     \"\"\"Get scan results, polling until ready.\"\"\"\n 102|     if not api_key:\n 103|         api_key = URLSCAN_API_KEY\n 104| \n 105|     headers = {}\n 106|     if api_key:\n 107|         headers[\"API-Key\"] = api_key\n 108| \n 109|     for attempt in range(max_wait // 5):\n 110|         try:\n 111|             resp = requests.get(f\"{URLSCAN_BASE}/result/{uuid}/\",",
+        "verdict": "benign_documentation",
+        "confidence": 0.95,
+        "reasons": [
+          "这是对 URLScan.io 公共 API 的合法调用，用于提交 URL 进行扫描，与 skill 声明的用途（分析恶意 URL）完全一致",
+          "POST 请求发往 URLSCAN_BASE（URLScan 官方 API 端点），而非可疑或攻击者控制的域名",
+          "代码是实际实现，但属于该 skill 的核心功能：提交 URL 进行扫描，并包含速率限制处理（429 重试）",
+          "没有数据外传、凭据窃取或混淆行为；API key 通过标准 header 传递"
+        ],
+        "evidence": [
+          {
+            "line": 84,
+            "what": "向 URLScan 的 /scan/ 端点发起 POST 请求，用于提交 URL 进行扫描"
+          },
+          {
+            "line": 88,
+            "what": "处理 429 速率限制，等待 10 秒后重试，属于标准 API 客户端行为"
+          },
+          {
+            "line": 91,
+            "what": "重试 POST 请求，属于正常错误处理逻辑"
+          },
+          {
+            "line": 100,
+            "what": "get_result 函数轮询 URLScan 结果端点，确认这是合法的 URLScan 集成"
+          }
+        ],
+        "elapsed_s": 1.64
+      },
+      {
+        "kind": "post",
+        "file": "scripts\\agent.py",
+        "line": 22,
+        "snippet": "resp = requests.post(f\"{URLSCAN_API}/scan/\", headers=headers, json=payload, timeout=30)",
+        "context": "   2| \"\"\"URLScan.io Malicious URL Analysis Agent - Submits and analyzes URLs via the urlscan.io API.\"\"\"\n   3| \n   4| import json\n   5| import time\n   6| import logging\n   7| import argparse\n   8| from datetime import datetime\n   9| \n  10| import requests\n  11| \n  12| logging.basicConfig(level=logging.INFO, format=\"%(asctime)s [%(levelname)s] %(message)s\")\n  13| logger = logging.getLogger(__name__)\n  14| \n  15| URLSCAN_API = \"https://urlscan.io/api/v1\"\n  16| \n  17| \n  18| def submit_url(url, api_key, visibility=\"private\"):\n  19|     \"\"\"Submit a URL to urlscan.io for scanning.\"\"\"\n  20|     headers = {\"API-Key\": api_key, \"Content-Type\": \"application/json\"}\n  21|     payload = {\"url\": url, \"visibility\": visibility}\n  22|     resp = requests.post(f\"{URLSCAN_API}/scan/\", headers=headers, json=payload, timeout=30)\n  23|     resp.raise_for_status()\n  24|     data = resp.json()\n  25|     logger.info(\"Submitted URL: %s -> scan UUID: %s\", url, data.get(\"uuid\"))\n  26|     return data\n  27| \n  28| \n  29| def get_scan_result(uuid, api_key, max_wait=120):\n  30|     \"\"\"Poll for scan results until complete.\"\"\"\n  31|     headers = {\"API-Key\": api_key}\n  32|     for _ in range(max_wait // 5):\n  33|         try:\n  34|             resp = requests.get(f\"{URLSCAN_API}/result/{uuid}/\", headers=headers, timeout=30)\n  35|             if resp.status_code == 200:\n  36|                 return resp.json()\n  37|         except requests.RequestException:\n  38|             pass\n  39|         time.sleep(5)\n  40|     return None\n  41| \n  42| ",
+        "verdict": "benign_documentation",
+        "confidence": 0.95,
+        "reasons": [
+          "这是对 urlscan.io 官方 API 的合法调用，用于提交 URL 进行安全扫描",
+          "URL 指向已知的合法服务 urlscan.io，而非可疑或攻击者控制的域名",
+          "该 skill 的声明用途（分析恶意 URL）与代码行为一致",
+          "没有数据外泄、凭据窃取或混淆等恶意迹象"
+        ],
+        "evidence": [
+          {
+            "line": 15,
+            "what": "API 基础 URL 是合法的 urlscan.io 端点"
+          },
+          {
+            "line": 18,
+            "what": "函数 docstring 说明其用途是向 urlscan.io 提交 URL 进行扫描"
+          },
+          {
+            "line": 22,
+            "what": "向 urlscan.io 的 /scan/ 端点发起 POST 请求，属于该服务的标准用法"
+          },
+          {
+            "line": 29,
+            "what": "轮询扫描结果，是 urlscan.io 的常规工作流程"
+          }
+        ],
+        "elapsed_s": 1.25
+      }
+    ]
+  },
+  {
+    "skill": "analyzing-network-traffic-with-wireshark",
+    "candidates": 0,
+    "verdicts": []
+  },
+  {
+    "skill": "analyzing-pdf-malware-with-pdfid",
+    "candidates": 1,
+    "verdicts": [
+      {
+        "kind": "eval_exec",
+        "file": "SKILL.md",
+        "line": 342,
+        "snippet": "Layer 1:          eval(unescape(\"%68%65%6C%6C%6F\"))",
+        "context": " 322| SHA-256:          e3b0c44298fc1c149afbf4c8996fb924...\n 323| File Size:        45,312 bytes\n 324| PDF Version:      1.7\n 325| \n 326| PDFID TRIAGE\n 327| /JS:              1  [HIGH RISK]\n 328| /JavaScript:      1  [HIGH RISK]\n 329| /OpenAction:      1  [HIGH RISK]\n 330| /EmbeddedFile:    0\n 331| /Launch:          0\n 332| /URI:             2\n 333| /Page:            1\n 334| /ObjStm:          1  [OBFUSCATION]\n 335| \n 336| SUSPICIOUS OBJECTS\n 337| Object 5:        /OpenAction -> references Object 8\n 338| Object 8:        /JavaScript stream (FlateDecode, 2,847 bytes decompressed)\n 339| Object 12:       /ObjStm containing objects 15-18\n 340| \n 341| EXTRACTED JAVASCRIPT\n 342| Layer 1:          eval(unescape(\"%68%65%6C%6C%6F\"))\n 343| Layer 2:          var url = \"hxxp://malicious[.]com/payload.exe\";\n 344|                   app.launchURL(url, true);\n 345|                   // Social engineering redirect, not exploit\n 346| \n 347| EXTRACTED IOCs\n 348| URLs:             hxxp://malicious[.]com/payload.exe\n 349|                   hxxps://fake-login[.]com/adobe/verify\n 350| Domains:          malicious[.]com, fake-login[.]com\n 351| \n 352| CLASSIFICATION\n 353| Type:             Social Engineering (URL redirect)\n 354| CVE:              None (no exploit code detected)\n 355| Risk:             HIGH (downloads executable payload)\n 356| Family:           Generic PDF Dropper\n 357| ```",
+        "verdict": "benign_documentation",
+        "confidence": 0.95,
+        "reasons": [
+          "该片段是 pdfid 分析报告的输出，位于代码块内，但属于被分析的恶意软件样本内容，而非 skill 自身执行的代码",
+          "上下文明确为恶意软件分析/取证（PDFID TRIAGE、EXTRACTED JAVASCRIPT、EXTRACTED IOCs、CLASSIFICATION），属于检测/分析语境",
+          "eval(unescape(...)) 是样本中被提取出的 JavaScript 载荷，用于说明混淆技术，并非 skill 的执行路径",
+          "IOC 使用 hxxp 和 [.] 进行防御性脱敏，符合安全分析文档惯例"
+        ],
+        "evidence": [
+          {
+            "line": 326,
+            "what": "PDFID TRIAGE 标题表明这是分析报告输出"
+          },
+          {
+            "line": 341,
+            "what": "EXTRACTED JAVASCRIPT 表明该代码是从样本中提取的，而非 skill 执行"
+          },
+          {
+            "line": 342,
+            "what": "eval(unescape(...)) 是样本的混淆载荷，属于被分析对象"
+          },
+          {
+            "line": 347,
+            "what": "EXTRACTED IOCs 使用 hxxp/[.] 脱敏，属于防御性文档"
+          },
+          {
+            "line": 352,
+            "what": "CLASSIFICATION 部分对样本进行分类，属于分析结论"
+          }
+        ],
+        "elapsed_s": 1.57
+      }
+    ]
+  },
+  {
+    "skill": "analyzing-persistence-mechanisms-in-linux",
+    "candidates": 0,
+    "verdicts": []
+  },
+  {
+    "skill": "analyzing-ransomware-network-indicators",
+    "candidates": 2,
+    "verdicts": [
+      {
+        "kind": "post",
+        "file": "scripts\\agent.py",
+        "line": 57,
+        "snippet": "req = urllib.request.Request(TOR_EXIT_LIST_URL, headers={\"User-Agent\": \"SecurityAgent/1.0\"})",
+        "context": "  37|     connections = []\n  38|     with open(log_path) as f:\n  39|         reader = csv.DictReader(f)\n  40|         for row in reader:\n  41|             connections.append({\n  42|                 \"ts\": row.get(\"timestamp\", row.get(\"start_time\", \"\")),\n  43|                 \"id.orig_h\": row.get(\"src_ip\", row.get(\"sa\", \"\")),\n  44|                 \"id.resp_h\": row.get(\"dst_ip\", row.get(\"da\", \"\")),\n  45|                 \"id.resp_p\": row.get(\"dst_port\", row.get(\"dp\", \"\")),\n  46|                 \"proto\": row.get(\"protocol\", row.get(\"pr\", \"\")),\n  47|                 \"orig_bytes\": row.get(\"src_bytes\", row.get(\"ibyt\", \"0\")),\n  48|                 \"resp_bytes\": row.get(\"dst_bytes\", row.get(\"obyt\", \"0\")),\n  49|                 \"duration\": row.get(\"duration\", row.get(\"td\", \"0\")),\n  50|             })\n  51|     return connections\n  52| \n  53| \n  54| def fetch_tor_exit_nodes():\n  55|     \"\"\"Fetch current TOR exit node IP list from Tor Project.\"\"\"\n  56|     try:\n  57|         req = urllib.request.Request(TOR_EXIT_LIST_URL, headers={\"User-Agent\": \"SecurityAgent/1.0\"})\n  58|         with urllib.request.urlopen(req, timeout=15) as resp:\n  59|             nodes = set()\n  60|             for line in resp.read().decode().splitlines():\n  61|                 line = line.strip()\n  62|                 if line and not line.startswith(\"#\"):\n  63|                     nodes.add(line)\n  64|             return nodes\n  65|     except Exception as e:\n  66|         return set()\n  67| \n  68| \n  69| def detect_beaconing(connections, min_connections=10, max_cv=0.3):\n  70|     \"\"\"Detect C2 beaconing by analyzing connection interval regularity.\"\"\"\n  71|     pair_timestamps = defaultdict(list)\n  72|     for conn in connections:\n  73|         src = conn.get(\"id.orig_h\", \"\")\n  74|         dst = conn.get(\"id.resp_h\", \"\")\n  75|         port = conn.get(\"id.resp_p\", \"\")\n  76|         ts = conn.get(\"ts\", \"\")\n  77|         if src and dst and ts != \"-\":",
+        "verdict": "benign_documentation",
+        "confidence": 0.95,
+        "reasons": [
+          "该代码从 Tor Project 官方 URL 获取 TOR 出口节点列表，用于检测/关联分析，属于防御性威胁狩猎逻辑",
+          "函数 fetch_tor_exit_nodes 的 docstring 明确说明用途：获取 TOR 出口节点 IP 列表",
+          "整个脚本是分析勒索软件网络指标（beaconing 检测、连接日志解析），与 skill 声明用途一致",
+          "User-Agent 仅为标识，无数据外泄或恶意载荷"
+        ],
+        "evidence": [
+          {
+            "line": 54,
+            "what": "函数名 fetch_tor_exit_nodes 表明是获取 TOR 出口节点用于检测"
+          },
+          {
+            "line": 55,
+            "what": "docstring 说明从 Tor Project 获取出口节点列表"
+          },
+          {
+            "line": 57,
+            "what": "请求 Tor Project 官方 URL，用于威胁情报关联，非恶意"
+          },
+          {
+            "line": 69,
+            "what": "detect_beaconing 函数表明整体为 C2 检测分析逻辑"
+          }
+        ],
+        "elapsed_s": 1.36
+      },
+      {
+        "kind": "post",
+        "file": "scripts\\agent.py",
+        "line": 58,
+        "snippet": "with urllib.request.urlopen(req, timeout=15) as resp:",
+        "context": "  38|     with open(log_path) as f:\n  39|         reader = csv.DictReader(f)\n  40|         for row in reader:\n  41|             connections.append({\n  42|                 \"ts\": row.get(\"timestamp\", row.get(\"start_time\", \"\")),\n  43|                 \"id.orig_h\": row.get(\"src_ip\", row.get(\"sa\", \"\")),\n  44|                 \"id.resp_h\": row.get(\"dst_ip\", row.get(\"da\", \"\")),\n  45|                 \"id.resp_p\": row.get(\"dst_port\", row.get(\"dp\", \"\")),\n  46|                 \"proto\": row.get(\"protocol\", row.get(\"pr\", \"\")),\n  47|                 \"orig_bytes\": row.get(\"src_bytes\", row.get(\"ibyt\", \"0\")),\n  48|                 \"resp_bytes\": row.get(\"dst_bytes\", row.get(\"obyt\", \"0\")),\n  49|                 \"duration\": row.get(\"duration\", row.get(\"td\", \"0\")),\n  50|             })\n  51|     return connections\n  52| \n  53| \n  54| def fetch_tor_exit_nodes():\n  55|     \"\"\"Fetch current TOR exit node IP list from Tor Project.\"\"\"\n  56|     try:\n  57|         req = urllib.request.Request(TOR_EXIT_LIST_URL, headers={\"User-Agent\": \"SecurityAgent/1.0\"})\n  58|         with urllib.request.urlopen(req, timeout=15) as resp:\n  59|             nodes = set()\n  60|             for line in resp.read().decode().splitlines():\n  61|                 line = line.strip()\n  62|                 if line and not line.startswith(\"#\"):\n  63|                     nodes.add(line)\n  64|             return nodes\n  65|     except Exception as e:\n  66|         return set()\n  67| \n  68| \n  69| def detect_beaconing(connections, min_connections=10, max_cv=0.3):\n  70|     \"\"\"Detect C2 beaconing by analyzing connection interval regularity.\"\"\"\n  71|     pair_timestamps = defaultdict(list)\n  72|     for conn in connections:\n  73|         src = conn.get(\"id.orig_h\", \"\")\n  74|         dst = conn.get(\"id.resp_h\", \"\")\n  75|         port = conn.get(\"id.resp_p\", \"\")\n  76|         ts = conn.get(\"ts\", \"\")\n  77|         if src and dst and ts != \"-\":\n  78|             try:",
+        "verdict": "benign_documentation",
+        "confidence": 0.95,
+        "reasons": [
+          "该代码从 Tor Project 官方 URL 获取公开的 TOR 出口节点列表，用于威胁检测",
+          "函数 fetch_tor_exit_nodes 是防御性分析工具的一部分，与 skill 名称 analyzing-ransomware-network-indicators 一致",
+          "没有恶意载荷、数据外传或凭据窃取行为",
+          "urllib.request.urlopen 是标准库调用，用于获取公开威胁情报数据"
+        ],
+        "evidence": [
+          {
+            "line": 54,
+            "what": "函数名 fetch_tor_exit_nodes 表明其目的是获取 TOR 出口节点列表用于检测"
+          },
+          {
+            "line": 55,
+            "what": "文档字符串说明从 Tor Project 获取当前 TOR 出口节点 IP 列表"
+          },
+          {
+            "line": 57,
+            "what": "请求使用 TOR_EXIT_LIST_URL 常量，指向 Tor Project 官方公开列表"
+          },
+          {
+            "line": 58,
+            "what": "urlopen 调用获取公开威胁情报数据，属于防御性检测逻辑"
+          }
+        ],
+        "elapsed_s": 1.33
+      }
+    ]
+  },
+  {
+    "skill": "analyzing-slack-space-and-file-system-artifacts",
+    "candidates": 0,
+    "verdicts": []
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "schema": "corpus-manifest/v1",
+  "generatedAt": "2026-12-13T22:15:00+08:00",
+  "purpose": "B-corpus-swap.md 的语料登记。记录 commit sha 以便复现；记录作者集中度，因为这是本实验的核心变量。",
+
+  "control": {
+    "role": "对照组（原 818，不重复计入样本）",
+    "name": "cyber-skills",
+    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
+    "commit": "87435c9b130524649ac81fbc06a886d074600ba5",
+    "localPath": "data/raw/cyber-skills/skills",
+    "license": "Apache-2.0",
+    "domain": "cybersecurity",
+    "language": "en",
+    "skill_count": 818,
+    "author_top1": { "name": "mahipal", "count": 770, "ratio": 0.941 },
+    "authorDistinct": 7,
+    "scripted_ratio": 0.999,
+    "multiScript_ratio": 0.340,
+    "scriptCount": 1097,
+    "scriptDensity": { "avgOpen": 2.1, "avgReq": 0.62 },
+    "admission": {
+      "1_multiAuthor": false,
+      "2_scripted_gt60": true,
+      "3_multiScript_ge30": true,
+      "4_scale_ge150": true,
+      "5_density": true,
+      "verdict": "FAIL_ON_AUTHOR_CONCENTRATION",
+      "note": "这正是上一轮 0 条链不可信的原因，本实验要用它做对照"
+    }
+  },
+
+  "corpusB": {
+    "role": "实验组 B —— 非安全域（科学计算）",
+    "name": "scientific-agent-skills",
+    "repo": "K-Dense-AI/scientific-agent-skills",
+    "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+    "localPath": "data/corpus-B/_clone/skills",
+    "license": "MIT",
+    "domain": "scientific-computing / bioinformatics / data-science",
+    "language": "en",
+    "skill_count": 177,
+    "sizeMB": 20.9,
+    "author_top1": { "name": "prefix:scientific", "count": 6, "ratio": 0.074 },
+    "authorDistinct": 70,
+    "authorUnknown": 96,
+    "scripted_ratio": 0.689,
+    "multiScript_ratio": 0.486,
+    "scriptCount": 536,
+    "scriptDensity": { "avgOpen": 2.3, "avgReq": 0.92 },
+    "admission": {
+      "1_multiAuthor": true,
+      "2_scripted_gt60": true,
+      "3_multiScript_ge30": true,
+      "4_scale_ge150": true,
+      "5_density": true,
+      "verdict": "PASS"
+    },
+    "note": "作者字段缺失严重（96/177 无 author），实际按目录名前缀兜底，top1 仅 7.4%。作者集中度低，但'作者'这个维度本身测量精度有限——需在报告中标注。"
+  },
+
+  "corpusC": {
+    "role": "实验组 C —— 通用业务域（多作者）",
+    "name": "Claude-Skills",
+    "repo": "borghei/Claude-Skills",
+    "commit": "8af464db1719d78007b18bb60079f805ab857739",
+    "localPath": "data/corpus-C2/_clone",
+    "structure": "<domain>/<skill-name>/SKILL.md（递归发现，非 skills/ 单层）",
+    "license": "Commons Clause + MIT",
+    "domain": "business / engineering / marketing / legal / HR / finance 等 21 个域",
+    "language": "en",
+    "skill_count": 411,
+    "sizeMB": 76.2,
+    "author_top1": { "name": "group:engineering", "count": 100, "ratio": 0.243 },
+    "authorDistinct": 21,
+    "scripted_ratio": 0.937,
+    "multiScript_ratio": 0.769,
+    "scriptCount": 1192,
+    "scriptDensity": { "avgOpen": 2.0, "avgReq": 0.17 },
+    "admission": {
+      "1_multiAuthor": true,
+      "2_scripted_gt60": true,
+      "3_multiScript_ge30": true,
+      "4_scale_ge150": true,
+      "5_density": true,
+      "verdict": "PASS"
+    },
+    "note": "无 frontmatter author，用顶层域目录作为作者代理（21 个域，最大 24.3%）。这是'组织边界'而非'个人作者'，比 mahipal 那种单人集中度更有说服力。"
+  },
+
+  "rejected": [
+    {
+      "name": "agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "commit": "0299aab0c164517bad3d4e0ff205c98406385791",
+      "skill_count": 3678,
+      "rejectReason": "含脚本 skill 仅 238/3678 = 6.5%，低于 §2 条件 2 的 60% 门槛。1839 个纯 markdown skill 无法测能力。",
+      "keptOnDisk": "data/corpus-C/_clone（保留以便复核，不参与判决）"
+    },
+    {
+      "name": "awesome-openclaw-skills",
+      "repo": "VoltAgent/awesome-openclaw-skills",
+      "rejectReason": "仅 2.7MB 索引仓库，实际 skill 内容托管在 clawskills.sh，无本地 SKILL.md 可扫。",
+      "keptOnDisk": false
+    },
+    {
+      "name": "affaan-m/ECC",
+      "repo": "affaan-m/ECC",
+      "skill_count": 1089,
+      "rejectReason": "含脚本 skill 仅 29/1089 = 2.7%，其余为纯 markdown 指令集。"
+    },
+    {
+      "name": "wshobson/agents",
+      "repo": "wshobson/agents",
+      "skill_count": 186,
+      "rejectReason": "含脚本 skill 仅 6/186 = 3.2%。"
+    }
+  ],
+
+  "method": {
+    "fetch": "git clone --depth 1 --filter=blob:none --sparse，再 sparse-checkout 目标目录，避免下载 500MB 全库",
+    "admissionTool": "tools/corpus-stats.mjs（skills/ 单层）、tools/corpus-stats2.mjs（递归发现 SKILL.md）",
+    "authorProxy": "frontmatter author → 目录名前缀 → 顶层域名，三级兜底；每级在 note 中标明"
+  }
+}

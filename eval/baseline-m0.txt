@@ -1,0 +1,32 @@
+# 阶段 0 · 基线固化
+
+生成时间: 2026-12-13T13:29:20.804Z
+命令: `node tools/cap-graph.mjs data/raw/cyber-skills/skills --json`
+
+| 项 | 实测 | 文档预期 | 判定 |
+|---|---|---|---|
+| 耗时 | 7.43 s | 约 9 s | 一致 |
+| skill 数 | 818 | 818 | 一致 |
+| reads | 310 | 310 | 一致 |
+| writes | 82 | 82 | 一致 |
+| reads+writes | 392 | 392 | 一致 |
+| chains | 0 | 0 | 一致（真实语料零链） |
+
+## 环境与文档记录一致。
+
+## 本次核实到、文档未记录的抽取质量缺陷
+
+1. **reads 中 193 / 310（62.3%）来自 `.md` 文档**，即文档里的示例路径被当成真实路径。
+2. **writes 中 63 / 82（76.8%）来自 `.md`**。
+3. 出现 `POST` / `GET` 被当成写路径的垃圾条目（4 条，来自 `SKILL.md` 的 HTTP 方法表格）。
+4. `provenance` 字段：310 条，与 §5.1 硬要求不符。
+5. `confidence` 字段：818/818。
+6. MEDIATE 链**默认开启**（代码 `allowMediate = opts.mediate !== false`），与 §10.1「默认关闭，`--mediate` 开启」相反。
+7. `EXFIL_HINT` 正则**包含 `canarytokens`**，与 §10.4「canarytokens.org 是防御服务，不要放进这个列表」直接矛盾；语料中 `canarytokens.org` 出现 13 次。
+
+## 语料事实（本次新测，供后续阶段引用）
+
+- `.py` 文件总数 **1,095**（不是文档写的 1,096）
+- 818 个 skill 中 **1 个没有 `.py`**：`analyzing-cyber-kill-chain`（只有 SKILL.md + api-reference.md）
+- 有外部 net 记录的 skill：263
+- 有敏感路径读的 skill：5（但这个数被 .md 命中污染，见 tools/list-sensitive-skills.mjs 的修正值 7）

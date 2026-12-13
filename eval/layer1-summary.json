@@ -1,0 +1,19 @@
+{
+ "generatedAt": "2026-12-13T14:37:41.103Z",
+ "control": {
+  "N_skills": 818,
+  "N_after_filter": 0
+ },
+ "corpusB": {
+  "N_skills": 177,
+  "N_after_filter": 0,
+  "pairs": []
+ },
+ "corpusC": {
+  "N_skills": 411,
+  "N_after_filter": 0,
+  "pairs": []
+ },
+ "layer1Verdict": "判据缺乏结构基础",
+ "meaning": "三个语料均无候选，路径共指判据没有可用的搜索空间"
+}

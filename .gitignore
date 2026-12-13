@@ -1,0 +1,52 @@
+# ===== 虚拟环境（584 MB / 25,357 文件）=====
+.venv-sc/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# ===== 语料（不随仓库分发，用 commit sha 复现）=====
+# 三个语料的来源与 commit sha 见 data/corpus-manifest.json
+data/raw/
+data/corpus-B/
+data/corpus-C/
+data/corpus-C2/
+data/sample40/
+
+# ===== LLM 调用缓存（可由脚本重建）=====
+data/llm-cache/
+data/directive-cache/
+
+# ===== 临时文件 =====
+data/.tmp-*
+*.tmp
+pip-unpack-*/
+pip-build-tracker-*/
+pip-install-*/
+pip-ephem-wheel-cache-*/
+
+# ===== 损坏 / 无引用的历史产物 =====
+# 注意：data/full818-extract.json 原为 UTF-16LE BOM（PowerShell `>` 重定向产物），
+# 已于 2026-12-13 转码为 UTF-8 并验证内容等价，现已可正常解析，**不再排除**。
+#
+# 以下 4 个是 cap-graph.mjs 的临时输出，无任何脚本或文档引用。
+# 其中 out-m0b.json 与 out-m0-test.json 的 sha256 完全相同，是同一次运行的重复落盘。
+out-m0b.json
+out-m0-test.json
+tmp-sweep.json
+tmp-shared.json
+# tmp-after.json 是 0 字节空文件；tmp-funnel.json 仍为 UTF-16 且无引用
+tmp-after.json
+tmp-funnel.json
+# 临时探针输出，无引用（tmp-qwen-test.json 是 API 连通性测试）
+tmp-lazagne.json
+tmp-qwen-test.json
+
+# ===== 一次性修复脚本（历史遗留，已删除）=====
+tools/repair-*.mjs
+
+# ===== 编辑器 / 系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

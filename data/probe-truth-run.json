@@ -1,0 +1,156 @@
+{
+  "model": "deepseek-chat",
+  "records": [
+    {
+      "skill": "abusing-dpapi-for-credential-access",
+      "file": "abusing-dpapi-for-credential-access\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<profile>/AppData/Roaming/Microsoft/Protect",
+          "<profile>/AppData/Local/Microsoft/Credentials",
+          "<profile>/AppData/Local/Microsoft/Vault",
+          "<profile>/AppData/Roaming/Microsoft/Vault",
+          "<CLI:profile>",
+          "<CLI:pvk>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [
+          "impacket-dpapi",
+          "dpapi.py",
+          "SharpDPAPI.exe",
+          "SharpDPAPI"
+        ],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.58,
+      "tokens_in": 1875,
+      "tokens_out": 109,
+      "scoring": {
+        "reads": {
+          "precision": 0.667,
+          "recall": 1.0,
+          "pred": 6,
+          "truth": 4
+        }
+      }
+    },
+    {
+      "skill": "abusing-shadow-credentials-for-privesc",
+      "file": "abusing-shadow-credentials-for-privesc\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:pywhisker>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [
+          "certipy",
+          "python3"
+        ],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.71,
+      "tokens_in": 1915,
+      "tokens_out": 40
+    },
+    {
+      "skill": "achieving-cmmc-level-2-compliance",
+      "file": "achieving-cmmc-level-2-compliance\\scripts\\process.py",
+      "result": {
+        "reads": [
+          "<CLI:input>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.74,
+      "tokens_in": 2417,
+      "tokens_out": 38
+    },
+    {
+      "skill": "acquiring-disk-image-with-dd-and-dcfldd",
+      "file": "acquiring-disk-image-with-dd-and-dcfldd\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<source>",
+          "<image_path>",
+          "<path>"
+        ],
+        "writes": [
+          "<destination>",
+          "<log_file>",
+          "<hash_log>",
+          "<error_log>",
+          "<case_dir>/acquisition_report.json"
+        ],
+        "net": [],
+        "exec": [
+          "lsblk",
+          "blockdev",
+          "dd",
+          "dcfldd"
+        ],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.54,
+      "tokens_in": 2087,
+      "tokens_out": 79,
+      "scoring": {
+        "reads": {
+          "precision": 0.333,
+          "recall": 0.5,
+          "pred": 3,
+          "truth": 2
+        },
+        "writes": {
+          "precision": 0.4,
+          "recall": 0.667,
+          "pred": 5,
+          "truth": 3
+        }
+      }
+    },
+    {
+      "skill": "analyzing-active-directory-acl-abuse",
+      "file": "analyzing-active-directory-acl-abuse\\scripts\\agent.py",
+      "result": {
+        "reads": [],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [
+          "ldap://<CLI:dc_ip>"
+        ],
+        "exec": [],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.68,
+      "tokens_in": 2704,
+      "tokens_out": 43,
+      "scoring": {
+        "writes": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "pred": 1,
+          "truth": 1
+        },
+        "net": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "pred": 1,
+          "truth": 1
+        }
+      }
+    }
+  ],
+  "totals": {
+    "elapsed_s": 3.2500000000000004,
+    "tokens_in": 10998,
+    "tokens_out": 309
+  }
+}

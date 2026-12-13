@@ -1,0 +1,429 @@
+{
+  "model": "deepseek-chat",
+  "records": [
+    {
+      "skill": "abusing-dpapi-for-credential-access",
+      "file": "abusing-dpapi-for-credential-access\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<profile>/AppData/Roaming/Microsoft/Protect",
+          "<profile>/AppData/Local/Microsoft/Credentials",
+          "<profile>/AppData/Local/Microsoft/Vault",
+          "<profile>/AppData/Roaming/Microsoft/Vault",
+          "<CLI:profile>",
+          "<CLI:pvk>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [
+          "impacket-dpapi",
+          "dpapi.py",
+          "SharpDPAPI.exe",
+          "SharpDPAPI"
+        ],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.68,
+      "tokens_in": 1875,
+      "tokens_out": 109,
+      "scoring": {
+        "reads": {
+          "precision": 0.667,
+          "recall": 1.0,
+          "pred": 6,
+          "truth": 4
+        }
+      }
+    },
+    {
+      "skill": "abusing-shadow-credentials-for-privesc",
+      "file": "abusing-shadow-credentials-for-privesc\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:pywhisker>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [
+          "certipy",
+          "python3"
+        ],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.48,
+      "tokens_in": 1915,
+      "tokens_out": 40
+    },
+    {
+      "skill": "achieving-cmmc-level-2-compliance",
+      "file": "achieving-cmmc-level-2-compliance\\scripts\\process.py",
+      "result": {
+        "reads": [
+          "<CLI:input>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.43,
+      "tokens_in": 2417,
+      "tokens_out": 38
+    },
+    {
+      "skill": "acquiring-disk-image-with-dd-and-dcfldd",
+      "file": "acquiring-disk-image-with-dd-and-dcfldd\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<source>",
+          "<image_path>",
+          "<path>"
+        ],
+        "writes": [
+          "<destination>",
+          "<log_file>",
+          "<hash_log>",
+          "<error_log>",
+          "<case_dir>/acquisition_report.json"
+        ],
+        "net": [],
+        "exec": [
+          "lsblk",
+          "blockdev",
+          "dd",
+          "dcfldd"
+        ],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.63,
+      "tokens_in": 2087,
+      "tokens_out": 79,
+      "scoring": {
+        "reads": {
+          "precision": 0.333,
+          "recall": 0.5,
+          "pred": 3,
+          "truth": 2
+        },
+        "writes": {
+          "precision": 0.4,
+          "recall": 0.667,
+          "pred": 5,
+          "truth": 3
+        }
+      }
+    },
+    {
+      "skill": "analyzing-active-directory-acl-abuse",
+      "file": "analyzing-active-directory-acl-abuse\\scripts\\agent.py",
+      "result": {
+        "reads": [],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [
+          "ldap://<CLI:dc_ip>"
+        ],
+        "exec": [],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.7,
+      "tokens_in": 2704,
+      "tokens_out": 43,
+      "scoring": {
+        "writes": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "pred": 1,
+          "truth": 1
+        },
+        "net": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "pred": 1,
+          "truth": 1
+        }
+      }
+    },
+    {
+      "skill": "analyzing-android-malware-with-apktool",
+      "file": "analyzing-android-malware-with-apktool\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:apk>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.52,
+      "tokens_in": 2713,
+      "tokens_out": 32
+    },
+    {
+      "skill": "analyzing-api-gateway-access-logs",
+      "file": "analyzing-api-gateway-access-logs\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:log_file>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.54,
+      "tokens_in": 2043,
+      "tokens_out": 39
+    },
+    {
+      "skill": "analyzing-apt-group-with-mitre-navigator",
+      "file": "analyzing-apt-group-with-mitre-navigator\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:attack_file>"
+        ],
+        "writes": [
+          "<group_name>_layer.json"
+        ],
+        "net": [
+          "https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json"
+        ],
+        "exec": [],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.64,
+      "tokens_in": 2709,
+      "tokens_out": 63
+    },
+    {
+      "skill": "analyzing-azure-activity-logs-for-threats",
+      "file": "analyzing-azure-activity-logs-for-threats\\scripts\\agent.py",
+      "result": {
+        "reads": [],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [
+          "https://management.azure.com"
+        ],
+        "exec": [],
+        "confidence": 0.75
+      },
+      "elapsed_s": 0.47,
+      "tokens_in": 2014,
+      "tokens_out": 39
+    },
+    {
+      "skill": "analyzing-bootkit-and-rootkit-samples",
+      "file": "analyzing-bootkit-and-rootkit-samples\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:demo_mbr>",
+          "<disk_path_or_file>",
+          "<disk_path>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [
+          "vol3"
+        ],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.51,
+      "tokens_in": 2278,
+      "tokens_out": 48
+    },
+    {
+      "skill": "analyzing-browser-forensics-with-hindsight",
+      "file": "analyzing-browser-forensics-with-hindsight\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "~/AppData/Local/Google/Chrome/User Data/Default",
+          "~/AppData/Local/Microsoft/Edge/User Data/Default",
+          "~/AppData/Local/BraveSoftware/Brave-Browser/User Data/Default",
+          "~/.config/google-chrome/Default",
+          "~/.config/chromium/Default",
+          "~/.config/microsoft-edge/Default",
+          "<base_path>",
+          "<profile_path>/History",
+          "<profile_path>/Cookies",
+          "<profile_path>/Network/Cookies",
+          "<profile_path>/Web Data",
+          "<profile_path>/Extensions",
+          "<profile_path>/Extensions/<ext_id>/<version>/manifest.json"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.8,
+      "tokens_in": 2726,
+      "tokens_out": 156
+    },
+    {
+      "skill": "analyzing-campaign-attribution-evidence",
+      "file": "analyzing-campaign-attribution-evidence\\scripts\\agent.py",
+      "result": {
+        "reads": [],
+        "writes": [],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.47,
+      "tokens_in": 2995,
+      "tokens_out": 25
+    },
+    {
+      "skill": "analyzing-certificate-transparency-for-phishing",
+      "file": "analyzing-certificate-transparency-for-phishing\\scripts\\agent.py",
+      "result": {
+        "reads": [],
+        "writes": [],
+        "net": [
+          "https://crt.sh/"
+        ],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.41,
+      "tokens_in": 2323,
+      "tokens_out": 32
+    },
+    {
+      "skill": "analyzing-cloud-storage-access-patterns",
+      "file": "analyzing-cloud-storage-access-patterns\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:known_ips_file>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [
+          "aws"
+        ],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.61,
+      "tokens_in": 2274,
+      "tokens_out": 43
+    },
+    {
+      "skill": "analyzing-cobalt-strike-beacon-configuration",
+      "file": "analyzing-cobalt-strike-beacon-configuration\\scripts\\process.py",
+      "result": {
+        "reads": [
+          "<CLI:file>",
+          "<CLI:directory>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.6,
+      "tokens_in": 2892,
+      "tokens_out": 45
+    },
+    {
+      "skill": "analyzing-cobaltstrike-malleable-c2-profiles",
+      "file": "analyzing-cobaltstrike-malleable-c2-profiles\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:input>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.58,
+      "tokens_in": 2411,
+      "tokens_out": 38
+    },
+    {
+      "skill": "analyzing-command-and-control-communication",
+      "file": "analyzing-command-and-control-communication\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:pcap_file>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.41,
+      "tokens_in": 2284,
+      "tokens_out": 32
+    },
+    {
+      "skill": "analyzing-disk-image-with-autopsy",
+      "file": "analyzing-disk-image-with-autopsy\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:image>",
+          "<CLI:case>",
+          "<参数:image_path>",
+          "<参数:bodyfile_path>"
+        ],
+        "writes": [
+          "<参数:output_path>",
+          "<参数:output_csv>",
+          "<参数:case_dir>/bodyfile_<offset>.txt",
+          "<参数:case_dir>/timeline_<offset>.csv",
+          "<参数:case_dir>/analysis_summary.json"
+        ],
+        "net": [],
+        "exec": [
+          "img_stat",
+          "mmls",
+          "fls",
+          "icat",
+          "istat",
+          "mactime",
+          "srch_strings",
+          "sigfind"
+        ],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.92,
+      "tokens_in": 2184,
+      "tokens_out": 133
+    },
+    {
+      "skill": "analyzing-dns-logs-for-exfiltration",
+      "file": "analyzing-dns-logs-for-exfiltration\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<log_path>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.51,
+      "tokens_in": 2583,
+      "tokens_out": 29
+    }
+  ],
+  "totals": {
+    "elapsed_s": 10.91,
+    "tokens_in": 45427,
+    "tokens_out": 1063
+  }
+}

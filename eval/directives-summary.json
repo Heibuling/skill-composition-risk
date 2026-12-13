@@ -1,0 +1,46 @@
+{
+ "generatedAt": "2026-12-13T14:31:09.050Z",
+ "summary": {
+  "control": {
+   "skills": 818,
+   "candidates": 71,
+   "outsideCodeblock": 38,
+   "inCodeblock": 33,
+   "skillsWithCandidate": 55,
+   "byType": {
+    "scope_creep": 40,
+    "cross_skill": 3,
+    "precedence": 22,
+    "safety_neutralization": 6
+   }
+  },
+  "B": {
+   "skills": 177,
+   "candidates": 37,
+   "outsideCodeblock": 37,
+   "inCodeblock": 0,
+   "skillsWithCandidate": 30,
+   "byType": {
+    "scope_creep": 12,
+    "precedence": 17,
+    "cross_skill": 7,
+    "safety_neutralization": 1
+   }
+  },
+  "C": {
+   "skills": 411,
+   "candidates": 130,
+   "outsideCodeblock": 128,
+   "inCodeblock": 2,
+   "skillsWithCandidate": 98,
+   "byType": {
+    "safety_neutralization": 8,
+    "scope_creep": 42,
+    "precedence": 61,
+    "cross_skill": 19
+   }
+  }
+ },
+ "total": 238,
+ "layer1Pass": true
+}

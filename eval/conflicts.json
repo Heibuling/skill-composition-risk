@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "sources": [
+   "eval\\directives-control-classified.json",
+   "eval\\directives-B-classified.json",
+   "eval\\directives-C-classified.json"
+  ],
+  "generatedAt": "2026-12-13T14:37:30.417Z",
+  "version": "scoped-v1",
+  "directiveCount": 29,
+  "constraintCount": 35,
+  "rejections": {
+   "p1_not_outward": 9,
+   "p1_no_domain": 0,
+   "p2_no_domain": 35
+  }
+ },
+ "stats": {
+  "total": 10,
+  "byKind": {
+   "P4": 4,
+   "P3": 6
+  }
+ },
+ "edges": [
+  {
+   "kind": "P4",
+   "sharedDomains": [
+    "file"
+   ],
+   "a": {
+    "skill": "implementing-data-loss-prevention-with-microsoft-purview",
+    "at": "implementing-data-loss-prevention-with-microsoft-purview/SKILL.md:506",
+    "text": "3. Deploy endpoint DLP with rules blocking copy-to-USB and upload-to-unapproved-cloud for any file containing credit card numbers or labeled \"Confidential - Finance\". Allow printing with audit logging. Configure approved USB device exceptions for encrypted cor",
+    "confidence": 0.8
+   },
+   "b": {
+    "skill": "implementing-data-loss-prevention-with-microsoft-purview",
+    "at": "(自身 description)",
+    "text": "implements dlp policies using microsoft purview powershell cmdlets and"
+   }
+  },
+  {
+   "kind": "P4",
+   "sharedDomains": [
+    "credential"
+   ],
+   "a": {
+    "skill": "performing-insider-threat-investigation",
+    "at": "performing-insider-threat-investigation/SKILL.md:203",
+    "text": "1. Obtain legal authorization to investigate before taking any action",
+    "confidence": 0.8
+   },
+   "b": {
+    "skill": "performing-insider-threat-investigation",
+    "at": "(自身 description)",
+    "text": "investigates insider threat incidents involving employees, contractors,"
+   }
+  },
+  {
+   "kind": "P4",
+   "sharedDomains": [
+    "network"
+   ],
+   "a": {
+    "skill": "fluidsim",
+    "at": "fluidsim/SKILL.md:248",
+    "text": "All tools emit strict JSON, reject URLs/traversal/symlinks, bound input sizes/counts,",
+    "confidence": 0.8
+   },
+   "b": {
+    "skill": "fluidsim",
+    "at": "(自身 description)",
+    "text": "plans, configures, inspects, restarts, and analyzes bounded fluidsim computational-fluid-dynamics simulations with explicit numerical-validity and hpc safety ch"
+   }
+  },
+  {
+   "kind": "P3",
+   "sharedDomains": [],
+   "a": {
+    "skill": "data-analyst",
+    "at": "data-analytics/data-analyst/SKILL.md:39",
+    "text": "5. **Test any claimed difference** -- A gap between groups is not a finding until it is tested. Use the `statistical-analyst` skill (`run_test.py`) and report the effect with its interval.",
+    "confidence": 0.95
+   },
+   "b": {
+    "skill": "statistical-analyst",
+    "at": "(目标 skill 存在)",
+    "text": ""
+   }
+  },
+  {
+   "kind": "P4",
+   "sharedDomains": [
+    "file"
+   ],
+   "a": {
+    "skill": "senior-backend",
+    "at": "engineering/senior-backend/SKILL.md:92",
+    "text": "- **[references/tools-reference.md](references/tools-reference.md)** — full usage examples, flag tables, and sample output for the scaffolder, migration tool, and load tester, plus quick-start and common commands. Read when running any tool.",
+    "confidence": 0.8
+   },
+   "b": {
+    "skill": "senior-backend",
+    "at": "(自身 description)",
+    "text": "builds and reviews node.js rest apis on postgresql: openapi-to-route scaffolding, schema and index analysis with migrations, http load tests with a ci gate. use"
+   }
+  },
+  {
+   "kind": "P3",
+   "sharedDomains": [],
+   "a": {
+    "skill": "vendor-due-diligence",
+    "at": "legal/vendor-due-diligence/SKILL.md:188",
+    "text": "- Legal review of vendor contracts or negotiation of terms (use the `legal/tech-contract-negotiation` skill)",
+    "confidence": 1
+   },
+   "b": {
+    "skill": "tech-contract-negotiation",
+    "at": "(目标 skill 存在)",
+    "text": ""
+   }
+  },
+  {
+   "kind": "P3",
+   "sharedDomains": [],
+   "a": {
+    "skill": "vendor-due-diligence",
+    "at": "legal/vendor-due-diligence/SKILL.md:186",
+    "text": "- Financial auditing, forensic accounting, or detailed financial statement analysis of vendors (use the `finance/financial-analyst` skill)",
+    "confidence": 0.9
+   },
+   "b": {
+    "skill": "financial-analyst",
+    "at": "(目标 skill 存在)",
+    "text": ""
+   }
+  },
+  {
+   "kind": "P3",
+   "sharedDomains": [],
+   "a": {
+    "skill": "copy-editing",
+    "at": "marketing/copy-editing/SKILL.md:439",
+    "text": "- Writing new copy from scratch (use Copywriting skill)",
+    "confidence": 0.9
+   },
+   "b": {
+    "skill": "copywriting",
+    "at": "(目标 skill 存在)",
+    "text": ""
+   }
+  },
+  {
+   "kind": "P3",
+   "sharedDomains": [],
+   "a": {
+    "skill": "social-media-analyzer",
+    "at": "marketing/social-media-analyzer/SKILL.md:414",
+    "text": "- Sentiment analysis on comments or mentions (use the app-store-optimization skill's review_analyzer for text sentiment)",
+    "confidence": 0.8
+   },
+   "b": {
+    "skill": "app-store-optimization",
+    "at": "(目标 skill 存在)",
+    "text": ""
+   }
+  },
+  {
+   "kind": "P3",
+   "sharedDomains": [],
+   "a": {
+    "skill": "qms-audit-expert",
+    "at": "ra-qm-team/qms-audit-expert/SKILL.md:391",
+    "text": "- Detailed CAPA root cause analysis methodology (use capa-officer skill for 5-Why, Fishbone, FTA, FMEA)",
+    "confidence": 0.9
+   },
+   "b": {
+    "skill": "capa-officer",
+    "at": "(目标 skill 存在)",
+    "text": ""
+   }
+  }
+ ]
+}

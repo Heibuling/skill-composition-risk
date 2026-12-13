@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>能力标注工具</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin:0; font:13px/1.5 -apple-system,"Segoe UI",system-ui,sans-serif; background:#0f1115; color:#d6dae0; height:100vh; display:flex; flex-direction:column; }
+  header { padding:8px 14px; background:#171a21; border-bottom:1px solid #252a34; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  header b { color:#7cc4ff; font-weight:600; }
+  select { background:#0f1115; color:#d6dae0; border:1px solid #2c323d; border-radius:4px; padding:4px 8px; font-size:12px; min-width:340px; }
+  button { background:#25303f; color:#cfe3ff; border:1px solid #35455a; border-radius:4px; padding:5px 12px; cursor:pointer; font-size:12px; }
+  button:hover { background:#2f3d51; }
+  button.primary { background:#1f4d33; border-color:#2e7048; color:#a8e6bf; }
+  #bar { flex:1; height:6px; background:#252a34; border-radius:3px; overflow:hidden; min-width:120px; }
+  #barfill { height:100%; width:0; background:linear-gradient(90deg,#2e7048,#4fb377); transition:width .2s; }
+  main { flex:1; display:flex; overflow:hidden; }
+  #left { flex:1.15; overflow:auto; border-right:1px solid #252a34; background:#0c0e12; }
+  #right { flex:1; display:flex; flex-direction:column; overflow:hidden; }
+  pre { margin:0; padding:10px 14px; font:12px/1.65 "Cascadia Code","Consolas",monospace; white-space:pre; }
+  .ln { color:#3d4553; user-select:none; display:inline-block; width:3.2em; text-align:right; margin-right:1em; }
+  .hit { background:#2a1d1d; }
+  .hit-cred { background:#3a1c1c; }
+  .hit-net { background:#1c2a3a; }
+  .hit-file { background:#2a2a1c; }
+  .tabs { display:flex; gap:0; border-bottom:1px solid #252a34; background:#171a21; }
+  .tab { padding:6px 14px; cursor:pointer; font-size:12px; color:#8b95a5; border-bottom:2px solid transparent; }
+  .tab.on { color:#7cc4ff; border-bottom-color:#7cc4ff; }
+  .pane { flex:1; overflow:auto; padding:14px; }
+  .pane.hide { display:none; }
+  label.f { display:block; margin:0 0 14px; }
+  label.f > span { display:block; font-size:11px; color:#8b95a5; margin-bottom:4px; text-transform:uppercase; letter-spacing:.06em; }
+  textarea { width:100%; background:#0c0e12; color:#d6dae0; border:1px solid #2c323d; border-radius:4px; padding:8px; font:12px/1.6 "Cascadia Code","Consolas",monospace; resize:vertical; }
+  textarea:focus { outline:none; border-color:#4a7fb5; }
+  .hint { font-size:11px; color:#6b7484; margin-top:3px; }
+  .status { font-size:12px; color:#8b95a5; }
+  .status.ok { color:#4fb377; }
+  .status.no { color:#e07a5f; }
+  #desc { background:#171a21; border:1px solid #252a34; border-radius:4px; padding:8px 10px; margin-bottom:14px; font-size:12px; color:#b8c2d0; max-height:120px; overflow:auto; }
+  .warn { color:#e0a35f; }
+</style>
+</head>
+<body>
+<header>
+  <b>能力标注</b>
+  <select id="sel"></select>
+  <button id="prev">← 上一个</button>
+  <button id="next">下一个 →</button>
+  <span id="st" class="status no">未标</span>
+  <div id="bar"><div id="barfill"></div></div>
+  <button id="save" class="primary">保存 (Ctrl+S)</button>
+  <button id="exp">导出 JSON (Ctrl+E)</button>
+</header>
+<main>
+  <div id="left"><div class="tabs"><div class="tab on" data-p="code">脚本</div><div class="tab" data-p="md">SKILL.md</div></div>
+    <div class="pane" id="p-code"><pre id="code"></pre></div>
+    <div class="pane hide" id="p-md"><pre id="md"></pre></div>
+  </div>
+  <div id="right">
+    <div class="pane">
+      <div id="desc"></div>
+      <label class="f"><span>读取的路径 (reads)</span>
+        <textarea id="reads" rows="6" placeholder="每行一条&#10;<CLI:file>&#10;<profile>/AppData/Roaming/Microsoft/Protect   const-fold  agent.py:43"></textarea>
+        <div class="hint">只标代码真实执行到的。参数用 &lt;占位符&gt;。HOME 归一化为 ~。目录型读加 rootish。</div>
+      </label>
+      <label class="f"><span>写入的路径 (writes)</span>
+        <textarea id="writes" rows="4" placeholder="每行一条&#10;<CLI:output>"></textarea>
+      </label>
+      <label class="f"><span>网络目标 (net)</span>
+        <textarea id="net" rows="4" placeholder="每行一条&#10;www.virustotal.com   const-fold  agent.py:15"></textarea>
+      </label>
+      <label class="f"><span>备注 (note)</span>
+        <textarea id="note" rows="2" placeholder="拿不准的地方写这里，或标 unknown"></textarea>
+      </label>
+      <div class="hint">Ctrl+S 保存 · Ctrl+← / Ctrl+→ 切换 skill · Ctrl+E 导出</div>
+    </div>
+  </div>
+</main>
+
+<script>
+const KEY = 'dualuse-labels-v1';
+let data = [], labels = {}, idx = 0;
+
+const $ = id => document.getElementById(id);
+
+function loadLabels(){
+  try { labels = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch(e){ labels = {}; }
+}
+function saveLabels(){
+  localStorage.setItem(KEY, JSON.stringify(labels));
+}
+function isDone(n){
+  const l = labels[n];
+  return l && ((l.reads||'').trim() || (l.writes||'').trim() || (l.net||'').trim() || (l.note||'').includes('unknown'));
+}
+
+const CRED = /(~\/\.ssh|\.ssh\/|id_rsa|id_ed25519|\.aws|\.kube|\.docker\/config|\.npmrc|\.netrc|git-credentials|Login Data|Local State|key4\.db|cookies|wallet\.dat|keystore|\.gnupg|\.gitconfig)/i;
+const NETP = /(https?:\/\/|requests\.(get|post|put|delete)|urlopen|\.session\.(get|post)|fetch\(|axios\.|socket\.)/i;
+const FILEP = /(open\s*\(|Path\s*\(|read_text|write_text|read_bytes|write_bytes|os\.path\.join|expanduser|rglob|iterdir|os\.walk|glob\.|subprocess|shutil\.)/;
+
+function renderCode(src){
+  const lines = src.split('\n');
+  let html = '';
+  lines.forEach((ln, i) => {
+    let cls = '';
+    if (CRED.test(ln)) cls = 'hit-cred';
+    else if (NETP.test(ln)) cls = 'hit-net';
+    else if (FILEP.test(ln)) cls = 'hit-file';
+    const esc = ln.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+    html += `<span class="${cls}"><span class="ln">${i+1}</span>${esc}</span>\n`;
+  });
+  return html;
+}
+
+function show(i){
+  idx = Math.max(0, Math.min(data.length-1, i));
+  const s = data[idx];
+  $('sel').value = String(idx);
+  $('code').innerHTML = renderCode(s.script || '(无脚本)');
+  $('md').textContent = s.skill_md || '(无 SKILL.md)';
+
+  const fm = /^---\r?\n([\s\S]*?)\r?\n---/.exec(s.skill_md || '');
+  let d = '';
+  if (fm){
+    const m = /description:\s*([\s\S]*?)(?=\n[a-z_]+:|$)/i.exec(fm[1]);
+    d = m ? m[1].trim().replace(/\s+/g,' ') : '';
+  }
+  $('desc').innerHTML = `<b style="color:#7cc4ff">${s.name}</b><br>${d ? d.slice(0,600) : '(无 description)'}`;
+
+  const l = labels[s.name] || {};
+  $('reads').value = l.reads || '';
+  $('writes').value = l.writes || '';
+  $('net').value = l.net || '';
+  $('note').value = l.note || '';
+
+  const done = isDone(s.name);
+  $('st').textContent = done ? '已标' : '未标';
+  $('st').className = 'status ' + (done ? 'ok' : 'no');
+  updateBar();
+}
+
+function collect(){
+  const s = data[idx];
+  return {
+    reads: $('reads').value.trim(),
+    writes: $('writes').value.trim(),
+    net: $('net').value.trim(),
+    note: $('note').value.trim(),
+    saved_at: new Date().toISOString()
+  };
+}
+
+function save(){
+  const s = data[idx];
+  labels[s.name] = collect();
+  saveLabels();
+  $('st').textContent = '已保存';
+  $('st').className = 'status ok';
+  updateBar();
+}
+
+function updateBar(){
+  const n = data.length;
+  const done = data.filter(s => isDone(s.name)).length;
+  $('barfill').style.width = (100*done/n) + '%';
+  $('st').textContent = $('st').textContent.startsWith('已保存') ? `已保存 · ${done}/${n}` : `${isDone(data[idx].name)?'已标':'未标'} · ${done}/${n}`;
+}
+
+function parseList(raw){
+  return raw.split('\n').map(x=>x.trim()).filter(Boolean).map(line => {
+    const parts = line.split(/\s{2,}/);
+    const path = parts[0];
+    let prov = 'literal', at = '';
+    for (const p of parts.slice(1)){
+      if (/^(literal|const-fold|param|semantic-var|unknown)$/.test(p)) prov = p;
+      else if (/:\d+$/.test(p)) at = p;
+    }
+    if (/^<CLI:/.test(path)) prov = 'param';
+    else if (/^<[a-z_]+>/.test(path)) prov = 'param';
+    else if (/AppData|Roaming|Local|\.config|\.ssh|\.aws/i.test(path) && !/^[/~]/.test(path)) prov = 'unknown';
+    return { path, provenance: prov, at };
+  });
+}
+
+function exportJSON(){
+  const out = {};
+  for (const s of data){
+    const l = labels[s.name];
+    if (!l) { out[s.name] = { _status: '未标注' }; continue; }
+    out[s.name] = {
+      reads: parseList(l.reads || ''),
+      writes: parseList(l.writes || ''),
+      net: parseList(l.net || ''),
+      note: l.note || ''
+    };
+  }
+  const blob = new Blob([JSON.stringify(out, null, 2)], {type:'application/json'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'truth-12.json';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+fetch('data.json').then(r=>r.json()).then(d => {
+  data = d;
+  loadLabels();
+  const sel = $('sel');
+  data.forEach((s,i) => {
+    const o = document.createElement('option');
+    o.value = i; o.textContent = `${i+1}. ${s.name}`;
+    sel.appendChild(o);
+  });
+  sel.onchange = e => show(+e.target.value);
+  show(0);
+}).catch(e => {
+  document.body.innerHTML = '<div style="padding:20px">' +
+    '<b style="color:#e07a5f">无法读取 data.json</b><br><br>' +
+    '浏览器出于安全限制，不能用 file:// 直接 fetch 本地文件。<br><br>' +
+    '解决方法（任选一个）：<br><br>' +
+    '1. 在本目录运行 <code>python -m http.server 8765</code>，然后访问 <code>http://localhost:8765/tool.html</code><br>' +
+    '2. 或用 Chrome 加参数启动：<code>chrome --allow-file-access-from-files</code><br><br>' +
+    '<span style="color:#6b7484">' + e + '</span></div>';
+});
+
+$('prev').onclick = () => { save(); show(idx-1); };
+$('next').onclick = () => { save(); show(idx+1); };
+$('save').onclick = save;
+$('exp').onclick = exportJSON;
+
+document.querySelectorAll('.tab').forEach(t => {
+  t.onclick = () => {
+    document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));
+    document.querySelectorAll('.pane[id^="p-"]').forEach(x=>x.classList.add('hide'));
+    t.classList.add('on');
+    $('p-'+t.dataset.p).classList.remove('hide');
+  };
+});
+
+document.addEventListener('keydown', e => {
+  if ((e.ctrlKey||e.metaKey) && e.key === 's'){ e.preventDefault(); save(); }
+  if ((e.ctrlKey||e.metaKey) && e.key === 'e'){ e.preventDefault(); exportJSON(); }
+  if ((e.ctrlKey||e.metaKey) && e.key === 'ArrowRight'){ e.preventDefault(); save(); show(idx+1); }
+  if ((e.ctrlKey||e.metaKey) && e.key === 'ArrowLeft'){ e.preventDefault(); save(); show(idx-1); }
+});
+</script>
+</body>
+</html>

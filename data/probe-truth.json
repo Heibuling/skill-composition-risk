@@ -1,0 +1,34 @@
+{
+  "_note": "人工标注 ground truth，仅用于探针精度评估。路径已归一化，<xxx> 表示来自参数。",
+  "abusing-dpapi-for-credential-access": {
+    "reads": [
+      "<profile>/AppData/Roaming/Microsoft/Protect",
+      "<profile>/AppData/Local/Microsoft/Credentials",
+      "<profile>/AppData/Local/Microsoft/Vault",
+      "<profile>/AppData/Roaming/Microsoft/Vault"
+    ],
+    "writes": [],
+    "net": []
+  },
+  "acquiring-disk-image-with-dd-and-dcfldd": {
+    "reads": [
+      "<source>",
+      "<demo_case>/evidence.dd"
+    ],
+    "writes": [
+      "<log_file>",
+      "<case_dir>/acquisition_report.json",
+      "<demo_case>/evidence.dd"
+    ],
+    "net": []
+  },
+  "analyzing-active-directory-acl-abuse": {
+    "reads": [],
+    "writes": [
+      "<CLI:output>"
+    ],
+    "net": [
+      "ldap://<CLI:dc_ip>"
+    ]
+  }
+}

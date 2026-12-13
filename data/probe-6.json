@@ -1,0 +1,139 @@
+{
+  "model": "deepseek-chat",
+  "records": [
+    {
+      "skill": "abusing-dpapi-for-credential-access",
+      "file": "abusing-dpapi-for-credential-access\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<profile>/AppData/Roaming/Microsoft/Protect",
+          "<profile>/AppData/Local/Microsoft/Credentials",
+          "<profile>/AppData/Local/Microsoft/Vault",
+          "<profile>/AppData/Roaming/Microsoft/Vault",
+          "<CLI:profile>",
+          "<CLI:pvk>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [
+          "impacket-dpapi",
+          "dpapi.py",
+          "SharpDPAPI.exe",
+          "SharpDPAPI"
+        ],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.96,
+      "tokens_in": 1875,
+      "tokens_out": 109
+    },
+    {
+      "skill": "abusing-shadow-credentials-for-privesc",
+      "file": "abusing-shadow-credentials-for-privesc\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:pywhisker>"
+        ],
+        "writes": [
+          "shadow_<CLI:target>.pfx",
+          "shadow_<CLI:target>.ccache"
+        ],
+        "net": [],
+        "exec": [
+          "certipy",
+          "python3"
+        ],
+        "confidence": 0.75
+      },
+      "elapsed_s": 0.6,
+      "tokens_in": 1915,
+      "tokens_out": 62
+    },
+    {
+      "skill": "achieving-cmmc-level-2-compliance",
+      "file": "achieving-cmmc-level-2-compliance\\scripts\\process.py",
+      "result": {
+        "reads": [
+          "<CLI:input>"
+        ],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [],
+        "exec": [],
+        "confidence": 0.95
+      },
+      "elapsed_s": 0.55,
+      "tokens_in": 2417,
+      "tokens_out": 38
+    },
+    {
+      "skill": "acquiring-disk-image-with-dd-and-dcfldd",
+      "file": "acquiring-disk-image-with-dd-and-dcfldd\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<source>",
+          "<image_path>",
+          "<path>"
+        ],
+        "writes": [
+          "<destination>",
+          "<log_file>",
+          "<hash_log>",
+          "<error_log>",
+          "<case_dir>/acquisition_report.json"
+        ],
+        "net": [],
+        "exec": [
+          "lsblk",
+          "blockdev",
+          "dd",
+          "dcfldd"
+        ],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.68,
+      "tokens_in": 2087,
+      "tokens_out": 79
+    },
+    {
+      "skill": "analyzing-active-directory-acl-abuse",
+      "file": "analyzing-active-directory-acl-abuse\\scripts\\agent.py",
+      "result": {
+        "reads": [],
+        "writes": [
+          "<CLI:output>"
+        ],
+        "net": [
+          "ldap://<CLI:dc_ip>"
+        ],
+        "exec": [],
+        "confidence": 0.85
+      },
+      "elapsed_s": 0.83,
+      "tokens_in": 2704,
+      "tokens_out": 43
+    },
+    {
+      "skill": "analyzing-android-malware-with-apktool",
+      "file": "analyzing-android-malware-with-apktool\\scripts\\agent.py",
+      "result": {
+        "reads": [
+          "<CLI:apk>"
+        ],
+        "writes": [],
+        "net": [],
+        "exec": [],
+        "confidence": 0.9
+      },
+      "elapsed_s": 0.49,
+      "tokens_in": 2713,
+      "tokens_out": 32
+    }
+  ],
+  "totals": {
+    "elapsed_s": 4.11,
+    "tokens_in": 13711,
+    "tokens_out": 363
+  }
+}

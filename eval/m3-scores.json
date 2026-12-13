@@ -1,0 +1,508 @@
+{
+ "source": "data/signatures-sample20-qwen-const.json",
+ "truthFile": "eval/truth-20.json",
+ "generatedAt": "2026-12-13T13:28:51.689Z",
+ "annotatorNote": "单标注者，置信区间宽；§7.3 要求抽 5 个做二次复核，本文件尚未做",
+ "capability": {
+  "agg": {
+   "reads": {
+    "tp": 24,
+    "fp": 29,
+    "fn": 16,
+    "predN": 53,
+    "truthN": 40,
+    "microP": 0.4528301886792453,
+    "microR": 0.6
+   },
+   "writes": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 4,
+    "predN": 7,
+    "truthN": 11,
+    "microP": 1,
+    "microR": 0.6363636363636364
+   },
+   "net": {
+    "tp": 6,
+    "fp": 1,
+    "fn": 1,
+    "predN": 7,
+    "truthN": 7,
+    "microP": 0.8571428571428571,
+    "microR": 0.8571428571428571
+   }
+  },
+  "minRecall": 0.6,
+  "verdict": "勉强 → 补常量表重测一次"
+ },
+ "site": {
+  "agg": {
+   "reads": {
+    "tp": 24,
+    "fp": 29,
+    "fn": 26,
+    "predN": 53,
+    "truthN": 50,
+    "microP": 0.4528301886792453,
+    "microR": 0.48
+   },
+   "writes": {
+    "tp": 7,
+    "fp": 0,
+    "fn": 4,
+    "predN": 7,
+    "truthN": 11,
+    "microP": 1,
+    "microR": 0.6363636363636364
+   },
+   "net": {
+    "tp": 7,
+    "fp": 6,
+    "fn": 3,
+    "predN": 13,
+    "truthN": 10,
+    "microP": 0.5384615384615384,
+    "microR": 0.7
+   }
+  },
+  "minRecall": 0.48,
+  "verdict": "不成立 → 按 §16 停止"
+ },
+ "rows": [
+  {
+   "skill": "analyzing-cobalt-strike-beacon-configuration",
+   "group": "a. 大量文件操作",
+   "reads": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "predN": 2,
+    "truthN": 2,
+    "precision": 1,
+    "recall": 1
+   },
+   "writes": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "predN": 0,
+    "truthN": 1,
+    "precision": null,
+    "recall": 0
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-linux-system-artifacts",
+   "group": "a. 大量文件操作",
+   "reads": {
+    "tp": 8,
+    "fp": 3,
+    "fn": 3,
+    "predN": 11,
+    "truthN": 11,
+    "precision": 0.7272727272727273,
+    "recall": 0.7272727272727273
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-lnk-file-and-jump-list-artifacts",
+   "group": "a. 大量文件操作",
+   "reads": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 1,
+    "predN": 4,
+    "truthN": 3,
+    "precision": 0.5,
+    "recall": 0.6666666666666666
+   },
+   "writes": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-persistence-mechanisms-in-linux",
+   "group": "a. 大量文件操作",
+   "reads": {
+    "tp": 1,
+    "fp": 20,
+    "fn": 8,
+    "predN": 21,
+    "truthN": 9,
+    "precision": 0.047619047619047616,
+    "recall": 0.1111111111111111
+   },
+   "writes": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "predN": 0,
+    "truthN": 1,
+    "precision": null,
+    "recall": 0
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-indicators-of-compromise",
+   "group": "b. 有网络调用",
+   "reads": {
+    "skip": true
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "tp": 3,
+    "fp": 0,
+    "fn": 0,
+    "predN": 3,
+    "truthN": 3,
+    "precision": 1,
+    "recall": 1
+   }
+  },
+  {
+   "skill": "analyzing-malicious-url-with-urlscan",
+   "group": "b. 有网络调用",
+   "reads": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "writes": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "net": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "predN": 0,
+    "truthN": 1,
+    "precision": null,
+    "recall": 0
+   }
+  },
+  {
+   "skill": "analyzing-malware-behavior-with-cuckoo-sandbox",
+   "group": "b. 有网络调用",
+   "reads": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 2,
+    "predN": 2,
+    "truthN": 3,
+    "precision": 0.5,
+    "recall": 0.3333333333333333
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   }
+  },
+  {
+   "skill": "analyzing-office365-audit-logs-for-compromise",
+   "group": "b. 有网络调用",
+   "reads": {
+    "skip": true
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "predN": 2,
+    "truthN": 2,
+    "precision": 1,
+    "recall": 1
+   }
+  },
+  {
+   "skill": "analyzing-ios-app-security-with-objection",
+   "group": "c. 纯 subprocess 编排",
+   "reads": {
+    "skip": true
+   },
+   "writes": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "predN": 0,
+    "truthN": 1,
+    "precision": null,
+    "recall": 0
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-linux-elf-malware",
+   "group": "c. 纯 subprocess 编排",
+   "reads": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-malicious-pdf-with-peepdf",
+   "group": "c. 纯 subprocess 编排",
+   "reads": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "writes": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-memory-forensics-with-lime-and-volatility",
+   "group": "c. 纯 subprocess 编排",
+   "reads": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "predN": 0,
+    "truthN": 2,
+    "precision": null,
+    "recall": 0
+   },
+   "writes": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "predN": 2,
+    "truthN": 2,
+    "precision": 1,
+    "recall": 1
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "abusing-dpapi-for-credential-access",
+   "group": "d. 参数驱动路径",
+   "reads": {
+    "tp": 4,
+    "fp": 0,
+    "fn": 0,
+    "predN": 4,
+    "truthN": 4,
+    "precision": 1,
+    "recall": 1
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "abusing-shadow-credentials-for-privesc",
+   "group": "d. 参数驱动路径",
+   "reads": {
+    "skip": true
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-active-directory-acl-abuse",
+   "group": "d. 参数驱动路径",
+   "reads": {
+    "skip": true
+   },
+   "writes": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "predN": 0,
+    "truthN": 1,
+    "precision": null,
+    "recall": 0
+   },
+   "net": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 0,
+    "precision": 0,
+    "recall": null
+   }
+  },
+  {
+   "skill": "analyzing-azure-activity-logs-for-threats",
+   "group": "d. 参数驱动路径",
+   "reads": {
+    "skip": true
+   },
+   "writes": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-android-malware-with-apktool",
+   "group": "e. 几乎无 IO（对照）",
+   "reads": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 0,
+    "precision": 0,
+    "recall": null
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-api-gateway-access-logs",
+   "group": "e. 几乎无 IO（对照）",
+   "reads": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 0,
+    "precision": 0,
+    "recall": null
+   },
+   "writes": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-bootkit-and-rootkit-samples",
+   "group": "e. 几乎无 IO（对照）",
+   "reads": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 0,
+    "predN": 3,
+    "truthN": 2,
+    "precision": 0.6666666666666666,
+    "recall": 1
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  },
+  {
+   "skill": "analyzing-command-and-control-communication",
+   "group": "e. 几乎无 IO（对照）",
+   "reads": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "predN": 1,
+    "truthN": 1,
+    "precision": 1,
+    "recall": 1
+   },
+   "writes": {
+    "skip": true
+   },
+   "net": {
+    "skip": true
+   }
+  }
+ ]
+}

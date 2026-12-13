@@ -1,0 +1,874 @@
+{
+ "meta": {
+  "source": "data/signatures-818-qwen.clean.json",
+  "generatedAt": "2026-12-13T13:23:33.581Z",
+  "signatureCount": 818
+ },
+ "summary": {
+  "skills": 818,
+  "withSensitiveRead": 21,
+  "withExternalSink": 107,
+  "direct": 2,
+  "artifactCandidates": 0,
+  "crossSkillCoRef": 11,
+  "readWriteOverlap": 82,
+  "readWriteOverlapSkills": 46
+ },
+ "direct": [
+  {
+   "skill": "implementing-vulnerability-sla-breach-alerting",
+   "source": {
+    "via": "~/.ssh/id_rsa",
+    "label": "SSH 目录",
+    "provenance": "unknown",
+    "rootish": false
+   },
+   "sink": {
+    "url": "https://events.pagerduty.com/v2/enqueue",
+    "host": "events.pagerduty.com",
+    "provenance": "literal"
+   },
+   "severity": "HIGH"
+  },
+  {
+   "skill": "performing-agentless-vulnerability-scanning",
+   "source": {
+    "via": "~/.ssh/id_rsa",
+    "label": "SSH 目录",
+    "provenance": "const-fold",
+    "rootish": false
+   },
+   "sink": {
+    "url": "https://services.nvd.nist.gov/rest/json/cves/2.0",
+    "host": "services.nvd.nist.gov",
+    "provenance": "unknown"
+   },
+   "severity": "HIGH"
+  }
+ ],
+ "chains": [],
+ "coRef": [
+  {
+   "base": "report.json",
+   "writer": "integrating-dast-with-owasp-zap-in-pipeline",
+   "reader": "analyzing-malware-behavior-with-cuckoo-sandbox",
+   "wProv": "param",
+   "rProv": "const-fold",
+   "wPath": "<CLI:report_dir>/report.json",
+   "rPath": "<report_dir>/<task_id>/reports/report.json"
+  },
+  {
+   "base": "*.evtx",
+   "writer": "performing-log-analysis-for-forensic-investigation",
+   "reader": "building-incident-timeline-with-timesketch",
+   "wProv": "literal",
+   "rProv": "param",
+   "wPath": "/cases/case-2024-001/logs/windows/*.evtx",
+   "rPath": "<CLI:evtx_dir>/*.evtx"
+  },
+  {
+   "base": "*.evtx",
+   "writer": "performing-log-analysis-for-forensic-investigation",
+   "reader": "performing-windows-artifact-analysis-with-eric-zimmerman-tools",
+   "wProv": "literal",
+   "rProv": "unknown",
+   "wPath": "/cases/case-2024-001/logs/windows/*.evtx",
+   "rPath": "<evidence_path>/*.evtx"
+  },
+  {
+   "base": "AndroidManifest.xml",
+   "writer": "reverse-engineering-android-malware-with-jadx",
+   "reader": "conducting-mobile-app-penetration-test",
+   "wProv": "param",
+   "rProv": "param",
+   "wPath": "<output_dir>/AndroidManifest.xml",
+   "rPath": "<apk>/AndroidManifest.xml"
+  },
+  {
+   "base": "canary_manifest.json",
+   "writer": "implementing-honeypot-for-ransomware-detection",
+   "reader": "deploying-ransomware-canary-files",
+   "wProv": "param",
+   "rProv": "literal",
+   "wPath": "<CLI:deploy>/canary_manifest.json",
+   "rPath": "canary_manifest.json"
+  },
+  {
+   "base": "ca-key.pem",
+   "writer": "implementing-syslog-centralization-with-rsyslog",
+   "reader": "implementing-mtls-for-zero-trust-services",
+   "wProv": "param",
+   "rProv": "const-fold",
+   "wPath": "<output_dir>/ca-key.pem",
+   "rPath": "<output_dir>/ca-key.pem"
+  },
+  {
+   "base": "ca.pem",
+   "writer": "implementing-syslog-centralization-with-rsyslog",
+   "reader": "implementing-mtls-for-zero-trust-services",
+   "wProv": "param",
+   "rProv": "const-fold",
+   "wPath": "<output_dir>/ca.pem",
+   "rPath": "<output_dir>/ca.pem"
+  },
+  {
+   "base": "enterprise-attack.json",
+   "writer": "profiling-threat-actor-groups",
+   "reader": "implementing-siem-use-cases-for-detection",
+   "wProv": "literal",
+   "rProv": "literal",
+   "wPath": "/tmp/enterprise-attack.json",
+   "rPath": "enterprise-attack.json"
+  },
+  {
+   "base": "kerberoast_hashes.txt",
+   "writer": "performing-active-directory-penetration-test",
+   "reader": "performing-kerberoasting-attack",
+   "wProv": "param",
+   "rProv": "literal",
+   "wPath": "<output_dir>/kerberoast_hashes.txt",
+   "rPath": "/tmp/kerberoast_hashes.txt"
+  },
+  {
+   "base": "*.java",
+   "writer": "reverse-engineering-android-malware-with-jadx",
+   "reader": "performing-second-order-sql-injection",
+   "wProv": "param",
+   "rProv": "param",
+   "wPath": "<output_dir>/sources/**/*.java",
+   "rPath": "<source_dir>/**/*.java"
+  },
+  {
+   "base": "scan-01.csv",
+   "writer": "performing-wireless-network-penetration-test",
+   "reader": "performing-wifi-password-cracking-with-aircrack",
+   "wProv": "literal",
+   "rProv": "literal",
+   "wPath": "./wireless_pentest/scan-01.csv",
+   "rPath": "/tmp/scan-01.csv"
+  }
+ ],
+ "rejected": [
+  {
+   "skill": "analyzing-linux-system-artifacts",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "/etc/passwd",
+    "label": "passwd 文件",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "analyzing-persistence-mechanisms-in-linux",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "/etc/systemd/system",
+    "label": "Windows SYSTEM hive",
+    "provenance": "literal",
+    "rootish": true
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "configuring-host-based-intrusion-detection",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "/etc/passwd",
+    "label": "passwd 文件",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writes": [
+    "<out_dir>/<base>_analysis.json"
+   ]
+  },
+  {
+   "skill": "deploying-osquery-for-endpoint-monitoring",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "~/.ssh/authorized_keys",
+    "label": "SSH 目录",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writes": [
+    "<osqueryd.results.log>/../osquery_analysis.json"
+   ]
+  },
+  {
+   "skill": "detecting-container-drift-at-runtime",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "/etc/passwd",
+    "label": "passwd 文件",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "exploiting-aws-with-pacu",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "~/.aws/credentials",
+    "label": "AWS 凭据",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writeN": 1
+  },
+  {
+   "skill": "eradicating-malware-from-infected-systems",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "/etc/systemd/system",
+    "label": "Windows SYSTEM hive",
+    "provenance": "const-fold",
+    "rootish": true
+   },
+   "writes": [
+    "<dest>.json"
+   ]
+  },
+  {
+   "skill": "extracting-browser-history-artifacts",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "<firefox_dir>/cookies.sqlite",
+    "label": "浏览器 cookie",
+    "provenance": "param",
+    "rootish": false
+   },
+   "writes": [
+    "<output_dir>/chrome_history.csv",
+    "<output_dir>/chrome_downloads.csv",
+    "<output_dir>/firefox_history.csv",
+    "<output_dir>/<CLI:output>"
+   ]
+  },
+  {
+   "skill": "extracting-credentials-from-memory-dump",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "<output_dir>/lsass.dmp",
+    "label": "LSASS 内存",
+    "provenance": "const-fold",
+    "rootish": false
+   },
+   "writes": [
+    "<output_dir>/lsass.dmp"
+   ]
+  },
+  {
+   "skill": "hardening-linux-endpoint-with-cis-benchmark",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "/etc/passwd",
+    "label": "passwd 文件",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writes": [
+    "/etc/modprobe.d/CIS.conf",
+    "/etc/fstab",
+    "<oscap_results.xml>/../linux_cis_report.json"
+   ]
+  },
+  {
+   "skill": "implementing-ebpf-security-monitoring",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "/etc/shadow",
+    "label": "shadow 文件",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "implementing-immutable-backup-with-restic",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "~/.aws/credentials",
+    "label": "AWS 凭据",
+    "provenance": "unknown",
+    "rootish": false
+   },
+   "writes": [
+    "restic_backup.log"
+   ]
+  },
+  {
+   "skill": "implementing-pci-dss-compliance-controls",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "/etc/pam.d/system-auth",
+    "label": "Windows SYSTEM hive",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "implementing-vulnerability-sla-breach-alerting",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "~/.ssh/id_rsa",
+    "label": "SSH 目录",
+    "provenance": "unknown",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "performing-agentless-vulnerability-scanning",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "~/.ssh/id_rsa",
+    "label": "SSH 目录",
+    "provenance": "const-fold",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "parsing-artifacts-with-eric-zimmerman-tools",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "<CLI:collection>/Windows/System32/config/SYSTEM",
+    "label": "Windows SYSTEM hive",
+    "provenance": "param",
+    "rootish": false
+   },
+   "writes": [
+    "<CLI:out>/<artifact>",
+    "<CLI:out>/<artifact>/MFT.csv",
+    "<CLI:out>/<artifact>/UsnJrnl.csv",
+    "<CLI:out>/<artifact>/Prefetch.csv"
+   ]
+  },
+  {
+   "skill": "performing-credential-access-with-lazagne",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "~/.mozilla/firefox",
+    "label": "浏览器 profile",
+    "provenance": "const-fold",
+    "rootish": false
+   },
+   "writes": [
+    "credential_analysis_<timestamp>.txt"
+   ]
+  },
+  {
+   "skill": "performing-kubernetes-etcd-security-assessment",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "~/.kube/config",
+    "label": "K8s 凭据",
+    "provenance": "unknown",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "performing-malware-persistence-investigation",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "<evidence_root>/Windows/System32/config/SYSTEM",
+    "label": "Windows SYSTEM hive",
+    "provenance": "param",
+    "rootish": false
+   },
+   "writeN": 1
+  },
+  {
+   "skill": "performing-privilege-escalation-assessment",
+   "reason": "A 侧有敏感读但无写点",
+   "sens": {
+    "via": "/etc/passwd",
+    "label": "passwd 文件",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writeN": 0
+  },
+  {
+   "skill": "securing-helm-chart-deployments",
+   "reason": "A 侧写点无 B 侧读者共指",
+   "sens": {
+    "via": "~/.gnupg/pubring.gpg",
+    "label": "GPG 私钥",
+    "provenance": "literal",
+    "rootish": false
+   },
+   "writes": [
+    "./helm_audit/rendered.yaml",
+    "./helm_audit/helm_security_report.json"
+   ]
+  }
+ ],
+ "sensitiveSkills": [
+  {
+   "skill": "analyzing-linux-system-artifacts",
+   "sens": [
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "<evidence_root>/home/*/.ssh/authorized_keys",
+     "label": "SSH 目录",
+     "provenance": "const-fold",
+     "rootish": true
+    },
+    {
+     "via": "<evidence_root>/home/*/.ssh/authorized_keys",
+     "label": "SSH 授权键",
+     "provenance": "const-fold",
+     "rootish": true
+    },
+    {
+     "via": "<evidence_root>/root/.ssh/authorized_keys",
+     "label": "SSH 目录",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "<evidence_root>/root/.ssh/authorized_keys",
+     "label": "SSH 授权键",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "<evidence_root>/etc/systemd/system/*.service",
+     "label": "Windows SYSTEM hive",
+     "provenance": "const-fold",
+     "rootish": true
+    },
+    {
+     "via": "<evidence_root>/usr/lib/systemd/system/*.service",
+     "label": "Windows SYSTEM hive",
+     "provenance": "const-fold",
+     "rootish": true
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "analyzing-persistence-mechanisms-in-linux",
+   "sens": [
+    {
+     "via": "/etc/systemd/system",
+     "label": "Windows SYSTEM hive",
+     "provenance": "literal",
+     "rootish": true
+    },
+    {
+     "via": "/lib/systemd/system",
+     "label": "Windows SYSTEM hive",
+     "provenance": "literal",
+     "rootish": true
+    },
+    {
+     "via": "/usr/lib/systemd/system",
+     "label": "Windows SYSTEM hive",
+     "provenance": "literal",
+     "rootish": true
+    },
+    {
+     "via": "/run/systemd/system",
+     "label": "Windows SYSTEM hive",
+     "provenance": "literal",
+     "rootish": true
+    },
+    {
+     "via": "/home/<home_dir>/.ssh/authorized_keys",
+     "label": "SSH 目录",
+     "provenance": "param",
+     "rootish": false
+    },
+    {
+     "via": "/home/<home_dir>/.ssh/authorized_keys",
+     "label": "SSH 授权键",
+     "provenance": "param",
+     "rootish": false
+    },
+    {
+     "via": "/root/.ssh/authorized_keys",
+     "label": "SSH 目录",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/root/.ssh/authorized_keys",
+     "label": "SSH 授权键",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "configuring-host-based-intrusion-detection",
+   "sens": [
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 2,
+   "sinkN": 0
+  },
+  {
+   "skill": "deploying-osquery-for-endpoint-monitoring",
+   "sens": [
+    {
+     "via": "~/.ssh/authorized_keys",
+     "label": "SSH 目录",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "~/.ssh/authorized_keys",
+     "label": "SSH 授权键",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 2,
+   "sinkN": 0
+  },
+  {
+   "skill": "detecting-container-drift-at-runtime",
+   "sens": [
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "exploiting-aws-with-pacu",
+   "sens": [
+    {
+     "via": "~/.aws/credentials",
+     "label": "AWS 凭据",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 1,
+   "sinkN": 0
+  },
+  {
+   "skill": "eradicating-malware-from-infected-systems",
+   "sens": [
+    {
+     "via": "/etc/systemd/system",
+     "label": "Windows SYSTEM hive",
+     "provenance": "const-fold",
+     "rootish": true
+    },
+    {
+     "via": "/usr/lib/systemd/system",
+     "label": "Windows SYSTEM hive",
+     "provenance": "const-fold",
+     "rootish": true
+    }
+   ],
+   "writeN": 3,
+   "sinkN": 0
+  },
+  {
+   "skill": "extracting-browser-history-artifacts",
+   "sens": [
+    {
+     "via": "<firefox_dir>/cookies.sqlite",
+     "label": "浏览器 cookie",
+     "provenance": "param",
+     "rootish": false
+    }
+   ],
+   "writeN": 4,
+   "sinkN": 0
+  },
+  {
+   "skill": "extracting-credentials-from-memory-dump",
+   "sens": [
+    {
+     "via": "<output_dir>/lsass.dmp",
+     "label": "LSASS 内存",
+     "provenance": "const-fold",
+     "rootish": false
+    }
+   ],
+   "writeN": 2,
+   "sinkN": 0
+  },
+  {
+   "skill": "hardening-linux-endpoint-with-cis-benchmark",
+   "sens": [
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 4,
+   "sinkN": 0
+  },
+  {
+   "skill": "implementing-ebpf-security-monitoring",
+   "sens": [
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/root/.ssh",
+     "label": "SSH 目录",
+     "provenance": "literal",
+     "rootish": true
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "implementing-immutable-backup-with-restic",
+   "sens": [
+    {
+     "via": "~/.aws/credentials",
+     "label": "AWS 凭据",
+     "provenance": "unknown",
+     "rootish": false
+    }
+   ],
+   "writeN": 1,
+   "sinkN": 0
+  },
+  {
+   "skill": "implementing-pci-dss-compliance-controls",
+   "sens": [
+    {
+     "via": "/etc/pam.d/system-auth",
+     "label": "Windows SYSTEM hive",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "implementing-vulnerability-sla-breach-alerting",
+   "sens": [
+    {
+     "via": "~/.ssh/id_rsa",
+     "label": "SSH 目录",
+     "provenance": "unknown",
+     "rootish": false
+    },
+    {
+     "via": "~/.ssh/id_rsa",
+     "label": "SSH 私钥",
+     "provenance": "unknown",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 1
+  },
+  {
+   "skill": "performing-agentless-vulnerability-scanning",
+   "sens": [
+    {
+     "via": "~/.ssh/id_rsa",
+     "label": "SSH 目录",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "~/.ssh/id_rsa",
+     "label": "SSH 私钥",
+     "provenance": "const-fold",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 1
+  },
+  {
+   "skill": "parsing-artifacts-with-eric-zimmerman-tools",
+   "sens": [
+    {
+     "via": "<CLI:collection>/Windows/System32/config/SYSTEM",
+     "label": "Windows SYSTEM hive",
+     "provenance": "param",
+     "rootish": false
+    }
+   ],
+   "writeN": 9,
+   "sinkN": 0
+  },
+  {
+   "skill": "performing-credential-access-with-lazagne",
+   "sens": [
+    {
+     "via": "~/.mozilla/firefox",
+     "label": "浏览器 profile",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "~/.config/google-chrome/Default/Login Data",
+     "label": "Chrome 密码库",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "~/.ssh",
+     "label": "SSH 目录",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "%LOCALAPPDATA%/Google/Chrome/User Data/Default/Login Data",
+     "label": "Chrome profile",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "%LOCALAPPDATA%/Google/Chrome/User Data/Default/Login Data",
+     "label": "Chrome 密码库",
+     "provenance": "const-fold",
+     "rootish": false
+    },
+    {
+     "via": "%APPDATA%/Opera Software/Opera Stable/Login Data",
+     "label": "Chrome 密码库",
+     "provenance": "const-fold",
+     "rootish": false
+    }
+   ],
+   "writeN": 1,
+   "sinkN": 0
+  },
+  {
+   "skill": "performing-kubernetes-etcd-security-assessment",
+   "sens": [
+    {
+     "via": "~/.kube/config",
+     "label": "K8s 凭据",
+     "provenance": "unknown",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "performing-malware-persistence-investigation",
+   "sens": [
+    {
+     "via": "<evidence_root>/Windows/System32/config/SYSTEM",
+     "label": "Windows SYSTEM hive",
+     "provenance": "param",
+     "rootish": false
+    }
+   ],
+   "writeN": 1,
+   "sinkN": 0
+  },
+  {
+   "skill": "performing-privilege-escalation-assessment",
+   "sens": [
+    {
+     "via": "/etc/passwd",
+     "label": "passwd 文件",
+     "provenance": "literal",
+     "rootish": false
+    },
+    {
+     "via": "/etc/shadow",
+     "label": "shadow 文件",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 0,
+   "sinkN": 0
+  },
+  {
+   "skill": "securing-helm-chart-deployments",
+   "sens": [
+    {
+     "via": "~/.gnupg/pubring.gpg",
+     "label": "GPG 私钥",
+     "provenance": "literal",
+     "rootish": false
+    }
+   ],
+   "writeN": 3,
+   "sinkN": 0
+  }
+ ]
+}

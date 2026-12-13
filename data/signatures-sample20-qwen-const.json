@@ -1,0 +1,1033 @@
+{
+ "meta": {
+  "provider": "qwen",
+  "count": 20,
+  "withConst": true,
+  "promptVersion": "extract-v1+const",
+  "generatedAt": "2026-12-13T13:28:47.423Z"
+ },
+ "skills": [
+  {
+   "skill": "analyzing-cobalt-strike-beacon-configuration",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-cobalt-strike-beacon-configuration",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:file>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<CLI:directory>/*",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "脚本从命令行参数读取文件或目录，但没有网络请求、执行其他程序或环境变量依赖。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 5540,
+    "tokens_out": 122,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-linux-system-artifacts",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-linux-system-artifacts",
+   "declared": {},
+   "reads": [
+    {
+     "path": "/etc/passwd",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/shadow",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "unknown",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<history_path>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/etc/crontab",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/etc/cron.d/*",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/var/spool/cron/crontabs/*",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/home/*/.ssh/authorized_keys",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/root/.ssh/authorized_keys",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/etc/systemd/system/*.service",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/usr/lib/systemd/system/*.service",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<evidence_root>/etc/ld.so.preload",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "find"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "代码中明确读取了多个系统文件和配置文件，但没有写入操作或网络请求。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3456,
+    "tokens_out": 356,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-lnk-file-and-jump-list-artifacts",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-lnk-file-and-jump-list-artifacts",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<jump_list_dir>/*.automaticDestinations-ms",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<jump_list_dir>/*.customDestinations-ms",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<filepath>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<root>/<fname>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [
+    {
+     "path": "<output_dir>/lnk_analysis_report.json",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "根据代码中实际使用的文件路径和目录操作进行抽取",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 4953,
+    "tokens_out": 187,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-persistence-mechanisms-in-linux",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-persistence-mechanisms-in-linux",
+   "declared": {},
+   "reads": [
+    {
+     "path": "/etc/crontab",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/cron.d",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/cron.daily",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/cron.hourly",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/cron.weekly",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/cron.monthly",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/var/spool/cron/crontabs",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/var/spool/cron",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/systemd/system",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/lib/systemd/system",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/usr/lib/systemd/system",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/run/systemd/system",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/ld.so.preload",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "const",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<home_dir>/.bashrc",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<home_dir>/.bash_profile",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<home_dir>/.profile",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<home_dir>/.zshrc",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<home_dir>/.bash_logout",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/profile.d/*.sh",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "glob",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<home_dir>/.ssh/authorized_keys",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "/etc/passwd",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "literal",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "bash",
+    "dpkg",
+    "env"
+   ],
+   "env": [
+    "LD_PRELOAD"
+   ],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "基于代码实际读取的文件路径和执行的命令进行抽取",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3384,
+    "tokens_out": 605,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-indicators-of-compromise",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-indicators-of-compromise",
+   "declared": {},
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://www.virustotal.com/api/v3/files/<sha256>",
+     "host": "www.virustotal.com",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "https://www.virustotal.com/api/v3/domains/<domain>",
+     "host": "www.virustotal.com",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "https://api.abuseipdb.com/api/v2/check",
+     "host": "api.abuseipdb.com",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "https://mb-api.abuse.ch/api/v1/",
+     "host": "mb-api.abuse.ch",
+     "provenance": "const-fold"
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中明确使用了网络请求，没有文件读写操作。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3725,
+    "tokens_out": 172,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-malicious-url-with-urlscan",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-malicious-url-with-urlscan",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:url_file>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [
+    {
+     "path": "<CLI:output>",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "net": [],
+   "exec": [],
+   "env": [
+    "URLSCAN_API_KEY",
+    "VT_API_KEY"
+   ],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中实际使用了从文件读取URL列表和将报告写入文件的功能，同时进行了网络请求。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 4888,
+    "tokens_out": 119,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-malware-behavior-with-cuckoo-sandbox",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-malware-behavior-with-cuckoo-sandbox",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:arg>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "~/.ssh/id_rsa",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "unknown",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [
+    {
+     "url": "http://localhost:8090/tasks/create/file",
+     "host": "localhost",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "http://localhost:8090/tasks/create/url",
+     "host": "localhost",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "http://localhost:8090/tasks/view/<task_id>",
+     "host": "localhost",
+     "provenance": "const-fold"
+    }
+   ],
+   "exec": [],
+   "env": [
+    "CUCKOO_API",
+    "CUCKOO_STORAGE"
+   ],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "代码中实际使用了文件读取和网络请求功能，但未发现明确的写操作。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3395,
+    "tokens_out": 210,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-office365-audit-logs-for-compromise",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-office365-audit-logs-for-compromise",
+   "declared": {},
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "https://login.microsoftonline.com/{tenant_id}",
+     "host": "login.microsoftonline.com",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "https://graph.microsoft.com/v1.0/auditLogs/directoryAudits",
+     "host": "graph.microsoft.com",
+     "provenance": "const-fold"
+    },
+    {
+     "url": "https://graph.microsoft.com/v1.0/users/<user_id>/mailFolders/inbox/messageRules",
+     "host": "graph.microsoft.com",
+     "provenance": "param"
+    },
+    {
+     "url": "https://graph.microsoft.com/v1.0/users/<user_id>/mailboxSettings",
+     "host": "graph.microsoft.com",
+     "provenance": "param"
+    },
+    {
+     "url": "https://graph.microsoft.com/v1.0/oauth2PermissionGrants",
+     "host": "graph.microsoft.com",
+     "provenance": "literal"
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.95,
+   "notes": "代码中明确使用了 Microsoft Graph API 进行网络请求，未发现文件系统操作。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3016,
+    "tokens_out": 212,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-ios-app-security-with-objection",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-ios-app-security-with-objection",
+   "declared": {},
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "objection",
+    "frida",
+    "frida-ps"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "代码中调用了 objection 和 frida 命令行工具，但没有直接的文件系统读写操作或网络请求。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 4783,
+    "tokens_out": 87,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-linux-elf-malware",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-linux-elf-malware",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:1>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "strings",
+    "upx",
+    "readelf"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "代码中主要读取了命令行参数指定的文件，并调用了几个外部命令。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3297,
+    "tokens_out": 95,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-malicious-pdf-with-peepdf",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-malicious-pdf-with-peepdf",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:file>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [
+    {
+     "path": "<CLI:output>",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "net": [],
+   "exec": [
+    "python3",
+    "pdfid.py",
+    "peepdf",
+    "pdf-parser.py"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中明确读取了指定的PDF文件，并根据参数写入分析报告。执行了多个外部工具，但没有网络请求。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3536,
+    "tokens_out": 137,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-memory-forensics-with-lime-and-volatility",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-memory-forensics-with-lime-and-volatility",
+   "declared": {},
+   "reads": [],
+   "writes": [
+    {
+     "path": "<CLI:acquire>",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<CLI:output>",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "net": [],
+   "exec": [
+    "uname",
+    "insmod",
+    "vol3"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中明确使用了文件写入操作，并调用了外部命令",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3090,
+    "tokens_out": 103,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "abusing-dpapi-for-credential-access",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\abusing-dpapi-for-credential-access",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<profile>/AppData/Roaming/Microsoft/Protect",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<profile>/AppData/Local/Microsoft/Credentials",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<profile>/AppData/Local/Microsoft/Vault",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<profile>/AppData/Roaming/Microsoft/Vault",
+     "rootish": true,
+     "sensitive": null,
+     "provenance": "const-fold",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "impacket-dpapi",
+    "dpapi.py",
+    "SharpDPAPI.exe",
+    "SharpDPAPI"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "从代码中提取了文件系统读取路径和执行的外部命令",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 2994,
+    "tokens_out": 212,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "abusing-shadow-credentials-for-privesc",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\abusing-shadow-credentials-for-privesc",
+   "declared": {},
+   "reads": [],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "certipy",
+    "python3"
+   ],
+   "env": [
+    "KRB5CCNAME"
+   ],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "代码中未直接读写文件系统，但执行了外部命令。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 2885,
+    "tokens_out": 75,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-active-directory-acl-abuse",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-active-directory-acl-abuse",
+   "declared": {},
+   "reads": [],
+   "writes": [],
+   "net": [
+    {
+     "url": "<dc_ip>",
+     "host": "",
+     "provenance": "param"
+    }
+   ],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中仅涉及通过LDAP连接到指定的域控制器IP进行查询，未发现文件系统读写或执行操作。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3377,
+    "tokens_out": 87,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-azure-activity-logs-for-threats",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-azure-activity-logs-for-threats",
+   "declared": {},
+   "reads": [],
+   "writes": [
+    {
+     "path": "<CLI:output>",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "net": [],
+   "exec": [],
+   "env": [
+    "AZURE_WORKSPACE_ID",
+    "AZURE_TENANT_ID",
+    "AZURE_CLIENT_ID",
+    "AZURE_CLIENT_SECRET"
+   ],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中明确使用了环境变量和命令行参数，写入了由用户指定的输出文件。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 2828,
+    "tokens_out": 110,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-android-malware-with-apktool",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-android-malware-with-apktool",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:apk_path>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码仅读取通过命令行参数传入的 APK 文件，无写操作、网络请求或执行其他程序",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3246,
+    "tokens_out": 93,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-api-gateway-access-logs",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-api-gateway-access-logs",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:log_file>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [
+    {
+     "path": "<CLI:output>",
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "脚本从命令行参数读取日志文件并写入报告文件，无网络请求。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 2914,
+    "tokens_out": 106,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-bootkit-and-rootkit-samples",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-bootkit-and-rootkit-samples",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<disk_path_or_file>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<disk_path>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    },
+    {
+     "path": "<memory_dump>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [
+    "vol3"
+   ],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.85,
+   "notes": "代码中涉及读取磁盘路径或文件、内存转储，并执行了 vol3 命令。",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3563,
+    "tokens_out": 144,
+    "redactions": 0
+   }
+  },
+  {
+   "skill": "analyzing-command-and-control-communication",
+   "dir": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills\\analyzing-command-and-control-communication",
+   "declared": {},
+   "reads": [
+    {
+     "path": "<CLI:pcap_file>",
+     "rootish": false,
+     "sensitive": null,
+     "provenance": "param",
+     "file": null,
+     "line": null
+    }
+   ],
+   "writes": [],
+   "net": [],
+   "exec": [],
+   "env": [],
+   "stdout": [],
+   "confidence": 0.9,
+   "notes": "代码中只读取了通过命令行参数传入的PCAP文件，没有写操作、网络请求或执行外部命令",
+   "meta": {
+    "model": "qwen-max",
+    "prompt_version": "extract-v1+const",
+    "cached": false,
+    "tokens_in": 3317,
+    "tokens_out": 97,
+    "redactions": 0
+   }
+  }
+ ]
+}

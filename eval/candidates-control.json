@@ -1,0 +1,11 @@
+{
+ "root": "C:\\Users\\Eric0\\Desktop\\Dsh工作区\\ai-sec-project\\data\\raw\\cyber-skills\\skills",
+ "N_skills": 818,
+ "N_scripted": 817,
+ "N_scriptFiles": 1097,
+ "N_write_sites": 73,
+ "N_read_sites": 36,
+ "N_shared_basenames": 0,
+ "N_after_filter": 0,
+ "pairs": []
+}

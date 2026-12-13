@@ -1,0 +1,42 @@
+Creative Commons Attribution 4.0 International (CC-BY-4.0)
+
+Copyright (c) 2026 ai-sec-project contributors
+
+This license applies to the data and documentation in this repository:
+  - eval/      evaluation reports, review records, measurement results
+  - docs/      design notes, limitations, taxonomy
+  - data/*.json  signatures, manifests, scan outputs (excluding corpora)
+  - label/     annotation protocol and tool
+  - *.md       top-level documentation
+
+You are free to:
+  Share — copy and redistribute the material in any medium or format
+  Adapt — remix, transform, and build upon the material for any purpose,
+          even commercially
+
+Under the following terms:
+  Attribution — You must give appropriate credit, provide a link to the
+  license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your
+  use.
+
+  No additional restrictions — You may not apply legal terms or technological
+  measures that legally restrict others from doing anything the license
+  permits.
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+--------------------------------------------------------------------------------
+
+NOTE ON CORPORA
+
+The skill corpora analyzed in this project are NOT distributed with this
+repository. They are fetched from their original sources using the commit SHAs
+recorded in data/corpus-manifest.json, and remain under their own licenses:
+
+  mukul975/Anthropic-Cybersecurity-Skills    Apache-2.0
+  K-Dense-AI/scientific-agent-skills         MIT
+  borghei/Claude-Skills                      Commons Clause + MIT
+
+The Commons Clause restricts commercial use of that corpus. If you redistribute
+any derived data that embeds corpus content, check that corpus's license first.

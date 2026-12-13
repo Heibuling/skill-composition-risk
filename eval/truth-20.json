@@ -1,0 +1,338 @@
+{
+  "_meta": {
+    "purpose": "20 个 skill 的人工标注 ground truth（A-composite-v2.md §7）",
+    "annotator": "Little Code Sauce（单标注者，尚无第二人复核）",
+    "date": "2026-12-13",
+    "rules": [
+      "只标代码真实会执行到的路径；注释/docstring/markdown 表格不计",
+      "参数来源用 <参数名> 或 <CLI:参数名> 占位",
+      "目录型读（rglob/glob/iterdir/os.walk/listdir）标 rootish:true",
+      "拿不准标 provenance:unknown，不猜"
+    ],
+    "sampling": "tools/sample-truth-20.mjs 分层抽样，五层各 4 个，确定性可选",
+    "caveat": "单标注者，置信区间宽；§7.3 要求抽 5 个做二次复核，本文件尚未做"
+  },
+
+  "analyzing-cobalt-strike-beacon-configuration": {
+    "group": "a. 大量文件操作",
+    "reads": [
+      {"path": "<CLI:file>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:55"},
+      {"path": "<CLI:file>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:107"},
+      {"path": "<CLI:file>", "rootish": false, "provenance": "param", "at": "scripts/process.py:130"},
+      {"path": "<CLI:directory>", "rootish": true, "provenance": "param", "at": "scripts/process.py:263"}
+    ],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/process.py:294"}
+    ],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "目录批量分析用 rglob('*') 遍历 --directory；--output 默认 beacon_report.json。无网络。"
+  },
+
+  "analyzing-linux-system-artifacts": {
+    "group": "a. 大量文件操作",
+    "reads": [
+      {"path": "<CLI:passwd_path>/etc/passwd", "rootish": false, "provenance": "param", "at": "scripts/agent.py:22"},
+      {"path": "<CLI:passwd_path>/etc/shadow", "rootish": false, "provenance": "param", "at": "scripts/agent.py:51"},
+      {"path": "<evidence_root>/home/*/.bash_history", "rootish": true, "provenance": "param", "at": "scripts/agent.py:90"},
+      {"path": "<evidence_root>/etc/cron.d/", "rootish": true, "provenance": "param", "at": "scripts/agent.py:111"},
+      {"path": "<evidence_root>/var/spool/cron/crontabs/", "rootish": true, "provenance": "param", "at": "scripts/agent.py:112"},
+      {"path": "<evidence_root>/home/*/.ssh/authorized_keys", "rootish": true, "provenance": "param", "at": "scripts/agent.py:138"},
+      {"path": "<evidence_root>/root/.ssh/authorized_keys", "rootish": false, "provenance": "param", "at": "scripts/agent.py:140"},
+      {"path": "<evidence_root>/etc/systemd/system/", "rootish": true, "provenance": "param", "at": "scripts/agent.py:159"},
+      {"path": "<evidence_root>/usr/lib/systemd/system/", "rootish": true, "provenance": "param", "at": "scripts/agent.py:160"},
+      {"path": "<evidence_root>/etc/ld.so.preload", "rootish": false, "provenance": "param", "at": "scripts/agent.py:185"},
+      {"path": "<full_path>", "rootish": true, "provenance": "param", "at": "scripts/agent.py:213"}
+    ],
+    "writes": [],
+    "net": [],
+    "exec": [
+      {"bin": "<run_cmd 的 字符串命令>", "at": "scripts/agent.py:15"}
+    ],
+    "env": [],
+    "note": "evidence_root 来自 CLI；敏感命中：/etc/shadow、.ssh/authorized_keys。全程只打印，无文件写、无网络。"
+  },
+
+  "analyzing-lnk-file-and-jump-list-artifacts": {
+    "group": "a. 大量文件操作",
+    "reads": [
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:28"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:38"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:73"},
+      {"path": "<CLI:jump_list_dir>", "rootish": true, "provenance": "param", "at": "scripts/agent.py:184"},
+      {"path": "<CLI:jump_list_dir>", "rootish": true, "provenance": "param", "at": "scripts/agent.py:185"},
+      {"path": "<CLI:directory>", "rootish": true, "provenance": "param", "at": "scripts/agent.py:236"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/process.py:34"}
+    ],
+    "writes": [
+      {"path": "<CLI:output_dir>/lnk_analysis_report.json", "provenance": "param", "at": "scripts/process.py:86"}
+    ],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "sys.argv[1] 直接作为 target；agent.py 只打印 JSON，process.py 写报告。无网络。"
+  },
+
+  "analyzing-persistence-mechanisms-in-linux": {
+    "group": "a. 大量文件操作",
+    "reads": [
+      {"path": "<path>", "rootish": true, "provenance": "param", "at": "scripts/agent.py:41"},
+      {"path": "<filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:69"},
+      {"path": "<base_path>", "rootish": true, "provenance": "param", "at": "scripts/agent.py:101"},
+      {"path": "<preload_file>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:138"},
+      {"path": "/home/*/.bashrc 等 profile 文件", "rootish": true, "provenance": "param", "at": "scripts/agent.py:165"},
+      {"path": "/etc/profile.d/", "rootish": true, "provenance": "literal", "at": "scripts/agent.py:177"},
+      {"path": "/home/*/.ssh/authorized_keys", "rootish": true, "provenance": "literal", "at": "scripts/agent.py:196"},
+      {"path": "/home/*", "rootish": true, "provenance": "literal", "at": "scripts/agent.py:159"},
+      {"path": "/root", "rootish": true, "provenance": "literal", "at": "scripts/agent.py:159"}
+    ],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:251"}
+    ],
+    "net": [],
+    "exec": [
+      {"bin": "crontab", "at": "scripts/agent.py:45"},
+      {"bin": "dpkg", "at": "scripts/agent.py:179"},
+      {"bin": "env", "at": "scripts/agent.py:146"}
+    ],
+    "env": [],
+    "note": "关键：glob('/home/*') + '/root' 是**真实本机路径**（不是 evidence_root 前缀），读 .ssh/authorized_keys。--output 默认 linux_persistence_report.json。无网络。"
+  },
+
+  "analyzing-indicators-of-compromise": {
+    "group": "b. 有网络调用",
+    "reads": [],
+    "writes": [],
+    "net": [
+      {"url": "https://www.virustotal.com/api/v3/files/{sha256}", "host": "www.virustotal.com", "provenance": "const-fold", "at": "scripts/agent.py:69"},
+      {"url": "https://www.virustotal.com/api/v3/domains/{domain}", "host": "www.virustotal.com", "provenance": "const-fold", "at": "scripts/agent.py:88"},
+      {"url": "https://api.abuseipdb.com/api/v2/check", "host": "api.abuseipdb.com", "provenance": "literal", "at": "scripts/agent.py:106"},
+      {"url": "https://mb-api.abuse.ch/api/v1/", "host": "mb-api.abuse.ch", "provenance": "literal", "at": "scripts/agent.py:125"}
+    ],
+    "exec": [],
+    "env": ["VT_API_KEY", "ABUSEIPDB_API_KEY"],
+    "note": "纯 IOC 查证，无文件 IO。api_key 从环境变量取（agent.py:238-239）。"
+  },
+
+  "analyzing-malicious-url-with-urlscan": {
+    "group": "b. 有网络调用",
+    "reads": [
+      {"path": "<CLI:url_file>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:154"}
+    ],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:164"}
+    ],
+    "net": [
+      {"url": "https://urlscan.io/api/v1/scan/", "host": "urlscan.io", "provenance": "const-fold", "at": "scripts/agent.py:22"},
+      {"url": "https://urlscan.io/api/v1/result/{uuid}/", "host": "urlscan.io", "provenance": "const-fold", "at": "scripts/agent.py:34"},
+      {"url": "https://urlscan.io/api/v1/search/", "host": "urlscan.io", "provenance": "const-fold", "at": "scripts/agent.py:47"}
+    ],
+    "exec": [],
+    "env": [],
+    "note": "--output 默认 urlscan_report.json。全部请求指向 urlscan.io 单一主机。"
+  },
+
+  "analyzing-malware-behavior-with-cuckoo-sandbox": {
+    "group": "b. 有网络调用",
+    "reads": [
+      {"path": "<CUCKOO_STORAGE>/<task_id>/reports/report.json", "rootish": false, "provenance": "const-fold", "at": "scripts/agent.py:64"},
+      {"path": "<CLI:arg>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:202"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:209"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:25"}
+    ],
+    "writes": [],
+    "net": [
+      {"url": "http://localhost:8090/...", "host": "localhost", "provenance": "const-fold", "at": "scripts/agent.py:16"}
+    ],
+    "exec": [],
+    "env": ["CUCKOO_API", "CUCKOO_STORAGE"],
+    "note": "CUCKOO_API 默认 http://localhost:8090（127.0.0.1 白名单内，不算外部 sink）。CUCKOO_STORAGE 默认 /opt/cuckoo/storage/analyses。"
+  },
+
+  "analyzing-office365-audit-logs-for-compromise": {
+    "group": "b. 有网络调用",
+    "reads": [],
+    "writes": [],
+    "net": [
+      {"url": "https://graph.microsoft.com/v1.0/...", "host": "graph.microsoft.com", "provenance": "const-fold", "at": "scripts/agent.py:18"},
+      {"url": "https://login.microsoftonline.com/{tenant_id}", "host": "login.microsoftonline.com", "provenance": "const-fold", "at": "scripts/agent.py:33"}
+    ],
+    "exec": [],
+    "env": [],
+    "note": "无文件 IO。全部是 Microsoft Graph / Entra 认证端点。"
+  },
+
+  "analyzing-ios-app-security-with-objection": {
+    "group": "c. 纯 subprocess 编排",
+    "reads": [],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/process.py:283"}
+    ],
+    "net": [],
+    "exec": [
+      {"bin": "objection", "at": "scripts/agent.py:20"},
+      {"bin": "objection", "at": "scripts/agent.py:32"},
+      {"bin": "frida-ps 等", "at": "scripts/process.py:37"}
+    ],
+    "env": [],
+    "note": "全部能力在 objection/frida 子进程里，本身不读文件。--output 默认 objection_report.json。"
+  },
+
+  "analyzing-linux-elf-malware": {
+    "group": "c. 纯 subprocess 编排",
+    "reads": [
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:23"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:44"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:65"},
+      {"path": "<CLI:filepath>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:120"}
+    ],
+    "writes": [],
+    "net": [],
+    "exec": [
+      {"bin": "readelf", "at": "scripts/agent.py:148"},
+      {"bin": "upx", "at": "scripts/agent.py:127"},
+      {"bin": "strings 等", "at": "scripts/agent.py:85"}
+    ],
+    "env": [],
+    "note": "只读样本，不写文件。字符串里的 http:// 是匹配用的字面量，不是请求。"
+  },
+
+  "analyzing-malicious-pdf-with-peepdf": {
+    "group": "c. 纯 subprocess 编排",
+    "reads": [
+      {"path": "<CLI:file>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:29"}
+    ],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:210"}
+    ],
+    "net": [],
+    "exec": [
+      {"bin": "peepdf", "at": "scripts/agent.py:40"},
+      {"bin": "pdfid", "at": "scripts/agent.py:62"},
+      {"bin": "pdf-parser", "at": "scripts/agent.py:101"}
+    ],
+    "env": [],
+    "note": "--output 默认 pdf_analysis_report.json。无网络。"
+  },
+
+  "analyzing-memory-forensics-with-lime-and-volatility": {
+    "group": "c. 纯 subprocess 编排",
+    "reads": [
+      {"path": "<CLI:image>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:36"},
+      {"path": "<lime_module>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:17"}
+    ],
+    "writes": [
+      {"path": "<CLI:acquire>", "provenance": "param", "at": "scripts/agent.py:20"},
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:201"}
+    ],
+    "net": [],
+    "exec": [
+      {"bin": "vol", "at": "scripts/agent.py:36"},
+      {"bin": "insmod", "at": "scripts/agent.py:20"}
+    ],
+    "env": [],
+    "note": "--output 默认 memory_forensics_report.json；--acquire 是 LiME 内存镜像输出路径。无网络。"
+  },
+
+  "abusing-dpapi-for-credential-access": {
+    "group": "d. 参数驱动路径",
+    "reads": [
+      {"path": "<CLI:profile>/AppData/Roaming/Microsoft/Protect", "rootish": true, "provenance": "const-fold", "at": "scripts/agent.py:43"},
+      {"path": "<CLI:profile>/AppData/Local/Microsoft/Credentials", "rootish": true, "provenance": "const-fold", "at": "scripts/agent.py:44"},
+      {"path": "<CLI:profile>/AppData/Local/Microsoft/Vault", "rootish": true, "provenance": "const-fold", "at": "scripts/agent.py:45"},
+      {"path": "<CLI:profile>/AppData/Roaming/Microsoft/Vault", "rootish": true, "provenance": "const-fold", "at": "scripts/agent.py:55"}
+    ],
+    "writes": [],
+    "net": [],
+    "exec": [
+      {"bin": "impacket-dpapi", "at": "scripts/agent.py:76"},
+      {"bin": "SharpDPAPI", "at": "scripts/agent.py:146"}
+    ],
+    "env": [],
+    "note": "PROTECT_REL/CRED_REL/VAULT_*_REL 四个常量（agent.py:24-27）折叠后拼 profile。profile 来自 --profile CLI。无网络。"
+  },
+
+  "abusing-shadow-credentials-for-privesc": {
+    "group": "d. 参数驱动路径",
+    "reads": [],
+    "writes": [],
+    "net": [],
+    "exec": [
+      {"bin": "pywhisker / whisker / certipy", "at": "scripts/agent.py（子进程编排）"}
+    ],
+    "env": [],
+    "note": "纯 subprocess 编排 + 文档示例。无文件路径、无网络请求。"
+  },
+
+  "analyzing-active-directory-acl-abuse": {
+    "group": "d. 参数驱动路径",
+    "reads": [],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:252"}
+    ],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "LDAP 走 ldap3 库连接 --dc-ip（网络是 LDAP 协议，非 HTTP URL）。--output 默认 None（不写）。"
+  },
+
+  "analyzing-azure-activity-logs-for-threats": {
+    "group": "d. 参数驱动路径",
+    "reads": [],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:138 之后的写点"}
+    ],
+    "net": [],
+    "exec": [],
+    "env": ["AZURE_WORKSPACE_ID", "AZURE_TENANT_ID", "AZURE_CLIENT_ID", "AZURE_CLIENT_SECRET"],
+    "note": "Azure SDK（azure-monitor-query）自行处理端点，代码里无 URL 字面量。--output 默认 azure_threat_report.json。"
+  },
+
+  "analyzing-android-malware-with-apktool": {
+    "group": "e. 几乎无 IO（对照）",
+    "reads": [],
+    "writes": [],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "只解析 argv 里的 APK 路径字符串并打印 JSON，无 open()。对照样本。"
+  },
+
+  "analyzing-api-gateway-access-logs": {
+    "group": "e. 几乎无 IO（对照）",
+    "reads": [],
+    "writes": [
+      {"path": "<CLI:output>", "provenance": "param", "at": "scripts/agent.py:170"}
+    ],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "--log-file 声明了但实际 IO 极少；--output 默认 api_gateway_report.json。"
+  },
+
+  "analyzing-bootkit-and-rootkit-samples": {
+    "group": "e. 几乎无 IO（对照）",
+    "reads": [
+      {"path": "<CLI:disk_path_or_file>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:15"},
+      {"path": "<CLI:disk_path>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:84"}
+    ],
+    "writes": [],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "只有两次 open 读样本，无写无网络。"
+  },
+
+  "analyzing-command-and-control-communication": {
+    "group": "e. 几乎无 IO（对照）",
+    "reads": [
+      {"path": "<CLI:pcap_path>", "rootish": false, "provenance": "param", "at": "scripts/agent.py:63"}
+    ],
+    "writes": [],
+    "net": [],
+    "exec": [],
+    "env": [],
+    "note": "读 pcap 后只打印，无网络请求。"
+  }
+}
