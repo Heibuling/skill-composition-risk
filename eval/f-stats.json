@@ -1,0 +1,311 @@
+{
+ "denominators": {
+  "A_all": 15568,
+  "B_caps": 12153,
+  "C_npm": 8249,
+  "C2_github": 5622,
+  "D_fetched": 8129,
+  "D_requested": 8249,
+  "D_404": 106,
+  "E_nonInsert": 318
+ },
+ "percentages": {
+  "B_of_A": "78.06%",
+  "C_of_A": "52.99%",
+  "D_of_requested": "98.55%",
+  "E_of_D": "3.91%"
+ },
+ "edges": {
+  "total": 2310,
+  "byKind": {
+   "O1": 523,
+   "O2": 461,
+   "O3": 178,
+   "O4": 1148
+  },
+  "o1Pkgs": 198,
+  "anyPkgs": 1163
+ },
+ "o1ByTarget": [
+  [
+   "web",
+   49
+  ],
+  [
+   "compaction-basic",
+   30
+  ],
+  [
+   "llm-pi-ai",
+   24
+  ],
+  [
+   "permission",
+   21
+  ],
+  [
+   "tool-result-pruner",
+   16
+  ],
+  [
+   "session-query-sqlite",
+   16
+  ],
+  [
+   "tool-web",
+   15
+  ],
+  [
+   "session-title-llm",
+   14
+  ],
+  [
+   "tool-subagent-fork",
+   13
+  ],
+  [
+   "tool-pwsh",
+   13
+  ],
+  [
+   "tool-fs-search",
+   13
+  ],
+  [
+   "skill-filesystem",
+   13
+  ],
+  [
+   "tool-workflow",
+   12
+  ],
+  [
+   "command-compact",
+   12
+  ],
+  [
+   "tool-subagent",
+   12
+  ],
+  [
+   "hmr",
+   11
+  ],
+  [
+   "plan-mode",
+   11
+  ],
+  [
+   "tool-todo",
+   11
+  ],
+  [
+   "tool-bash",
+   11
+  ],
+  [
+   "tool-fs",
+   11
+  ],
+  [
+   "tool-skill",
+   11
+  ],
+  [
+   "tool-goal",
+   11
+  ],
+  [
+   "tool-subagent-control",
+   11
+  ],
+  [
+   "agent-instructions",
+   11
+  ],
+  [
+   "tool-jobs",
+   10
+  ],
+  [
+   "workflow-ptc",
+   10
+  ],
+  [
+   "system-prompt",
+   9
+  ],
+  [
+   "fs-sandbox",
+   9
+  ],
+  [
+   "agent-default-model",
+   8
+  ],
+  [
+   "tool-subagent-list-agents",
+   7
+  ],
+  [
+   "pwsh-sandbox",
+   7
+  ],
+  [
+   "subprocess",
+   7
+  ],
+  [
+   "tools",
+   6
+  ],
+  [
+   "bash-sandbox",
+   6
+  ],
+  [
+   "sandbox-policy",
+   6
+  ],
+  [
+   "command-goal",
+   6
+  ],
+  [
+   "tool-plugin-manager",
+   5
+  ],
+  [
+   "approval",
+   5
+  ],
+  [
+   "sandbox",
+   5
+  ],
+  [
+   "attachment-local",
+   4
+  ],
+  [
+   "agent-loop",
+   4
+  ],
+  [
+   "session-persistence-jsonl",
+   4
+  ],
+  [
+   "subagent",
+   3
+  ],
+  [
+   "spill-local",
+   3
+  ],
+  [
+   "web-search-deepseek",
+   3
+  ],
+  [
+   "llm-deepseek",
+   3
+  ],
+  [
+   "session-log-deepseek",
+   2
+  ],
+  [
+   "plugin-package-inventory-deepseek",
+   2
+  ],
+  [
+   "session-telemetry-otel",
+   2
+  ],
+  [
+   "session-title",
+   2
+  ],
+  [
+   "web-fetch-http",
+   2
+  ],
+  [
+   "image-offload",
+   1
+  ],
+  [
+   "goal-round-driver",
+   1
+  ],
+  [
+   "repeat-tool-reminder",
+   1
+  ],
+  [
+   "session",
+   1
+  ],
+  [
+   "session-projection",
+   1
+  ],
+  [
+   "jobs",
+   1
+  ],
+  [
+   "typert-gateway",
+   1
+  ],
+  [
+   "credentials",
+   1
+  ],
+  [
+   "deepseek-account",
+   1
+  ],
+  [
+   "otel",
+   1
+  ],
+  [
+   "settings",
+   1
+  ]
+ ],
+ "caliber": {
+  "eNonInsertVsPerPackage": {
+   "e_nonInsert": 318,
+   "perPackage_length": 315,
+   "diff": 3,
+   "reason": "3 个包的 override 全部指向自己的 own_ids（自己改自己）→ externalRefs 为空 → 不进 perPackage（perPackage 只记有外部引用的包）",
+   "examples": [
+    "dsh-compact-suite",
+    "dsh-speak",
+    "/linxin666/dsh-web-all"
+   ]
+  },
+  "edgeOverlap": {
+   "o1o2o3_total": 1162,
+   "dedupe_by_pkg_target_line": 650,
+   "combos": {
+    "O1+O2": 355,
+    "O1+O3": 157,
+    "O3_only": 21,
+    "O2_only": 106,
+    "O1_only": 11
+   },
+   "note": "2,310 条是「按类别累计」口径（O4=1148 另计）。去重后不同 (package,target,line) 只有 650 个"
+  },
+  "tarballCoverage": {
+   "dirs_on_disk": 138,
+   "with_js": 136,
+   "o1o3_pkgs": 213,
+   "missing": 75,
+   "note": "213 个 O1/O3 包中，138 个 tarball 目录在盘、136 个含 JS；其余 75 个 registry 404"
+  }
+ }
+}

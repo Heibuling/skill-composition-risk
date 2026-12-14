@@ -1,0 +1,5454 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-14T10:25:15.088Z",
+  "patchDir": "data/dsh-patches",
+  "patchFiles": 879,
+  "coreRowsSource": "C:\\Users\\Eric0\\AppData\\Local\\Programs\\DeepSeek Harness\\resources\\app\\dsh\\node_modules\\@deepseek-ai\\dsh-base\\cordis.patch.yml",
+  "coreRowCount": 96,
+  "allInsertedIds": 1018
+ },
+ "stats": {
+  "packages": 879,
+  "parseFailed": 0,
+  "withNonInsert": 25,
+  "totalOverrides": 180,
+  "totalInserts": 894,
+  "excludedSelf": 9,
+  "jsExpr": 138,
+  "pkgsWithJs": 34,
+  "edges": 361,
+  "byKind": {
+   "O1": 135,
+   "O3": 26,
+   "O2": 144,
+   "O4": 56
+  }
+ },
+ "edges": [
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 12,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "personaPrefix",
+    "personaSuffix"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 12,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "personaPrefix",
+    "personaSuffix"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 20,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 20,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 23,
+   "targetId": "tools",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 23,
+   "targetId": "tools",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 40,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 40,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 43,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 43,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 52,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 52,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 55,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 55,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 58,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 58,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 66,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 66,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 69,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 69,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 76,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 76,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 79,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 79,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 87,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 87,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 90,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 90,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 93,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 93,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 102,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 102,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 105,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 105,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 108,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 108,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 111,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 111,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 114,
+   "targetId": "workflow-ptc",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 114,
+   "targetId": "workflow-ptc",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 117,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 117,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 120,
+   "targetId": "tool-ralph",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 123,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 123,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 126,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 126,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 129,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 129,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "dsh-composer-plus",
+   "file": "data\\dsh-patches\\dsh-composer-plus.yml",
+   "line": 11,
+   "targetId": "session-query-sqlite",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "path",
+    "openAt",
+    "journalMode"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "dsh-composer-plus",
+   "file": "data\\dsh-patches\\dsh-composer-plus.yml",
+   "line": 11,
+   "targetId": "session-query-sqlite",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "path",
+    "openAt",
+    "journalMode"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-file-review-tab",
+   "file": "data\\dsh-patches\\dsh-file-review-tab.yml",
+   "line": 1,
+   "targetId": "ui-deliverables",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-file-review",
+   "file": "data\\dsh-patches\\dsh-file-review.yml",
+   "line": 1,
+   "targetId": "ui-deliverables",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-group-status",
+   "file": "data\\dsh-patches\\dsh-group-status.yml",
+   "line": 4,
+   "targetId": "ui-workspace",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "dsh-harness-together",
+   "file": "data\\dsh-patches\\dsh-harness-together.yml",
+   "line": 2,
+   "targetId": "permission",
+   "overridesKeys": [
+    "inject"
+   ],
+   "nameProvided": "@deepseek-ai/dsh-permission-presets",
+   "nameGuarded": true,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-personal-model-picker",
+   "file": "data\\dsh-patches\\dsh-personal-model-picker.yml",
+   "line": 1,
+   "targetId": "ui-model-selection",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-plugin-brand-custom",
+   "file": "data\\dsh-patches\\dsh-plugin-brand-custom.yml",
+   "line": 7,
+   "targetId": "ui-brand-official",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-plugin-open-with",
+   "file": "data\\dsh-patches\\dsh-plugin-open-with.yml",
+   "line": 29,
+   "targetId": "open-in-app",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-plugin-open-with",
+   "file": "data\\dsh-patches\\dsh-plugin-open-with.yml",
+   "line": 31,
+   "targetId": "ui-open-in-app",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "dsh-sidebar-sections",
+   "file": "data\\dsh-patches\\dsh-sidebar-sections.yml",
+   "line": 19,
+   "targetId": "ui-workspace",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 1,
+   "targetId": "schedule",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 2,
+   "targetId": "open-in-app",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 3,
+   "targetId": "terminal-controller",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 41,
+   "targetId": "sandbox-policy",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode",
+    "workspaceRoot"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 41,
+   "targetId": "sandbox-policy",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode",
+    "workspaceRoot"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 45,
+   "targetId": "approval",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "policy"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 45,
+   "targetId": "approval",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "policy"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 49,
+   "targetId": "permission",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "presets",
+    "defaultPreset"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 49,
+   "targetId": "permission",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "presets",
+    "defaultPreset"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 13,
+   "targetId": "ui-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 14,
+   "targetId": "ui-schedule",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 15,
+   "targetId": "ui-permission",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 16,
+   "targetId": "ui-agent-preset",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 17,
+   "targetId": "entry-customization",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 18,
+   "targetId": "ui-open-in-app",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 19,
+   "targetId": "ui-sidebar-terminal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 20,
+   "targetId": "ui-sidebar-files",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 21,
+   "targetId": "ui-model-selection",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O3",
+   "package": "fishball-core",
+   "file": "data\\dsh-patches\\fishball-core.yml",
+   "line": 94,
+   "targetId": "ui-settings-general",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "welcomeNoticeVersion"
+   ],
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 5,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "personaPrefix"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 5,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "personaPrefix"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 10,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 10,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 16,
+   "targetId": "session-query-sqlite",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "path",
+    "openAt"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 16,
+   "targetId": "session-query-sqlite",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "path",
+    "openAt"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 21,
+   "targetId": "tools",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 21,
+   "targetId": "tools",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 28,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 28,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 31,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 31,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 34,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 34,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 37,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 37,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 40,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 40,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 43,
+   "targetId": "tool-str-replace-editor",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 46,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 46,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 49,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 49,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 52,
+   "targetId": "command-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 52,
+   "targetId": "command-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 55,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 55,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 58,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 58,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 61,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 61,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 64,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 64,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 67,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 67,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 70,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 70,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 73,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 73,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 76,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 76,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 79,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 79,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 82,
+   "targetId": "workflow-ptc",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 82,
+   "targetId": "workflow-ptc",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 85,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 85,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 88,
+   "targetId": "tool-ralph",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 91,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 91,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 94,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 94,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 97,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 97,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/aiwayds/dsh-tui-pi",
+   "file": "data\\dsh-patches\\_aiwayds_dsh-tui-pi.yml",
+   "line": 60,
+   "targetId": "session-query-sqlite",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "path",
+    "openAt"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/aiwayds/dsh-tui-pi",
+   "file": "data\\dsh-patches\\_aiwayds_dsh-tui-pi.yml",
+   "line": 60,
+   "targetId": "session-query-sqlite",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "path",
+    "openAt"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "/beellix-ai/dsh-web-gui",
+   "file": "data\\dsh-patches\\_beellix-ai_dsh-web-gui.yml",
+   "line": 1,
+   "targetId": "ui-settings-general",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "/beellix-ai/dsh-web-gui",
+   "file": "data\\dsh-patches\\_beellix-ai_dsh-web-gui.yml",
+   "line": 3,
+   "targetId": "ui-sidebar",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 19,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 19,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 45,
+   "targetId": "llm-deepseek",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "apiKeyEnv",
+    "baseURL",
+    "thinking",
+    "reasoningEffort"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 45,
+   "targetId": "llm-deepseek",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "apiKeyEnv",
+    "baseURL",
+    "thinking",
+    "reasoningEffort"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 57,
+   "targetId": "agent-loop",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 57,
+   "targetId": "agent-loop",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 93,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 93,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 96,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 96,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 103,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 103,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 106,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 106,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 109,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 109,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 112,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 112,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 115,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 115,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 118,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 118,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 121,
+   "targetId": "command-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 121,
+   "targetId": "command-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": "(() => {\n  const reqs = (globalThis[Symbol.for('dsh-tui.patch-require')] ??= new Map())\n  let require = reqs.get(ctx.baseUrl)\n  if (!require) reqs.set(ctx.baseUrl, require = process.getBuiltinModule('node:module').createRequire(ctx.baseUrl))\n  const fs = process.getBuiltinModule('node:fs')\n  const path = process.getBuiltinModule('node:path')\n  try {\n    require.resolve('@deepseek-ai/dsh-agent-preset-registry/package.json')\n    return true\n  } catch {}\n  try {\n    const manifest = require.resolve('@deepseek-ai/dsh-agent-presets/package.json')\n    const preset = path.join(path.dirname(manifest), 'presets', 'standard', 'agent.cordis.yml')\n    return fs.readFileSync(preset, 'utf8')\n      .split(/\\r?\\n/u)\n      .some(line => line.trim() === '- id: command-goal')\n  } catch {\n    return false\n  }\n})()",
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 148,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 148,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 151,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 151,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 154,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 154,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 157,
+   "targetId": "tool-ralph",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 160,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 160,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 163,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 163,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 175,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 175,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 178,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 178,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 181,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 181,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 184,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 184,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 187,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 187,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 190,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 190,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 193,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 193,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 201,
+   "targetId": "sandbox-policy",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode",
+    "workspaceRoot"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 201,
+   "targetId": "sandbox-policy",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode",
+    "workspaceRoot"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 208,
+   "targetId": "approval",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "policy"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 208,
+   "targetId": "approval",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "policy"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 216,
+   "targetId": "session-persistence-jsonl",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "root"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 216,
+   "targetId": "session-persistence-jsonl",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "root"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 9,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "persona"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 9,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "persona"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 16,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 16,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 41,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 41,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 44,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 44,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 47,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 47,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 50,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 50,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 53,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 53,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 56,
+   "targetId": "tool-str-replace-editor",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 59,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 59,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 62,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 62,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 65,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 65,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 68,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 68,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 71,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 71,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 74,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 74,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 77,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 77,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 80,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 80,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 83,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 83,
+   "targetId": "tool-subagent-list-agents",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 86,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 86,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 89,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 89,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 92,
+   "targetId": "workflow-worker-thread",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 95,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 95,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 98,
+   "targetId": "tool-ralph",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 101,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 101,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 104,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 104,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 107,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 107,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 118,
+   "targetId": "session-title-llm",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/dsh-blue/blue",
+   "file": "data\\dsh-patches\\_dsh-blue_blue.yml",
+   "line": 118,
+   "targetId": "session-title-llm",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O3",
+   "package": "/ephemeral-ai/mayfly-host",
+   "file": "data\\dsh-patches\\_ephemeral-ai_mayfly-host.yml",
+   "line": 6,
+   "targetId": "web-runtime",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "openBrowser",
+    "printUrl",
+    "publicUrl",
+    "surfaceContext"
+   ],
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "/ephemeral-ai/mayfly-host",
+   "file": "data\\dsh-patches\\_ephemeral-ai_mayfly-host.yml",
+   "line": 15,
+   "targetId": "harness-dev-context",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O3",
+   "package": "/frog755/dsh-wallpaper",
+   "file": "data\\dsh-patches\\_frog755_dsh-wallpaper.yml",
+   "line": 15,
+   "targetId": "webserver",
+   "overridesKeys": [
+    "inject",
+    "config"
+   ],
+   "nameProvided": "@deepseek-ai/dsh-host-webserver",
+   "nameGuarded": true,
+   "configKeys": [
+    "host",
+    "port"
+   ],
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 167,
+   "targetId": "tool-plugin-manager",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 167,
+   "targetId": "tool-plugin-manager",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 66,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 66,
+   "targetId": "tool-bash",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 69,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 69,
+   "targetId": "tool-pwsh",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 80,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 80,
+   "targetId": "tool-jobs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 72,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 72,
+   "targetId": "tool-fs",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 76,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 76,
+   "targetId": "tool-fs-search",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 82,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 82,
+   "targetId": "skill-filesystem",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 84,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 84,
+   "targetId": "tool-skill",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 86,
+   "targetId": "command-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 86,
+   "targetId": "command-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 88,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 88,
+   "targetId": "tool-goal",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 96,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 96,
+   "targetId": "plan-mode",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 118,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 118,
+   "targetId": "compaction-basic",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 120,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 120,
+   "targetId": "command-compact",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 122,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 122,
+   "targetId": "tool-result-pruner",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 134,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 134,
+   "targetId": "tool-subagent-control",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 136,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 136,
+   "targetId": "tool-subagent",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 143,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 143,
+   "targetId": "tool-subagent-fork",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 148,
+   "targetId": "workflow-ptc",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 148,
+   "targetId": "workflow-ptc",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 152,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 152,
+   "targetId": "tool-workflow",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 60,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 60,
+   "targetId": "agent-instructions",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 156,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 156,
+   "targetId": "tool-todo",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 160,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 160,
+   "targetId": "tool-web",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O2",
+   "package": "/k99k5/dsh-suggest-card",
+   "file": "data\\dsh-patches\\_k99k5_dsh-suggest-card.yml",
+   "line": 2,
+   "targetId": "ui-workspace",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": "@deepseek-ai/dsh-client-ui-workspace",
+   "nameGuarded": true,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O2",
+   "package": "/lihongxu0221/dsh-workspace-ui",
+   "file": "data\\dsh-patches\\_lihongxu0221_dsh-workspace-ui.yml",
+   "line": 13,
+   "targetId": "ui-workspace",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": false
+  },
+  {
+   "kind": "O1",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 4,
+   "targetId": "agent-loop",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 4,
+   "targetId": "agent-loop",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 7,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "persona"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 7,
+   "targetId": "system-prompt",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "persona"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 14,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [],
+   "hasConfig": false
+  },
+  {
+   "kind": "O2",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 14,
+   "targetId": "hmr",
+   "overridesKeys": [
+    "disabled"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "disabledValue": true,
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 17,
+   "targetId": "tools",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 17,
+   "targetId": "tools",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/suifei/dsh-ai-team",
+   "file": "data\\dsh-patches\\_suifei_dsh-ai-team.yml",
+   "line": 11,
+   "targetId": "sandbox-policy",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode",
+    "workspaceRoot"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/suifei/dsh-ai-team",
+   "file": "data\\dsh-patches\\_suifei_dsh-ai-team.yml",
+   "line": 11,
+   "targetId": "sandbox-policy",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "mode",
+    "workspaceRoot"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/suifei/dsh-ai-team",
+   "file": "data\\dsh-patches\\_suifei_dsh-ai-team.yml",
+   "line": 15,
+   "targetId": "approval",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "policy"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/suifei/dsh-ai-team",
+   "file": "data\\dsh-patches\\_suifei_dsh-ai-team.yml",
+   "line": 15,
+   "targetId": "approval",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "policy"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O1",
+   "package": "/suifei/dsh-ai-team",
+   "file": "data\\dsh-patches\\_suifei_dsh-ai-team.yml",
+   "line": 18,
+   "targetId": "permission",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "defaultPreset",
+    "presets"
+   ],
+   "hasConfig": true
+  },
+  {
+   "kind": "O3",
+   "package": "/suifei/dsh-ai-team",
+   "file": "data\\dsh-patches\\_suifei_dsh-ai-team.yml",
+   "line": 18,
+   "targetId": "permission",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "defaultPreset",
+    "presets"
+   ],
+   "inCore": true
+  },
+  {
+   "kind": "O3",
+   "package": "/wjj865-code/dsh-orchestrator",
+   "file": "data\\dsh-patches\\_wjj865-code_dsh-orchestrator.yml",
+   "line": 7,
+   "targetId": "agent-team",
+   "overridesKeys": [
+    "config"
+   ],
+   "nameProvided": null,
+   "nameGuarded": false,
+   "configKeys": [
+    "maxTasks",
+    "defaultEnabled"
+   ],
+   "inCore": false
+  },
+  {
+   "kind": "O4",
+   "package": "codsh-bundle",
+   "file": "data\\dsh-patches\\codsh-bundle.yml",
+   "line": 138,
+   "targetId": "agent-preset-registry",
+   "inserters": [
+    "codsh-bundle",
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 3
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 104,
+   "targetId": "agent-preset-registry",
+   "inserters": [
+    "codsh-bundle",
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 3
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 43,
+   "targetId": "agent-preset-registry",
+   "inserters": [
+    "codsh-bundle",
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 3
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-bottom-tabs",
+   "file": "data\\dsh-patches\\dsh-bottom-tabs.yml",
+   "line": 2,
+   "targetId": "session-tabs",
+   "inserters": [
+    "dsh-bottom-tabs",
+    "/lihengxi20/dsh-tabs"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lihengxi20/dsh-tabs",
+   "file": "data\\dsh-patches\\_lihengxi20_dsh-tabs.yml",
+   "line": 7,
+   "targetId": "session-tabs",
+   "inserters": [
+    "dsh-bottom-tabs",
+    "/lihengxi20/dsh-tabs"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-file-explorer-kit",
+   "file": "data\\dsh-patches\\dsh-file-explorer-kit.yml",
+   "line": 9,
+   "targetId": "file-explorer",
+   "inserters": [
+    "dsh-file-explorer-kit",
+    "/vfvrpq/dsh-file-explorer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/vfvrpq/dsh-file-explorer",
+   "file": "data\\dsh-patches\\_vfvrpq_dsh-file-explorer.yml",
+   "line": 4,
+   "targetId": "file-explorer",
+   "inserters": [
+    "dsh-file-explorer-kit",
+    "/vfvrpq/dsh-file-explorer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-legal-workbench",
+   "file": "data\\dsh-patches\\dsh-legal-workbench.yml",
+   "line": 4,
+   "targetId": "dsh-workbench",
+   "inserters": [
+    "dsh-legal-workbench",
+    "dsh-workbench"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-workbench",
+   "file": "data\\dsh-patches\\dsh-workbench.yml",
+   "line": 3,
+   "targetId": "dsh-workbench",
+   "inserters": [
+    "dsh-legal-workbench",
+    "dsh-workbench"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-local-board",
+   "file": "data\\dsh-patches\\dsh-local-board.yml",
+   "line": 2,
+   "targetId": "kanban",
+   "inserters": [
+    "dsh-local-board",
+    "/lukstei/dsh-client-kanban"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lukstei/dsh-client-kanban",
+   "file": "data\\dsh-patches\\_lukstei_dsh-client-kanban.yml",
+   "line": 2,
+   "targetId": "kanban",
+   "inserters": [
+    "dsh-local-board",
+    "/lukstei/dsh-client-kanban"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-office-plugin",
+   "file": "data\\dsh-patches\\dsh-office-plugin.yml",
+   "line": 2,
+   "targetId": "office",
+   "inserters": [
+    "dsh-office-plugin",
+    "dsh-office"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-office",
+   "file": "data\\dsh-patches\\dsh-office.yml",
+   "line": 7,
+   "targetId": "office",
+   "inserters": [
+    "dsh-office-plugin",
+    "dsh-office"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-panes",
+   "file": "data\\dsh-patches\\dsh-panes.yml",
+   "line": 4,
+   "targetId": "workbench",
+   "inserters": [
+    "dsh-panes",
+    "dsh-workbench-danmaku",
+    "dsh-workbench-host"
+   ],
+   "inserterCount": 3
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-workbench-danmaku",
+   "file": "data\\dsh-patches\\dsh-workbench-danmaku.yml",
+   "line": 1,
+   "targetId": "workbench",
+   "inserters": [
+    "dsh-panes",
+    "dsh-workbench-danmaku",
+    "dsh-workbench-host"
+   ],
+   "inserterCount": 3
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-workbench-host",
+   "file": "data\\dsh-patches\\dsh-workbench-host.yml",
+   "line": 2,
+   "targetId": "workbench",
+   "inserters": [
+    "dsh-panes",
+    "dsh-workbench-danmaku",
+    "dsh-workbench-host"
+   ],
+   "inserterCount": 3
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-piano-nav",
+   "file": "data\\dsh-patches\\dsh-piano-nav.yml",
+   "line": 12,
+   "targetId": "sm-context-piano",
+   "inserters": [
+    "dsh-piano-nav",
+    "/hjj345345/dsh-sm-context-piano"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/hjj345345/dsh-sm-context-piano",
+   "file": "data\\dsh-patches\\_hjj345345_dsh-sm-context-piano.yml",
+   "line": 10,
+   "targetId": "sm-context-piano",
+   "inserters": [
+    "dsh-piano-nav",
+    "/hjj345345/dsh-sm-context-piano"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-plugin-media-wallpaper",
+   "file": "data\\dsh-patches\\dsh-plugin-media-wallpaper.yml",
+   "line": 4,
+   "targetId": "wallpaper",
+   "inserters": [
+    "dsh-plugin-media-wallpaper",
+    "/frog755/dsh-wallpaper"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/frog755/dsh-wallpaper",
+   "file": "data\\dsh-patches\\_frog755_dsh-wallpaper.yml",
+   "line": 9,
+   "targetId": "wallpaper",
+   "inserters": [
+    "dsh-plugin-media-wallpaper",
+    "/frog755/dsh-wallpaper"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-plugin-prompt-polish",
+   "file": "data\\dsh-patches\\dsh-plugin-prompt-polish.yml",
+   "line": 4,
+   "targetId": "prompt-polish",
+   "inserters": [
+    "dsh-plugin-prompt-polish",
+    "/benrong/dsh-prompt-polish"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/benrong/dsh-prompt-polish",
+   "file": "data\\dsh-patches\\_benrong_dsh-prompt-polish.yml",
+   "line": 3,
+   "targetId": "prompt-polish",
+   "inserters": [
+    "dsh-plugin-prompt-polish",
+    "/benrong/dsh-prompt-polish"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-prompt-enhancer-workbuddy",
+   "file": "data\\dsh-patches\\dsh-prompt-enhancer-workbuddy.yml",
+   "line": 2,
+   "targetId": "prompt-enhancer",
+   "inserters": [
+    "dsh-prompt-enhancer-workbuddy",
+    "/jianyiagi/dsh-prompt-enhancer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/jianyiagi/dsh-prompt-enhancer",
+   "file": "data\\dsh-patches\\_jianyiagi_dsh-prompt-enhancer.yml",
+   "line": 4,
+   "targetId": "prompt-enhancer",
+   "inserters": [
+    "dsh-prompt-enhancer-workbuddy",
+    "/jianyiagi/dsh-prompt-enhancer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-sidenote",
+   "file": "data\\dsh-patches\\dsh-sidenote.yml",
+   "line": 16,
+   "targetId": "side-chat",
+   "inserters": [
+    "dsh-sidenote",
+    "/lonejade/dsh-side-chat"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lonejade/dsh-side-chat",
+   "file": "data\\dsh-patches\\_lonejade_dsh-side-chat.yml",
+   "line": 10,
+   "targetId": "side-chat",
+   "inserters": [
+    "dsh-sidenote",
+    "/lonejade/dsh-side-chat"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "dsh-windows-screenshot",
+   "file": "data\\dsh-patches\\dsh-windows-screenshot.yml",
+   "line": 2,
+   "targetId": "dsh-screenshot",
+   "inserters": [
+    "dsh-windows-screenshot",
+    "/joythatway/dsh-screenshot"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/joythatway/dsh-screenshot",
+   "file": "data\\dsh-patches\\_joythatway_dsh-screenshot.yml",
+   "line": 2,
+   "targetId": "dsh-screenshot",
+   "inserters": [
+    "dsh-windows-screenshot",
+    "/joythatway/dsh-screenshot"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 101,
+   "targetId": "subagent-model-selection-settings",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 19,
+   "targetId": "subagent-model-selection-settings",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 123,
+   "targetId": "workspace",
+   "inserters": [
+    "seektty",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 48,
+   "targetId": "workspace",
+   "inserters": [
+    "seektty",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 126,
+   "targetId": "session-stats",
+   "inserters": [
+    "seektty",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 31,
+   "targetId": "session-stats",
+   "inserters": [
+    "seektty",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 153,
+   "targetId": "session-reference",
+   "inserters": [
+    "seektty",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 22,
+   "targetId": "session-reference",
+   "inserters": [
+    "seektty",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 170,
+   "targetId": "cordis-host-runner",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 22,
+   "targetId": "cordis-host-runner",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 182,
+   "targetId": "tui-runner",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 13,
+   "targetId": "tui-runner",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 189,
+   "targetId": "preset-standard",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 50,
+   "targetId": "preset-standard",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 336,
+   "targetId": "preset-minimal",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 302,
+   "targetId": "preset-minimal",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "seektty",
+   "file": "data\\dsh-patches\\seektty.yml",
+   "line": 398,
+   "targetId": "preset-ptc",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "file": "data\\dsh-patches\\_huiliyi37_dsh-tianshu-tui.yml",
+   "line": 174,
+   "targetId": "preset-ptc",
+   "inserters": [
+    "seektty",
+    "/huiliyi37/dsh-tianshu-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/aiwayds/dsh-tui-pi",
+   "file": "data\\dsh-patches\\_aiwayds_dsh-tui-pi.yml",
+   "line": 73,
+   "targetId": "dsh-tui",
+   "inserters": [
+    "/aiwayds/dsh-tui-pi",
+    "/deepseek-harness-tui/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "file": "data\\dsh-patches\\_deepseek-harness-tui_dsh-tui.yml",
+   "line": 455,
+   "targetId": "dsh-tui",
+   "inserters": [
+    "/aiwayds/dsh-tui-pi",
+    "/deepseek-harness-tui/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/aiwayds/dsh-tui-pi",
+   "file": "data\\dsh-patches\\_aiwayds_dsh-tui-pi.yml",
+   "line": 77,
+   "targetId": "tool-ask-user",
+   "inserters": [
+    "/aiwayds/dsh-tui-pi",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lk251066/dsh-tui",
+   "file": "data\\dsh-patches\\_lk251066_dsh-tui.yml",
+   "line": 70,
+   "targetId": "tool-ask-user",
+   "inserters": [
+    "/aiwayds/dsh-tui-pi",
+    "/lk251066/dsh-tui"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/amd47802574/dsh-artifacts",
+   "file": "data\\dsh-patches\\_amd47802574_dsh-artifacts.yml",
+   "line": 20,
+   "targetId": "dsh-artifacts",
+   "inserters": [
+    "/amd47802574/dsh-artifacts",
+    "/lucagiftzek/dsh-artifacts"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lucagiftzek/dsh-artifacts",
+   "file": "data\\dsh-patches\\_lucagiftzek_dsh-artifacts.yml",
+   "line": 13,
+   "targetId": "dsh-artifacts",
+   "inserters": [
+    "/amd47802574/dsh-artifacts",
+    "/lucagiftzek/dsh-artifacts"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/gaor0605-kq/dsh-workspace-explorer",
+   "file": "data\\dsh-patches\\_gaor0605-kq_dsh-workspace-explorer.yml",
+   "line": 2,
+   "targetId": "workspace-explorer",
+   "inserters": [
+    "/gaor0605-kq/dsh-workspace-explorer",
+    "/jiyr0119/dsh-workspace-explorer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/jiyr0119/dsh-workspace-explorer",
+   "file": "data\\dsh-patches\\_jiyr0119_dsh-workspace-explorer.yml",
+   "line": 10,
+   "targetId": "workspace-explorer",
+   "inserters": [
+    "/gaor0605-kq/dsh-workspace-explorer",
+    "/jiyr0119/dsh-workspace-explorer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/infcel/dsh-prompt-optimizer",
+   "file": "data\\dsh-patches\\_infcel_dsh-prompt-optimizer.yml",
+   "line": 2,
+   "targetId": "prompt-optimizer",
+   "inserters": [
+    "/infcel/dsh-prompt-optimizer",
+    "/lklkuu/dsh-prompt-optimizer"
+   ],
+   "inserterCount": 2
+  },
+  {
+   "kind": "O4",
+   "package": "/lklkuu/dsh-prompt-optimizer",
+   "file": "data\\dsh-patches\\_lklkuu_dsh-prompt-optimizer.yml",
+   "line": 19,
+   "targetId": "prompt-optimizer",
+   "inserters": [
+    "/infcel/dsh-prompt-optimizer",
+    "/lklkuu/dsh-prompt-optimizer"
+   ],
+   "inserterCount": 2
+  }
+ ],
+ "perPackage": [
+  {
+   "package": "codsh-bundle",
+   "own_ids": 3,
+   "overrides": 25,
+   "externalRefs": [
+    "system-prompt",
+    "hmr",
+    "tools",
+    "tool-bash",
+    "tool-pwsh",
+    "tool-jobs",
+    "tool-fs",
+    "tool-fs-search",
+    "skill-filesystem",
+    "tool-skill",
+    "tool-goal",
+    "plan-mode",
+    "compaction-basic",
+    "command-compact",
+    "tool-result-pruner",
+    "tool-subagent-control",
+    "tool-subagent-list-agents",
+    "tool-subagent",
+    "tool-subagent-fork",
+    "workflow-ptc",
+    "tool-workflow",
+    "tool-ralph",
+    "agent-instructions",
+    "tool-todo",
+    "tool-web"
+   ]
+  },
+  {
+   "package": "dsh-composer-plus",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "session-query-sqlite"
+   ]
+  },
+  {
+   "package": "dsh-file-review-tab",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-deliverables"
+   ]
+  },
+  {
+   "package": "dsh-file-review",
+   "own_ids": 2,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-deliverables"
+   ]
+  },
+  {
+   "package": "dsh-group-status",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-workspace"
+   ]
+  },
+  {
+   "package": "dsh-harness-together",
+   "own_ids": 2,
+   "overrides": 1,
+   "externalRefs": [
+    "permission"
+   ]
+  },
+  {
+   "package": "dsh-personal-model-picker",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-model-selection"
+   ]
+  },
+  {
+   "package": "dsh-plugin-brand-custom",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-brand-official"
+   ]
+  },
+  {
+   "package": "dsh-plugin-open-with",
+   "own_ids": 1,
+   "overrides": 2,
+   "externalRefs": [
+    "open-in-app",
+    "ui-open-in-app"
+   ]
+  },
+  {
+   "package": "dsh-sidebar-sections",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-workspace"
+   ]
+  },
+  {
+   "package": "fishball-core",
+   "own_ids": 12,
+   "overrides": 22,
+   "externalRefs": [
+    "schedule",
+    "open-in-app",
+    "terminal-controller",
+    "dsh-instance",
+    "preset-standard",
+    "preset-ptc",
+    "preset-cordis",
+    "preset-minimal",
+    "sandbox-policy",
+    "approval",
+    "permission",
+    "agent-preset-registry",
+    "ui-subagent",
+    "ui-schedule",
+    "ui-permission",
+    "ui-agent-preset",
+    "entry-customization",
+    "ui-open-in-app",
+    "ui-sidebar-terminal",
+    "ui-sidebar-files",
+    "ui-model-selection",
+    "ui-settings-general"
+   ]
+  },
+  {
+   "package": "seektty",
+   "own_ids": 31,
+   "overrides": 28,
+   "externalRefs": [
+    "system-prompt",
+    "hmr",
+    "session-query-sqlite",
+    "tools",
+    "tool-bash",
+    "tool-pwsh",
+    "tool-jobs",
+    "tool-fs",
+    "tool-fs-search",
+    "tool-str-replace-editor",
+    "skill-filesystem",
+    "tool-skill",
+    "command-goal",
+    "tool-goal",
+    "plan-mode",
+    "compaction-basic",
+    "command-compact",
+    "tool-result-pruner",
+    "tool-subagent-control",
+    "tool-subagent-list-agents",
+    "tool-subagent",
+    "tool-subagent-fork",
+    "workflow-ptc",
+    "tool-workflow",
+    "tool-ralph",
+    "agent-instructions",
+    "tool-todo",
+    "tool-web"
+   ]
+  },
+  {
+   "package": "/aiwayds/dsh-tui-pi",
+   "own_ids": 4,
+   "overrides": 2,
+   "externalRefs": [
+    "session-projection-cache",
+    "session-query-sqlite"
+   ]
+  },
+  {
+   "package": "/beellix-ai/dsh-web-gui",
+   "own_ids": 2,
+   "overrides": 3,
+   "externalRefs": [
+    "ui-settings-general",
+    "ui-sidebar",
+    "session-controller"
+   ]
+  },
+  {
+   "package": "/deepseek-harness-tui/dsh-tui",
+   "own_ids": 20,
+   "overrides": 28,
+   "externalRefs": [
+    "system-prompt",
+    "llm-deepseek",
+    "agent-loop",
+    "agent-instructions",
+    "command-compact",
+    "compaction-basic",
+    "plan-mode",
+    "skill-filesystem",
+    "tool-bash",
+    "tool-fs",
+    "tool-fs-search",
+    "command-goal",
+    "tool-goal",
+    "tool-jobs",
+    "tool-pwsh",
+    "tool-ralph",
+    "tool-result-pruner",
+    "tool-skill",
+    "tool-subagent",
+    "tool-subagent-control",
+    "tool-subagent-fork",
+    "tool-subagent-list-agents",
+    "tool-todo",
+    "tool-web",
+    "tool-workflow",
+    "sandbox-policy",
+    "approval",
+    "session-persistence-jsonl"
+   ]
+  },
+  {
+   "package": "/dsh-blue/blue",
+   "own_ids": 4,
+   "overrides": 26,
+   "externalRefs": [
+    "system-prompt",
+    "hmr",
+    "tool-bash",
+    "tool-pwsh",
+    "tool-jobs",
+    "tool-fs",
+    "tool-fs-search",
+    "tool-str-replace-editor",
+    "skill-filesystem",
+    "tool-skill",
+    "tool-goal",
+    "plan-mode",
+    "compaction-basic",
+    "command-compact",
+    "tool-result-pruner",
+    "tool-subagent-control",
+    "tool-subagent-list-agents",
+    "tool-subagent",
+    "tool-subagent-fork",
+    "workflow-worker-thread",
+    "tool-workflow",
+    "tool-ralph",
+    "agent-instructions",
+    "tool-todo",
+    "tool-web",
+    "session-title-llm"
+   ]
+  },
+  {
+   "package": "/ephemeral-ai/mayfly-host",
+   "own_ids": 3,
+   "overrides": 2,
+   "externalRefs": [
+    "web-runtime",
+    "harness-dev-context"
+   ]
+  },
+  {
+   "package": "/frog755/dsh-wallpaper",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "webserver"
+   ]
+  },
+  {
+   "package": "/huiliyi37/dsh-tianshu-tui",
+   "own_ids": 9,
+   "overrides": 22,
+   "externalRefs": [
+    "tool-plugin-manager",
+    "tool-bash",
+    "tool-pwsh",
+    "tool-jobs",
+    "tool-fs",
+    "tool-fs-search",
+    "skill-filesystem",
+    "tool-skill",
+    "command-goal",
+    "tool-goal",
+    "plan-mode",
+    "compaction-basic",
+    "command-compact",
+    "tool-result-pruner",
+    "tool-subagent-control",
+    "tool-subagent",
+    "tool-subagent-fork",
+    "workflow-ptc",
+    "tool-workflow",
+    "agent-instructions",
+    "tool-todo",
+    "tool-web"
+   ]
+  },
+  {
+   "package": "/k99k5/dsh-suggest-card",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-workspace"
+   ]
+  },
+  {
+   "package": "/lihongxu0221/dsh-workspace-ui",
+   "own_ids": 7,
+   "overrides": 1,
+   "externalRefs": [
+    "ui-workspace"
+   ]
+  },
+  {
+   "package": "/lk251066/dsh-tui",
+   "own_ids": 12,
+   "overrides": 4,
+   "externalRefs": [
+    "agent-loop",
+    "system-prompt",
+    "hmr",
+    "tools"
+   ]
+  },
+  {
+   "package": "/suifei/dsh-ai-team",
+   "own_ids": 1,
+   "overrides": 3,
+   "externalRefs": [
+    "sandbox-policy",
+    "approval",
+    "permission"
+   ]
+  },
+  {
+   "package": "/wjj865-code/dsh-orchestrator",
+   "own_ids": 1,
+   "overrides": 1,
+   "externalRefs": [
+    "agent-team"
+   ]
+  },
+  {
+   "package": "/zhaoyang10/dsh-best-workspace",
+   "own_ids": 3,
+   "overrides": 1,
+   "externalRefs": [
+    "directory-picker"
+   ]
+  }
+ ]
+}
