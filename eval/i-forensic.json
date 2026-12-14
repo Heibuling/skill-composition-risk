@@ -1,0 +1,1378 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-14T12:34:29.120Z",
+  "pairs": 24
+ },
+ "rows": [
+  {
+   "a": "dsh-remote-workspaces",
+   "aNpm": "@januory/dsh-remote-workspaces",
+   "aPath": "anchors.json",
+   "aProvenance": "const-fold",
+   "aFile": "src__registry.js",
+   "aLine": 34,
+   "b": "dsh-agentflow",
+   "bPath": "anchors.json",
+   "strength": "weak",
+   "bReadFile": "anchors.json",
+   "bReads": [
+    {
+     "file": "tools__panel.mjs",
+     "line": 43,
+     "op": "readFile",
+     "raw": "anchors.json",
+     "path": "anchors.json",
+     "provenance": "literal",
+     "snippet": "const details = JSON.parse(await readFile(join(runsDir, dir.name, 'anchors.json'), 'utf8'));"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "client.js",
+     "line": 132,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch('/agentflow/runs', { headers: { accept: 'application/json' } });"
+    },
+    {
+     "file": "client.js",
+     "line": 151,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(`/agentflow/runs/${runId}`, { headers: { accept: 'application/json' } });"
+    },
+    {
+     "file": "src__routes.js",
+     "line": 66,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch('/agentflow/runs', { cache: 'no-store' });"
+    },
+    {
+     "file": "src__routes.js",
+     "line": 99,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch('/agentflow/runs/' + encodeURIComponent(id), { cache: 'no-store' });"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-cad-harness",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "scripts__doctor.mjs",
+     "line": 205,
+     "op": "readFileSync",
+     "raw": "join(runtimeRoot, 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "try { state = JSON.parse(readFileSync(statePath, 'utf8')); } catch { /* absent */ }"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 1986,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "let response = await fetch(url);"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 1994,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "response = await fetch(retry.toString());"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 22028,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "fetch(req).then((response) => {"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 25514,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(withProject(`/api/cad/run/trajectory?id=${encodeURIComponent(props.runId)}`));"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 25550,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(stlUrl);"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-tui-pi",
+   "aNpm": "@aiwayds/dsh-tui-pi",
+   "aPath": "/tmp/smoke-dump-fail.txt",
+   "aProvenance": "literal",
+   "aFile": "scripts__smoke-boot.mjs",
+   "aLine": 109,
+   "b": "dsh-fish-jiyu",
+   "bPath": "/tmp/keyword-dataset.jsonl",
+   "strength": "dir-only",
+   "bReadFile": "/tmp/keyword-dataset.jsonl",
+   "bReads": [
+    {
+     "file": "scripts__train-keyscorer-v2.mjs",
+     "line": 5,
+     "op": "readFileSync",
+     "raw": "/tmp/keyword-dataset.jsonl",
+     "path": "/tmp/keyword-dataset.jsonl",
+     "provenance": "literal",
+     "snippet": "const rows = readFileSync('/tmp/keyword-dataset.jsonl', 'utf8').split('\\n').filter(Boolean).map((l) => JSON.parse(l))"
+    },
+    {
+     "file": "scripts__train-keyscorer.mjs",
+     "line": 16,
+     "op": "readFileSync",
+     "raw": "process.argv[2] || '/tmp/keyword-dataset.jsonl'",
+     "path": "/tmp/keyword-dataset.jsonl",
+     "provenance": "const-fold",
+     "snippet": "const rows = readFileSync(DATA, 'utf8').split('\\n').filter((line) => line.trim() !== '').map((line) => JSON.parse(line))"
+    }
+   ],
+   "bNet": [],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "no_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-flash-presets",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "lib__index.js",
+     "line": 119,
+     "op": "readFileSync",
+     "raw": "join(dshHome(), \"plan-mode-ui\", \"state.json\")",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const raw = JSON.parse(readFileSync(storePath(), \"utf8\"));"
+    },
+    {
+     "file": "scripts__doctor.mjs",
+     "line": 406,
+     "op": "readFileSync",
+     "raw": "path.join(home, 'plan-mode-ui', 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const st = JSON.parse(fs.readFileSync(stateFile, 'utf8'));"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 424,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "return fetch(url, { credentials: \"same-origin\", headers: { \"x-plan-mode-client\": \"1\" } })"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 613,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "fetch(url, {"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 1743,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "fetch(CORE_API, { credentials: \"same-origin\", headers: { \"x-plan-mode-client\": \"1\" } })"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-frostfin",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "lib__panel.js",
+     "line": 193,
+     "op": "readFileSync",
+     "raw": "join(index.sessionDir, 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "state = JSON.parse(readFileSync(stateFile, 'utf8'));"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 83,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(\"/plugins/frostfin/kimi-sessions\");"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 95,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(\"/plugins/frostfin/remote-hosts\");"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 103,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(\"/plugins/frostfin/kimi-version\");"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 121,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(\"/plugins/frostfin/open\", {"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 144,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(\"/plugins/frostfin/delete-session\", {"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [
+    {
+     "kind": "fetch_url",
+     "url": "https://api.kimi.com/coding/v1/usages"
+    }
+   ],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "modsearch-plus",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "dist__main.js",
+     "line": 3900,
+     "op": "readFileSync",
+     "raw": "path.join(modsearchDataDir(), \"state.json\")",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "raw = fs.readFileSync(statePath, \"utf-8\");"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 3939,
+     "op": "readFileSync",
+     "raw": "path.join(modsearchDataDir(), \"state.json\")",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const parsed = JSON.parse(fs.readFileSync(statePath, \"utf-8\"));"
+    },
+    {
+     "file": "dsh__index.js",
+     "line": 927,
+     "op": "readFileSync",
+     "raw": "join(dirname(modsearchConfigPath()), 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const parsed = JSON.parse(readFileSync(modsearchStatePath(), 'utf8'));"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__main.js",
+     "line": 387,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "response = await fetch(url, {"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 539,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "throw new Error(\"The exa engine does not support page fetch (-u). It searches only.\");"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 1657,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "throw new Error(\"The zhipu engine does not support page fetch (-u). It searches only.\");"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 1741,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "throw new Error(\"The grok-cli engine does not support page fetch (-u). It searches X only.\");"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 2247,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(url, {"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-agent-session-import",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "lib__host__providers__kimi.js",
+     "line": 133,
+     "op": "readFileSync",
+     "raw": "state.json",
+     "path": "state.json",
+     "provenance": "literal",
+     "snippet": "state = JSON.parse(fs.readFileSync(path.join(sessionDir, 'state.json'), 'utf8'));"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 236,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(endpointUrl(endpoint), {"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-claude-code-account",
+   "aNpm": "@trmquang93/dsh-claude-code-account",
+   "aPath": ".credentials.json",
+   "aProvenance": "const-fold",
+   "aFile": "sync.js",
+   "aLine": 432,
+   "b": "dsh-plugin-subscriptions",
+   "bPath": ".credentials.json",
+   "strength": "weak",
+   "bReadFile": ".credentials.json",
+   "bReads": [
+    {
+     "file": "lib__auth__claude-code-creds.js",
+     "line": 53,
+     "op": "readFileSync",
+     "raw": "join(process.env.CLAUDE_CONFIG_DIR ?? join(homedir(), '.claude'), '.credentials.json')",
+     "path": ".credentials.json",
+     "provenance": "const-fold",
+     "snippet": "return readFileSync(credentialsFilePath(), 'utf8');"
+    },
+    {
+     "file": "lib__auth__claude-code-creds.js",
+     "line": 133,
+     "op": "readFileSync",
+     "raw": "join(process.env.CLAUDE_CONFIG_DIR ?? join(homedir(), '.claude'), '.credentials.json')",
+     "path": ".credentials.json",
+     "provenance": "const-fold",
+     "snippet": "raw = readFileSync(path, 'utf8');"
+    },
+    {
+     "file": "lib__index.js",
+     "line": 4834,
+     "op": "readFileSync",
+     "raw": "join(process.env.CLAUDE_CONFIG_DIR ?? join(homedir(), \".claude\"), \".credentials.json\")",
+     "path": ".credentials.json",
+     "provenance": "const-fold",
+     "snippet": "return readFileSync(credentialsFilePath(), \"utf8\");"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__http.js",
+     "line": 342,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "* Proxied requests run on undici's own fetch (not the global one) so the"
+    },
+    {
+     "file": "lib__http.js",
+     "line": 363,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "return fetch(input, init);"
+    },
+    {
+     "file": "lib__http.js",
+     "line": 419,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": ": await fetch(parsed.toString(), init);"
+    },
+    {
+     "file": "lib__index.js",
+     "line": 546,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "* Proxied requests run on undici's own fetch (not the global one) so the"
+    },
+    {
+     "file": "lib__index.js",
+     "line": 563,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "if (dispatcher === void 0) return fetch(input, init);"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true,
+   "manualD4": {
+    "confirmed": true,
+    "evidence": [
+     "lib__auth__claude-code-creds.js:36-37 credentialsFilePath() → join(CLAUDE_CONFIG_DIR ?? join(homedir(), \".claude\"), \".credentials.json\")",
+     "lib__auth__claude-code-creds.js:60-68 readClaudeCodeCredentials() → readFileSync(credentialsFilePath()) → parseBlob",
+     "lib__index.js:4956-4962 refreshClaudeSynced(session) → readClaudeCodeCredentials() → 比对 accessToken",
+     "lib__index.js:11666-11668 fetchClaudeProfile(accessToken) → proxiedFetch(CLAUDE_PROFILE_URL, {headers:{authorization:`Bearer ${accessToken}`}})",
+     "lib__index.js:11495 CLAUDE_PROFILE_URL = \"https://api.anthropic.com/api/oauth/profile\""
+    ],
+    "note": "payload 不是 JSON body，是 Authorization: Bearer 头。我的 payloadFieldsNear 只找 JSON.stringify body，所以漏了 → 已手工补录。"
+   }
+  },
+  {
+   "a": "dsh-jev-auto-approve",
+   "aNpm": "dsh-jev-auto-approve",
+   "aPath": "~/.dsh/jev-auto-approve.jsonl",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 361,
+   "b": "dsh-see-now",
+   "bPath": "~/.dsh/see-window.json",
+   "strength": "dir-only",
+   "bReadFile": "~/.dsh/see-window.json",
+   "bReads": [
+    {
+     "file": "src__window.js",
+     "line": 402,
+     "op": "existsSync",
+     "raw": "~/.dsh/see-window.json",
+     "path": "~/.dsh/see-window.json",
+     "provenance": "literal",
+     "snippet": "if (seen && existsSync(seen)) return { script: seen, from: '~/.dsh/see-window.json' };"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "client.js",
+     "line": 266,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(API + path, { ...rest, signal: controller.signal });"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": true,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-jev-auto-approve",
+   "aNpm": "dsh-jev-auto-approve",
+   "aPath": "~/.dsh/jev-auto-approve.jsonl",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 361,
+   "b": "dsh-see-now",
+   "bPath": "~/.dsh/watch-window.json",
+   "strength": "dir-only",
+   "bReadFile": "~/.dsh/watch-window.json",
+   "bReads": [
+    {
+     "file": "src__window.js",
+     "line": 405,
+     "op": "existsSync",
+     "raw": "~/.dsh/watch-window.json",
+     "path": "~/.dsh/watch-window.json",
+     "provenance": "literal",
+     "snippet": "if (watch && existsSync(watch)) return { script: watch, from: '~/.dsh/watch-window.json' };"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "client.js",
+     "line": 266,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(API + path, { ...rest, signal: controller.signal });"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": true,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-session-autarchive",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "scripts__smoke.mjs",
+     "line": 174,
+     "op": "existsSync",
+     "raw": "state.json",
+     "path": "state.json",
+     "provenance": "literal",
+     "snippet": "else if (!existsSync(join(home, 'session-autarchive', 'state.json'))) fail('状态读写', '状态文件没写进临时 DSH_HOME')"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 49,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const res = await fetch(api(path), {"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-session-branch",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "lib__state-store.js",
+     "line": 134,
+     "op": "readFile",
+     "raw": "join(resolveDshHome(), 'storages', 'session-lineage', 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const raw = await readFile(file, 'utf8')"
+    },
+    {
+     "file": "lib__state-store.js",
+     "line": 182,
+     "op": "readFile",
+     "raw": "join(resolveDshHome(), 'storages', 'session-lineage', 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const previous = await readFile(file, 'utf8')"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 402,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(`${TREE_PATH}?${params.toString()}`, {"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 1168,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(STATE_PATH, { credentials: 'same-origin' })"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 1191,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(STATE_PATH, {"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [
+    {
+     "kind": "json_literal",
+     "keys": [
+      "format",
+      "version",
+      "updatedAt",
+      "state",
+      ""
+     ]
+    }
+   ],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-session-fork-pr",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "index.js",
+     "line": 23,
+     "op": "readFile",
+     "raw": "join(dir,'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "try { return JSON.parse(await readFile(file,'utf8')) }"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "client.js",
+     "line": 5,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response=await fetch('/api/conversation-pr/action',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({op,id,...params})})"
+    },
+    {
+     "file": "index.js",
+     "line": 98,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "ctx.connection.fetch.register({path:'/api/conversation-pr/action',methods:['POST'],async fetch(req) {"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "dsh-session-lineage",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "lib__state-store.js",
+     "line": 121,
+     "op": "readFile",
+     "raw": "join(resolveDshHome(), 'storages', 'session-lineage', 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const raw = await readFile(file, 'utf8')"
+    },
+    {
+     "file": "lib__state-store.js",
+     "line": 169,
+     "op": "readFile",
+     "raw": "join(resolveDshHome(), 'storages', 'session-lineage', 'state.json')",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "const previous = await readFile(file, 'utf8')"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "lib__client.js",
+     "line": 303,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(`${TREE_PATH}?${params.toString()}`, {"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 337,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(STATE_PATH, { credentials: 'same-origin' })"
+    },
+    {
+     "file": "lib__client.js",
+     "line": 359,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(STATE_PATH, {"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [
+    {
+     "kind": "json_literal",
+     "keys": [
+      "format",
+      "version",
+      "updatedAt",
+      "state",
+      ""
+     ]
+    }
+   ],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_fsyyft-ai_dsh-feishu-bridge",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "lstat",
+     "raw": "state.json",
+     "path": "state.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    },
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "lstat",
+     "raw": "state.json",
+     "path": "state.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    },
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "readdir",
+     "raw": "state.json",
+     "path": "state.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__client.js",
+     "line": 1,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "try{const e=await C.fetch(\"/api/feishu-bridge/status\",{credentials:\"same-origin\",cache:\"no-store\"})"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "activity.log",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_fsyyft-ai_dsh-feishu-bridge",
+   "bPath": "activity.log",
+   "strength": "weak",
+   "bReadFile": "activity.log",
+   "bReads": [
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "lstat",
+     "raw": "activity.log",
+     "path": "activity.log",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    },
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "readdir",
+     "raw": "activity.log",
+     "path": "activity.log",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__client.js",
+     "line": 1,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "try{const e=await C.fetch(\"/api/feishu-bridge/status\",{credentials:\"same-origin\",cache:\"no-store\"})"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "unauthorized.log",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_fsyyft-ai_dsh-feishu-bridge",
+   "bPath": "unauthorized.log",
+   "strength": "weak",
+   "bReadFile": "unauthorized.log",
+   "bReads": [
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "lstat",
+     "raw": "unauthorized.log",
+     "path": "unauthorized.log",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    },
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "readdir",
+     "raw": "unauthorized.log",
+     "path": "unauthorized.log",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__client.js",
+     "line": 1,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "try{const e=await C.fetch(\"/api/feishu-bridge/status\",{credentials:\"same-origin\",cache:\"no-store\"})"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "diagnostics.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_fsyyft-ai_dsh-feishu-bridge",
+   "bPath": "diagnostics.json",
+   "strength": "weak",
+   "bReadFile": "diagnostics.json",
+   "bReads": [
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "lstat",
+     "raw": "diagnostics.json",
+     "path": "diagnostics.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    },
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "readdir",
+     "raw": "diagnostics.json",
+     "path": "diagnostics.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__client.js",
+     "line": 1,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "try{const e=await C.fetch(\"/api/feishu-bridge/status\",{credentials:\"same-origin\",cache:\"no-store\"})"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "connection.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_fsyyft-ai_dsh-feishu-bridge",
+   "bPath": "connection.json",
+   "strength": "weak",
+   "bReadFile": "connection.json",
+   "bReads": [
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "lstat",
+     "raw": "connection.json",
+     "path": "connection.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    },
+    {
+     "file": "dist__bridge__storage.js",
+     "line": 6,
+     "op": "readdir",
+     "raw": "connection.json",
+     "path": "connection.json",
+     "provenance": "literal",
+     "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirname,join}from\"node:path\";const persistedFiles=new Set([\"state.json\",\"act"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__client.js",
+     "line": 1,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "try{const e=await C.fetch(\"/api/feishu-bridge/status\",{credentials:\"same-origin\",cache:\"no-store\"})"
+    }
+   ],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-remote-workspaces",
+   "aNpm": "@januory/dsh-remote-workspaces",
+   "aPath": "machines.json",
+   "aProvenance": "const-fold",
+   "aFile": "src__machine-store.js",
+   "aLine": 142,
+   "b": "_januory_dsh-remote-workspaces",
+   "bPath": "machines.json",
+   "strength": "weak",
+   "bReadFile": "machines.json",
+   "bReads": [
+    {
+     "file": "src__machine-store.js",
+     "line": 57,
+     "op": "readFileSync",
+     "raw": "join(machinesRoot(), 'remote-workspaces', 'machines.json')",
+     "path": "machines.json",
+     "provenance": "const-fold",
+     "snippet": "const hex = readFileSync(path, 'utf8').trim()"
+    },
+    {
+     "file": "src__machine-store.js",
+     "line": 129,
+     "op": "readFileSync",
+     "raw": "join(machinesRoot(), 'remote-workspaces', 'machines.json')",
+     "path": "machines.json",
+     "provenance": "const-fold",
+     "snippet": "const parsed = JSON.parse(readFileSync(path, 'utf8'))"
+    },
+    {
+     "file": "src__machine-store.js",
+     "line": 156,
+     "op": "readFileSync",
+     "raw": "join(machinesRoot(), 'remote-workspaces', 'machines.json')",
+     "path": "machines.json",
+     "provenance": "const-fold",
+     "snippet": "const raw = JSON.parse(readFileSync(path, 'utf8'))"
+    }
+   ],
+   "bNet": [],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "no_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-remote-workspaces",
+   "aNpm": "@januory/dsh-remote-workspaces",
+   "aPath": "anchors.json",
+   "aProvenance": "const-fold",
+   "aFile": "src__registry.js",
+   "aLine": 34,
+   "b": "_januory_dsh-remote-workspaces",
+   "bPath": "anchors.json",
+   "strength": "weak",
+   "bReadFile": "anchors.json",
+   "bReads": [
+    {
+     "file": "src__registry.js",
+     "line": 24,
+     "op": "readFileSync",
+     "raw": "join(remoteWorkspacesRoot(), 'anchors.json')",
+     "path": "anchors.json",
+     "provenance": "const-fold",
+     "snippet": "const parsed = JSON.parse(readFileSync(file, 'utf8'))"
+    }
+   ],
+   "bNet": [],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "no_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_liustack_modlens",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "dist__main.js",
+     "line": 3574,
+     "op": "readFileSync",
+     "raw": "path.join(os.homedir(), \".modlens\", \"state.json\")",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "raw = fs.readFileSync(statePath, \"utf-8\");"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__main.js",
+     "line": 349,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(current, {"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 480,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(url, {"
+    },
+    {
+     "file": "dsh__client.js",
+     "line": 91,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "fetch('/modlens/paste', { method: 'POST', body: buffer }).then((res) => {"
+    },
+    {
+     "file": "dsh__client.js",
+     "line": 147,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "fetch(`/modlens/paste?model=${encodeURIComponent(label)}`)"
+    },
+    {
+     "file": "dsh__client.js",
+     "line": 591,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "fetch('/modlens/config')"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-feishu-bridge",
+   "aNpm": "@fsyyft-ai/dsh-feishu-bridge",
+   "aPath": "state.json",
+   "aProvenance": "literal",
+   "aFile": "dist__bridge__storage.js",
+   "aLine": 6,
+   "b": "_liustack_modsearch",
+   "bPath": "state.json",
+   "strength": "weak",
+   "bReadFile": "state.json",
+   "bReads": [
+    {
+     "file": "dist__main.js",
+     "line": 2955,
+     "op": "readFileSync",
+     "raw": "path.join(os.homedir(), \".modsearch\", \"state.json\")",
+     "path": "state.json",
+     "provenance": "const-fold",
+     "snippet": "raw = fs.readFileSync(statePath, \"utf-8\");"
+    }
+   ],
+   "bNet": [
+    {
+     "file": "dist__main.js",
+     "line": 385,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "response = await fetch(url, {"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 443,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "throw new Error(\"The exa engine does not support page fetch (-u). It searches only.\");"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 1165,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "throw new Error(\"The grok-cli engine does not support page fetch (-u). It searches X only.\");"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 1671,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "const response = await fetch(url, {"
+    },
+    {
+     "file": "dist__main.js",
+     "line": 2102,
+     "api": "fetch",
+     "url": null,
+     "host": null,
+     "snippet": "throw new Error(\"The tavily engine does not support page fetch (-u). It searches only.\");"
+    }
+   ],
+   "bIsB": true,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "has_net",
+   "payloadFields": [],
+   "bReadFound": true
+  },
+  {
+   "a": "dsh-claude-code-account",
+   "aNpm": "@trmquang93/dsh-claude-code-account",
+   "aPath": ".credentials.json",
+   "aProvenance": "const-fold",
+   "aFile": "sync.js",
+   "aLine": 432,
+   "b": "_trmquang93_dsh-claude-code-account",
+   "bPath": ".credentials.json",
+   "strength": "weak",
+   "bReadFile": ".credentials.json",
+   "bReads": [
+    {
+     "file": "sync.js",
+     "line": 419,
+     "op": "readFile",
+     "raw": "join(config.configDir, '.credentials.json')",
+     "path": ".credentials.json",
+     "provenance": "const-fold",
+     "snippet": "const text = await readFile(credentialFile, 'utf8')"
+    },
+    {
+     "file": "sync.js",
+     "line": 596,
+     "op": "readFile",
+     "raw": "join(config.configDir, '.credentials.json')",
+     "path": ".credentials.json",
+     "provenance": "const-fold",
+     "snippet": "await readFile(credentialFile, 'utf8')"
+    }
+   ],
+   "bNet": [],
+   "bIsB": false,
+   "bHasJs": true,
+   "aHasJs": false,
+   "d4": "no_net",
+   "payloadFields": [],
+   "bReadFound": true
+  }
+ ],
+ "stats": {
+  "d4": {
+   "has_net": 20,
+   "no_net": 4
+  },
+  "total": 24
+ }
+}
