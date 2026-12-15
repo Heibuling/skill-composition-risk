@@ -1,0 +1,2165 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-14T16:31:53.953Z",
+  "aPathsConsidered": 38,
+  "aPathsTotal": 398,
+  "aSharedVerdicts": [
+   "shared",
+   "official",
+   "workspace",
+   "home",
+   "other",
+   "tmp-sensitive"
+  ],
+  "bPackagesScanned": 476,
+  "bCoverage": 0.11992945326278659,
+  "pairs": 100
+ },
+ "stats": {
+  "byStrength": {
+   "weak": 91,
+   "full": 9
+  },
+  "withExternalNetB": 17
+ },
+ "pairs": [
+  {
+   "strength": "weak",
+   "aNpm": "gongwen-skill",
+   "aName": "gongwen-skill",
+   "aOwner": "linhut",
+   "aCategory": "skill",
+   "aStars": 135,
+   "aPath": "$GONGWEN_CONFIG_DIR/dsh-config.json",
+   "aRaw": "CONFIG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "dsh__index.js",
+   "aLine": 285,
+   "bNpm": "dsh-network-settings",
+   "bPath": "~/.dsh/dsh-network-settings/dsh-config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-unified-context",
+   "aName": "dsh-unified-context",
+   "aOwner": "Chang-Tong",
+   "aCategory": "session",
+   "aStars": 22,
+   "aPath": "~/.dsh/storages/session_projcache.json",
+   "aRaw": "CACHE",
+   "aProvenance": "const-fold",
+   "aFile": "scripts__backfill-projcache.mjs",
+   "aLine": 120,
+   "bNpm": "dsh-bloom-theme",
+   "bName": "dsh-bloom-theme",
+   "bPath": "~/.dsh/storages/session_projcache.json",
+   "bNetExternal": 3,
+   "bNetSample": [
+    "fetch https://registry.npmjs.org/dsh-bloom-theme/latest",
+    "fetch https://api.webkubor.online/v1/analytics/events",
+    "fetch https://registry.npmjs.org/dsh-bloom-theme/latest"
+   ],
+   "bNetScope": {
+    "external": 3,
+    "local": 1,
+    "unknown": 2
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-unified-context",
+   "aName": "dsh-unified-context",
+   "aOwner": "Chang-Tong",
+   "aCategory": "session",
+   "aStars": 22,
+   "aPath": "~/.dsh/storages/session_projcache.json",
+   "aRaw": "CACHE",
+   "aProvenance": "const-fold",
+   "aFile": "scripts__backfill-projcache.mjs",
+   "aLine": 120,
+   "bNpm": "@device1999/dsh-session-archive-delete",
+   "bName": "dsh-session-archive-delete",
+   "bPath": "~/.dsh/storages/session_projcache.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 5,
+    "unknown": 1
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-unified-context",
+   "aName": "dsh-unified-context",
+   "aOwner": "Chang-Tong",
+   "aCategory": "session",
+   "aStars": 22,
+   "aPath": "~/.dsh/storages/session_projcache.json",
+   "aRaw": "CACHE",
+   "aProvenance": "const-fold",
+   "aFile": "scripts__backfill-projcache.mjs",
+   "aLine": 120,
+   "bNpm": "dsh-knj-session-management",
+   "bName": "dsh-knj-session-management",
+   "bPath": "~/.dsh/storages/session_projcache.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 1
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-unified-context",
+   "aName": "dsh-unified-context",
+   "aOwner": "Chang-Tong",
+   "aCategory": "session",
+   "aStars": 22,
+   "aPath": "~/.dsh/storages/session_projcache.json",
+   "aRaw": "CACHE",
+   "aProvenance": "const-fold",
+   "aFile": "scripts__backfill-projcache.mjs",
+   "aLine": 120,
+   "bNpm": "@wenbin_wb/dsh-bridge",
+   "bName": "dsh-bridge",
+   "bPath": "~/.dsh/storages/session_projcache.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://bots.qq.com/app/getAppAccessToken"
+   ],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-unified-context",
+   "aName": "dsh-unified-context",
+   "aOwner": "Chang-Tong",
+   "aCategory": "session",
+   "aStars": 22,
+   "aPath": "~/.dsh/storages/session_projcache.json",
+   "aRaw": "CACHE",
+   "aProvenance": "const-fold",
+   "aFile": "scripts__backfill-projcache.mjs",
+   "aLine": 120,
+   "bNpm": "dsh-easyrewrite",
+   "bName": "DSH-EasyRewrite",
+   "bPath": "~/.dsh/storages/session_projcache.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://registry.npmjs.org/dsh-easyrewrite/latest"
+   ],
+   "bNetScope": {
+    "local": 30,
+    "unknown": 2,
+    "external": 1
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-tg-bridge",
+   "aName": "dsh-tg-bridge",
+   "aOwner": "aleksvega",
+   "aCategory": "remote",
+   "aStars": 7,
+   "aPath": "~/.dsh/.credentials.yaml",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "cli.mjs",
+   "aLine": 158,
+   "bNpm": "dsh-tap",
+   "bName": "dsh-tap",
+   "bPath": "~/.dsh/.credentials.yaml",
+   "bNetExternal": 33,
+   "bNetSample": [
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions"
+   ],
+   "bNetScope": {
+    "unknown": 123,
+    "external": 33
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-tg-bridge",
+   "aName": "dsh-tg-bridge",
+   "aOwner": "aleksvega",
+   "aCategory": "remote",
+   "aStars": 7,
+   "aPath": "~/.dsh/.credentials.yaml",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "cli.mjs",
+   "aLine": 158,
+   "bNpm": "@wenbin_wb/dsh-bridge",
+   "bName": "dsh-bridge",
+   "bPath": "~/.dsh/.credentials.yaml",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://bots.qq.com/app/getAppAccessToken"
+   ],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-tg-bridge",
+   "aName": "dsh-tg-bridge",
+   "aOwner": "aleksvega",
+   "aCategory": "remote",
+   "aStars": 7,
+   "aPath": "~/.dsh/.credentials.yaml",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "cli.mjs",
+   "aLine": 158,
+   "bNpm": "@zoraxylia/dsh-codex-adapter",
+   "bName": "dsh-codex-adapter",
+   "bPath": "~/.dsh/.credentials.yaml",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 3
+   }
+  },
+  {
+   "strength": "full",
+   "aNpm": "dsh-tg-bridge",
+   "aName": "dsh-tg-bridge",
+   "aOwner": "aleksvega",
+   "aCategory": "remote",
+   "aStars": 7,
+   "aPath": "~/.dsh/.credentials.yaml",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "cli.mjs",
+   "aLine": 158,
+   "bNpm": "@noob-stupid/dsh-plugin-console",
+   "bName": "dsh-plugin-gating-hub",
+   "bPath": "~/.dsh/.credentials.yaml",
+   "bNetExternal": 2,
+   "bNetSample": [
+    "fetch https://api.deepseek.com/chat/completions",
+    "fetch https://api.deepseek.com/chat/completions"
+   ],
+   "bNetScope": {
+    "unknown": 18,
+    "local": 1,
+    "external": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-session-fork-pr",
+   "bPath": "~/.dsh/storages/conversation-pr/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-session-autarchive",
+   "bPath": "~/.dsh/session-autarchive/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "~/.modsearch/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "@liustack/modlens",
+   "bPath": "~/.modlens/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-nerd-mode",
+   "bPath": "~/.answer-me-with-html/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-flash-presets",
+   "bPath": "~/.dsh/plan-mode-ui/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "@michengai/dsh-skills-manager",
+   "bPath": "~/.dsh/skills-manager/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-tibo-reset-watch",
+   "bPath": "~/.dsh/tibo-reset-watch/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 1,
+    "unknown": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-node-monitor",
+   "bPath": "~/.dsh/node-monitor/state.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://api.github.com/repos/qingshuiliuyun/dsh-node-monitor/tags?per_page=30"
+   ],
+   "bNetScope": {
+    "unknown": 6,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-hy-memory",
+   "bPath": "~/.dsh/integrations/hy-memory/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "dsh-inbox-bridge",
+   "bPath": "$INBOX_STATE_ROOT/state.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-paper-translate",
+   "aName": "dsh-paper-translate",
+   "aOwner": "RyanZhangK",
+   "aCategory": "tools",
+   "aStars": 2,
+   "aPath": "$DSH_PAPER_DATA/state.json",
+   "aRaw": "statePath()",
+   "aProvenance": "const-fold",
+   "aFile": "src__paths.js",
+   "aLine": 132,
+   "bNpm": "@noob-stupid/dsh-plugin-console",
+   "bPath": "~/.dsh/plugin-console/safe-boot/state.json",
+   "bNetExternal": 2,
+   "bNetSample": [
+    "fetch https://api.deepseek.com/chat/completions",
+    "fetch https://api.deepseek.com/chat/completions"
+   ],
+   "bNetScope": {
+    "unknown": 18,
+    "local": 1,
+    "external": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-tap",
+   "bPath": "~/.zcode/cli/config.json",
+   "bNetExternal": 33,
+   "bNetSample": [
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions"
+   ],
+   "bNetScope": {
+    "unknown": 123,
+    "external": 33
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-session-conductor",
+   "bPath": "~/.dsh/session-conductor/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 9
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "modsearch-plus",
+   "bPath": "cwd/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 12,
+    "local": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "cwd/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "~/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@liustack/modlens",
+   "bPath": "~/.modlens/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-nerd-mode",
+   "bPath": "~/.answer-me-with-html/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-tailtransit",
+   "bPath": "~/.dsh/tailtransit/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 11,
+    "unknown": 7
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-fuhuobi",
+   "bPath": "~/.dsh/guard/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-auto-classifier",
+   "bPath": "~/.dsh/auto-classifier/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 6,
+    "unknown": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-bilibili-bridge",
+   "bPath": "$BILI_DATA_DIR/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-bilibili-bridge",
+   "bPath": "~/.dsh/bilibili/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-memory-fold",
+   "bPath": "~/.dsh/memory-tiers/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-tibo-reset-watch",
+   "bPath": "~/.dsh/tibo-reset-watch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 1,
+    "unknown": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-store",
+   "bPath": "~/.dsh/plugin-store/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-plugin-knowledge-tutor",
+   "bPath": "~/.dsh/tutor/config.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://registry.npmjs.org/dsh-plugin-knowledge-tutor/latest"
+   ],
+   "bNetScope": {
+    "unknown": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@wenbin_wb/dsh-bridge",
+   "bPath": "~/.dsh/dsh-bridge/config.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://bots.qq.com/app/getAppAccessToken"
+   ],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-document-reader",
+   "bPath": "$DOC_READER_HOME/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 34,
+    "unknown": 16
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-document-reader",
+   "bPath": "$DOC_READER_TRASH/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 34,
+    "unknown": 16
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@yeqingtang/dsh-task-watcher-plugin",
+   "bPath": "$LOCALAPPDATA/DshTaskWatcher/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@zoraxylia/dsh-codex-adapter",
+   "bPath": "~/.config/dsh-adapter/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-opencode-cli-bridge",
+   "bPath": "~/.dsh-opencode-bridge/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-status-rotator",
+   "bPath": "config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-status-rotator",
+   "bPath": "../config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "@bytechain.cn/colamd-themes",
+   "bPath": "~/.colamd-themes/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 9
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-memory-with-soul",
+   "aName": "dsh-memory-with-soul",
+   "aOwner": "pzh-xsj",
+   "aCategory": "memory",
+   "aStars": 1,
+   "aPath": "$MEMORY_DIR/config.json",
+   "aRaw": "CFG_FILE",
+   "aProvenance": "const-fold",
+   "aFile": "adapters__dsh__web.test.mjs",
+   "aLine": 169,
+   "bNpm": "dsh-super-code",
+   "bPath": "~/.config/openspec/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 42
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-tap",
+   "bPath": "~/.zcode/cli/config.json",
+   "bNetExternal": 33,
+   "bNetSample": [
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions"
+   ],
+   "bNetScope": {
+    "unknown": 123,
+    "external": 33
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-session-conductor",
+   "bPath": "~/.dsh/session-conductor/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 9
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "modsearch-plus",
+   "bPath": "cwd/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 12,
+    "local": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "cwd/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "~/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@liustack/modlens",
+   "bPath": "~/.modlens/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-nerd-mode",
+   "bPath": "~/.answer-me-with-html/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-tailtransit",
+   "bPath": "~/.dsh/tailtransit/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 11,
+    "unknown": 7
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-fuhuobi",
+   "bPath": "~/.dsh/guard/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-auto-classifier",
+   "bPath": "~/.dsh/auto-classifier/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 6,
+    "unknown": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-bilibili-bridge",
+   "bPath": "$BILI_DATA_DIR/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-bilibili-bridge",
+   "bPath": "~/.dsh/bilibili/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-memory-fold",
+   "bPath": "~/.dsh/memory-tiers/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-tibo-reset-watch",
+   "bPath": "~/.dsh/tibo-reset-watch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 1,
+    "unknown": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-store",
+   "bPath": "~/.dsh/plugin-store/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-plugin-knowledge-tutor",
+   "bPath": "~/.dsh/tutor/config.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://registry.npmjs.org/dsh-plugin-knowledge-tutor/latest"
+   ],
+   "bNetScope": {
+    "unknown": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@wenbin_wb/dsh-bridge",
+   "bPath": "~/.dsh/dsh-bridge/config.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://bots.qq.com/app/getAppAccessToken"
+   ],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-document-reader",
+   "bPath": "$DOC_READER_HOME/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 34,
+    "unknown": 16
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-document-reader",
+   "bPath": "$DOC_READER_TRASH/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 34,
+    "unknown": 16
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@yeqingtang/dsh-task-watcher-plugin",
+   "bPath": "$LOCALAPPDATA/DshTaskWatcher/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@zoraxylia/dsh-codex-adapter",
+   "bPath": "~/.config/dsh-adapter/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-opencode-cli-bridge",
+   "bPath": "~/.dsh-opencode-bridge/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-status-rotator",
+   "bPath": "config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-status-rotator",
+   "bPath": "../config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "@bytechain.cn/colamd-themes",
+   "bPath": "~/.colamd-themes/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 9
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-card-export",
+   "aName": "dsh-card-export",
+   "aOwner": "7starsseeker",
+   "aCategory": "docs",
+   "aStars": 0,
+   "aPath": "$CARD_EXPORT_CONFIG_DIR/config.json",
+   "aRaw": "file",
+   "aProvenance": "const-fold",
+   "aFile": "lib__user-config.mjs",
+   "aLine": 63,
+   "bNpm": "dsh-super-code",
+   "bPath": "~/.config/openspec/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 42
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-tap",
+   "bPath": "~/.zcode/cli/config.json",
+   "bNetExternal": 33,
+   "bNetSample": [
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions",
+    "fetch https://copilot.tencent.com/v2/chat/completions"
+   ],
+   "bNetScope": {
+    "unknown": 123,
+    "external": 33
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-session-conductor",
+   "bPath": "~/.dsh/session-conductor/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 9
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "modsearch-plus",
+   "bPath": "cwd/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 12,
+    "local": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "cwd/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@liustack/modsearch",
+   "bPath": "~/.modsearch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 10,
+    "local": 4
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@liustack/modlens",
+   "bPath": "~/.modlens/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-nerd-mode",
+   "bPath": "~/.answer-me-with-html/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-tailtransit",
+   "bPath": "~/.dsh/tailtransit/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 11,
+    "unknown": 7
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-fuhuobi",
+   "bPath": "~/.dsh/guard/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 5
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-auto-classifier",
+   "bPath": "~/.dsh/auto-classifier/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 6,
+    "unknown": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-bilibili-bridge",
+   "bPath": "$BILI_DATA_DIR/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-bilibili-bridge",
+   "bPath": "~/.dsh/bilibili/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 4,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-memory-fold",
+   "bPath": "~/.dsh/memory-tiers/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 3,
+    "local": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-tibo-reset-watch",
+   "bPath": "~/.dsh/tibo-reset-watch/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 1,
+    "unknown": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-store",
+   "bPath": "~/.dsh/plugin-store/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 6
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-plugin-knowledge-tutor",
+   "bPath": "~/.dsh/tutor/config.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://registry.npmjs.org/dsh-plugin-knowledge-tutor/latest"
+   ],
+   "bNetScope": {
+    "unknown": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@wenbin_wb/dsh-bridge",
+   "bPath": "~/.dsh/dsh-bridge/config.json",
+   "bNetExternal": 1,
+   "bNetSample": [
+    "fetch https://bots.qq.com/app/getAppAccessToken"
+   ],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 1,
+    "external": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-document-reader",
+   "bPath": "$DOC_READER_HOME/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 34,
+    "unknown": 16
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-document-reader",
+   "bPath": "$DOC_READER_TRASH/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 34,
+    "unknown": 16
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@yeqingtang/dsh-task-watcher-plugin",
+   "bPath": "$LOCALAPPDATA/DshTaskWatcher/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 1
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@zoraxylia/dsh-codex-adapter",
+   "bPath": "~/.config/dsh-adapter/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 15,
+    "local": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-opencode-cli-bridge",
+   "bPath": "~/.dsh-opencode-bridge/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "local": 3
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-status-rotator",
+   "bPath": "config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-status-rotator",
+   "bPath": "../config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 2,
+    "local": 2
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "@bytechain.cn/colamd-themes",
+   "bPath": "~/.colamd-themes/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 9
+   }
+  },
+  {
+   "strength": "weak",
+   "aNpm": "dsh-plugin-task-runner",
+   "aName": "dsh-plugin-task-runner",
+   "aOwner": "weixshaw",
+   "aCategory": "workflow",
+   "aStars": 0,
+   "aPath": "~/.dsh/.agent-presets/task-runner/config.json",
+   "aRaw": "configPath()",
+   "aProvenance": "const-fold",
+   "aFile": "lib__index.js",
+   "aLine": 115,
+   "bNpm": "dsh-super-code",
+   "bPath": "~/.config/openspec/config.json",
+   "bNetExternal": 0,
+   "bNetSample": [],
+   "bNetScope": {
+    "unknown": 42
+   }
+  }
+ ]
+}

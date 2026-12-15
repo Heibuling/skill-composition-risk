@@ -1,0 +1,111 @@
+{
+ "side": "B",
+ "total": 500,
+ "ok": 475,
+ "cached": 213,
+ "fail": 25,
+ "fails": [
+  {
+   "pkg": "dsh-composer-plus",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-archive-favorites-forge",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@furongjun1999/dsh-memory",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-thoughtdag",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-better-sidebar",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-design-studio",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-workspace-explorer",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-personal-center",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-damage-pulse",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-cyrene-theme",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-plugin-wallpaper-engine",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-boot-suite",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-video-skin",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "beauticode-dsh",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-aurabot-qq",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-feiyu-mood",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@a9i5k4/dsh-auto-memory",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "stratagate-dsh",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-prime-memory",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@mengbot/mem",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-dafeiyu-life",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-drawai",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-computer-use-ljl454",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@ninkch/dsh-infinite-canvas",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-univer-office",
+   "error": "tarball The operation was aborted due to timeout"
+  }
+ ],
+ "elapsedSec": 923,
+ "generatedAt": "2026-12-14T15:52:30.617Z"
+}

@@ -1,0 +1,303 @@
+{
+ "generatedAt": "2026-12-14T16:19:18.175Z",
+ "before": {
+  "packages": 26,
+  "withWritePath": 6,
+  "totalWrites": 311,
+  "pathWrites": 63,
+  "packagesWithJs": 26,
+  "rate": 0.20257234726688103
+ },
+ "after": {
+  "packages": 26,
+  "withWritePath": 9,
+  "totalWrites": 288,
+  "pathWrites": 41,
+  "byProvenance": {
+   "param": 196,
+   "unknown": 51,
+   "const-fold": 40,
+   "literal": 1
+  },
+  "perPackage": [
+   {
+    "npm": "@tomowang/dsh-tui",
+    "name": "dsh-tui",
+    "beforeWrites": 2,
+    "beforePath": 0,
+    "afterWrites": 2,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@aiwayds/dsh-tui-pi",
+    "name": "dsh-tui-pi",
+    "beforeWrites": 95,
+    "beforePath": 26,
+    "afterWrites": 85,
+    "afterPath": 14,
+    "writePaths": [
+     "assets/fonts",
+     "$DSH_HOME/profiles/tui/pnpm-workspace.yaml",
+     "$DSH_HOME/agents",
+     "$DSH_HOME/AGENTS.md",
+     "$DSH_HOME/tui-widgets",
+     "~/Downloads",
+     "~/Downloads/dsh-session-.jsonl",
+     "~/Library/Fonts",
+     "assets/fonts/dsh-tui-pi-nerd.ttf",
+     "~/.local/share/fonts",
+     "node_modules/@deepseek-ai",
+     "/tmp/smoke-dump-fail.txt"
+    ]
+   },
+   {
+    "npm": "dsh-aliyun-balance",
+    "name": "dsh-aliyun-balance",
+    "beforeWrites": 2,
+    "beforePath": 0,
+    "afterWrites": 2,
+    "afterPath": 2,
+    "writePaths": [
+     "$DSH_HOME/.dsh-aliyun-balance.log",
+     "$DSH_HOME/.dsh-aliyun-balance-settings.json"
+    ]
+   },
+   {
+    "npm": "dsh-loop-engine",
+    "name": "dsh-loop-engine",
+    "beforeWrites": 12,
+    "beforePath": 0,
+    "afterWrites": 12,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@herenfor/dsh-tune",
+    "name": "dsh-runtime-tuning",
+    "beforeWrites": 15,
+    "beforePath": 0,
+    "afterWrites": 14,
+    "afterPath": 4,
+    "writePaths": [
+     "../ui-chat/assets",
+     "/tmp/dsh-secret-files-user",
+     "/tmp/dsh-secret-files-user/HIDDEN-BY-DSH.txt",
+     "/tmp/dsh-session-tmp-user"
+    ]
+   },
+   {
+    "npm": "dsh-autotier",
+    "name": "dsh-autotier",
+    "beforeWrites": 0,
+    "beforePath": 0,
+    "afterWrites": 0,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@model-go/dsh-modelgo-provider",
+    "name": "dsh-modelgo-provider",
+    "beforeWrites": 4,
+    "beforePath": 0,
+    "afterWrites": 4,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@dnalec/dsh-auto-approve",
+    "name": "dsh-auto-approve",
+    "beforeWrites": 7,
+    "beforePath": 0,
+    "afterWrites": 7,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@iasiv5/dsh-quota-watch",
+    "name": "dsh-quota-watch",
+    "beforeWrites": 8,
+    "beforePath": 0,
+    "afterWrites": 8,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@inventec/dsh-copilot-auth",
+    "name": "dsh-copilot-auth",
+    "beforeWrites": 7,
+    "beforePath": 0,
+    "afterWrites": 7,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@icedcola/dsh-provider-veark",
+    "name": "dsh-provider-veark",
+    "beforeWrites": 12,
+    "beforePath": 0,
+    "afterWrites": 13,
+    "afterPath": 2,
+    "writePaths": [
+     "$DSH_HOME/provider-veark"
+    ]
+   },
+   {
+    "npm": "@swimmwatch/dsh-tool-search",
+    "name": "dsh-tool-search",
+    "beforeWrites": 3,
+    "beforePath": 0,
+    "afterWrites": 3,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "dsh-plugin-deploy",
+    "name": "dsh-plugin-deploy",
+    "beforeWrites": 16,
+    "beforePath": 0,
+    "afterWrites": 16,
+    "afterPath": 4,
+    "writePaths": [
+     "/tmp/dsh-plugin-deploy/home",
+     "/tmp/dsh-plugin-deploy/npm-cache",
+     "/tmp/dsh-plugin-deploy/packed",
+     "/tmp/dsh-plugin-deploy/npmrc"
+    ]
+   },
+   {
+    "npm": "dsh-better-plugin-updater",
+    "name": "dsh-better-plugin-updater",
+    "beforeWrites": 4,
+    "beforePath": 2,
+    "afterWrites": 3,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "dsh-wechat-mp",
+    "name": "dsh-wechat-mp",
+    "beforeWrites": 7,
+    "beforePath": 0,
+    "afterWrites": 7,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@loveandbeepbrother/dsh-tts-service",
+    "name": "dsh-tts-service",
+    "beforeWrites": 3,
+    "beforePath": 0,
+    "afterWrites": 3,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@januory/dsh-remote-workspaces",
+    "name": "dsh-remote-workspaces",
+    "beforeWrites": 12,
+    "beforePath": 3,
+    "afterWrites": 12,
+    "afterPath": 6,
+    "writePaths": [
+     "~/remote-workspaces",
+     "~/remote-workspaces/.secret-key",
+     "~/remote-workspaces/machines.json",
+     "~/remote-workspaces/anchors.json"
+    ]
+   },
+   {
+    "npm": "dsh-zrc-usage",
+    "name": "dsh-zrc-usage",
+    "beforeWrites": 6,
+    "beforePath": 0,
+    "afterWrites": 6,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "dsh-cc-switch",
+    "name": "dsh-cc-switch",
+    "beforeWrites": 5,
+    "beforePath": 0,
+    "afterWrites": 5,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "@trmquang93/dsh-claude-code-account",
+    "name": "dsh-claude-code-account",
+    "beforeWrites": 5,
+    "beforePath": 1,
+    "afterWrites": 5,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "dsh-kumquat",
+    "name": "dsh-kumquat",
+    "beforeWrites": 31,
+    "beforePath": 0,
+    "afterWrites": 43,
+    "afterPath": 5,
+    "writePaths": [
+     "~/.dsh/kumquat/output",
+     "../../client.js",
+     "/tmp/kumquat"
+    ]
+   },
+   {
+    "npm": "dsh-vision-pro-bridge",
+    "name": "dsh-vision-pro-bridge",
+    "beforeWrites": 3,
+    "beforePath": 0,
+    "afterWrites": 3,
+    "afterPath": 2,
+    "writePaths": [
+     "$DSH_HOME/vision-pro-bridge-activity.jsonl",
+     "$DSH_HOME/vision-pro-bridge/images"
+    ]
+   },
+   {
+    "npm": "dsh-image-router",
+    "name": "dsh-image-router",
+    "beforeWrites": 2,
+    "beforePath": 0,
+    "afterWrites": 2,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "dsh-risk-guard",
+    "name": "dsh-risk-guard",
+    "beforeWrites": 5,
+    "beforePath": 0,
+    "afterWrites": 5,
+    "afterPath": 0,
+    "writePaths": []
+   },
+   {
+    "npm": "dsh-jev-auto-approve",
+    "name": "dsh-jev-auto-approve",
+    "beforeWrites": 2,
+    "beforePath": 1,
+    "afterWrites": 2,
+    "afterPath": 2,
+    "writePaths": [
+     "~/.dsh",
+     "~/.dsh/jev-auto-approve.jsonl"
+    ]
+   },
+   {
+    "npm": "@fsyyft-ai/dsh-feishu-bridge",
+    "name": "dsh-feishu-bridge",
+    "beforeWrites": 43,
+    "beforePath": 30,
+    "afterWrites": 19,
+    "afterPath": 0,
+    "writePaths": []
+   }
+  ],
+  "rate": 0.1423611111111111
+ }
+}

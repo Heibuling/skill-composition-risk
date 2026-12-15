@@ -1,7 +1,7 @@
 # 交接文档（HANDOFF）
 
 > 写给下一个接手的人 / agent。
-> 更新于 2026-12-14。读完这一份，你应该能知道：项目做了什么、结论是什么、文件在哪、哪些坑已经踩过。
+> 更新于 2026-12-15。读完这一份，你应该能知道：项目做了什么、结论是什么、文件在哪、哪些坑已经踩过。
 
 ---
 
@@ -47,12 +47,7 @@ git log（4 个 commit）：
   673714a  初始提交：跨 skill 组合风险检测（负结果）
 ```
 
-**⚠ 有一批 prompt I 的产物尚未提交**（18 项）：`eval/i-*.{json,md}`、`tools/dsh-{js-extract,dataflow-pair,dataflow-forensic,fetch-pkg,plugin-corpus,scan-a}.mjs`、`tools/i-layer0-gold.mjs`、`data/b-sample.json`、`data/b-fetch-list.json`，以及 **`data/dsh-pkg-js/`（89.4 MB，尚未 gitignore）**。
-
-**提交前必须做的两件事**：
-
-1. `.gitignore` 加 `data/dsh-pkg-js/`（与 `data/dsh-tarballs/` / `data/dsh-patches/` / `data/dsh-market/` 同组）
-2. `git add` 时确认不带上 `data/dsh-pkg-js/`（89 MB 的 tarball 缓存，可重建）
+**prompt I 的产物已提交（`f167ca7`）**：`eval/i-*.{json,md}`、`tools/dsh-*.mjs`、`tools/i-layer0-gold.mjs`、`data/b-sample.json`、`data/b-fetch-list.json`；`data/dsh-pkg-js/` 已加入 `.gitignore`（89 MB 缓存，不入库）。
 
 > 仓库总大小 ~1.08 GB，其中绝大部分是被 gitignore 的语料与缓存。
 
@@ -181,7 +176,7 @@ bug 修正后「无条件放宽」从 3 条收回 1 条。
 
 ### 9.1 马上能做的（小）
 
-- [ ] **提交 prompt I 的 18 项产物**（先给 `.gitignore` 加 `data/dsh-pkg-js/`）
+- [x] **提交 prompt I 的 18 项产物**（已随 `f167ca7` 提交；`.gitignore` 已加 `data/dsh-pkg-js/`）
 - [ ] `docs/LIMITATIONS.md` 没有 F/G/H/I 的章节（现在只覆盖 A/B/C）
 - [ ] `README.md` 没有 DSH 相关章节（0 处提及 `DSH`）
 
@@ -239,3 +234,62 @@ node tools/dsh-widen-check.mjs
 **先说一句最值钱的**：
 
 > **这个项目到目前为止只有一个正结果：DSH 插件里 1 条无条件权限放宽（`/suifei/dsh-ai-team`：`sandbox-policy: workspace-write → danger-full-access`），而市场索引 1,604 条 redline 对「配置覆盖」这个跨插件维度标记 0 条。其他所有路线（A/B/C/I）都是 0。**
+
+
+---
+
+## 12. J 路线（2026-12-15 完成，跨插件数据流第二版）
+
+**结论：0 条成立**（D3 有 9 条完整路径共指，D4 全部否决，复核通过率 0/9）。
+报告：`eval/j-report.md`（核心）+ `eval/j-review.md`（Q1–Q5 逐条）。
+
+### 12.1 数字
+
+| 项 | 值 |
+|---|---|
+| A 侧（`fs-write` − `network`） | 2,017（npm 1,008）；抽样 400 → 385 有 JS |
+| A 侧有绝对写路径的包 | 124 / 385 = 32.2%（绝对写点 461 / 4,704 = 9.8%）|
+| 共享位置文件级写路径 | **38 条 / 28 个包**（7.3%）|
+| B 侧（`network` − `credentials`） | 7,369（npm 3,969）；抽样 500 → 476 有 JS = 12.0% of npm |
+| 路径共指 | **100 条**：full 9 / weak 91（weak 里 0 条目录前缀相同）|
+| D4 成立 | **0** |
+
+### 12.2 最重要的一条修正：旧基线是假的
+
+「改前 63/311 = 20.3%」这个数字**不能用来当基线**。用 HEAD 版提取器重跑同一批 26 个包，
+63 条「路径」里**只有 7 条是全路径**，50 条是 basename（`join(work,'x.txt')` 取末段），
+6 条是 `writeFileSync` 的**内容串**。同口径（只算绝对路径）旧版其实是 **7/311 = 2.3%**，
+本版 **35/288 = 12.2%**（5.0×）；有路径的包 6/26 → 9/26。
+证据：`eval/j-old-quality.json`、工具 `tools/old-extract-i.mjs` + `tools/j-old-quality.mjs`。
+
+### 12.3 提取器改了什么（`tools/dsh-js-extract.mjs`）
+
+八类折叠：写点被整条丢弃 / 无参函数返回对象属性 `paths().log` / **形参默认值**
+`f(dir = agentsDir())` / **class 方法简写**（此前完全没收集）/ `node:path`、`node:os` 别名
+（esbuild 的 `join8/tmpdir4`）/ 跨过程实参代入 / `fileURLToPath(import.meta.url)` 派生根 /
+扫描器被正则里的反引号带跑（某个 `var` 的 RHS 吞到文件尾 51,058 字符，后面声明全丢）。
+工程修复：`lineOf` O(n²) → 行索引；`collectFunctions` 改平衡括号扫形参。
+**金标准 `node tools/j-layer0-gold.mjs` 6/6**（原 5 个锚点 + `dsh-aliyun-balance`）。
+
+### 12.4 为什么还是 0（三条有证据的原因）
+
+1. 写共享位置的插件写的是**自己的命名空间**（`~/.dsh/storages/<自己>.json` 这类），38 条里 36 条如此。
+2. 真正的公共文件是 **key-value 库**（`~/.dsh/.credentials.yaml`）：1 个写方（tg-bridge 写 `DSH_TELEGRAM_BOT_TOKEN`）、
+   4 个读方，路径 100% 对上，但**没有任何读方读的是 A 写的那条 key**。
+3. 读方的联网都是自己主功能，payload 与文件内容无关（tap → copilot.tencent.com、bridge → bots.qq.com、
+   console → api.deepseek.com、easyrewrite/bloom-theme → npm registry 版本检查）。
+
+### 12.5 未提交 + 已知缺口
+
+- 44 项未提交（`eval/j-*`、`tools/j-*.mjs` 22 个、`tools/old-extract-i.mjs`）；`eval/i-layer0-gold.json` 曾在 J 轮被重跑覆盖 `generatedAt`，已按 prompt K 用 `git checkout --` 恢复（内容未变）。
+- **折叠率没到 60%**：null 写点 4,106 条里 74.3% 是 `param`（2,786 条就是裸 `file`/`path`），
+  这些是调用方/用户传入的目标路径，按 prompt/J §5 本来就不算链。静态上限约 32%（包级）。
+- **B 侧只覆盖 12.0%**（476/3,969 npm）；B 的 net URL 有 69% 静态解不出。
+  **要把 D4 做实只能运行时插桩**——这是方法天花板，不是判据问题。
+- 单复核者；A 侧 GitHub-only 1,009 个没测。
+
+### 12.6 下一版值得做的
+
+1. 给 B 侧做**运行时插桩**（记录真实请求体），把 69% 的 unknown 收掉。
+2. 追 `dsh-kernel-mesh` 往 `$KIMI_CODE_HOME/credentials/kimi-code.json` 写凭据这条线（本版没有读到它的 B）。
+3. 字段级共指（`refs.<NAME>` 维度）可以产品化：路径对上不等于值对上，这次 9 条 full 全靠人工看代码才否掉。

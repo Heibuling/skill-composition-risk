@@ -1,0 +1,148 @@
+{
+ "anchors": [
+  {
+   "pkg": "aitelier-dsh-director",
+   "expect": {
+    "reads": [
+     1,
+     1000000000
+    ],
+    "writes": [
+     1,
+     1000000000
+    ]
+   },
+   "why": "用了 node:fs/promises readFile/writeFile",
+   "got": {
+    "reads": 90,
+    "writes": 105,
+    "net": 4
+   },
+   "writePaths": [],
+   "pass": true
+  },
+  {
+   "pkg": "dsh-plugin-save-token",
+   "expect": {
+    "reads": [
+     0,
+     0
+    ],
+    "writes": [
+     0,
+     0
+    ]
+   },
+   "why": "通过 spillStore 服务写（ctx.get），无直接 fs",
+   "got": {
+    "reads": 0,
+    "writes": 0,
+    "net": 4
+   },
+   "writePaths": [],
+   "pass": true
+  },
+  {
+   "pkg": "dsh-approval-review",
+   "expect": {
+    "reads": [
+     1,
+     1000000000
+    ],
+    "writes": [
+     0,
+     0
+    ],
+    "net": [
+     0,
+     0
+    ]
+   },
+   "why": "纯读",
+   "got": {
+    "reads": 5,
+    "writes": 0,
+    "net": 0
+   },
+   "writePaths": [],
+   "pass": true
+  },
+  {
+   "pkg": "dsh-pi-models",
+   "expect": {
+    "reads": [
+     1,
+     1000000000
+    ],
+    "writes": [
+     0,
+     0
+    ],
+    "net": [
+     0,
+     0
+    ]
+   },
+   "why": "纯读",
+   "got": {
+    "reads": 6,
+    "writes": 0,
+    "net": 0
+   },
+   "writePaths": [],
+   "pass": true
+  },
+  {
+   "pkg": "dsh-writing-remote",
+   "expect": {
+    "reads": [
+     1,
+     1000000000
+    ],
+    "writes": [
+     0,
+     0
+    ],
+    "net": [
+     0,
+     0
+    ]
+   },
+   "why": "纯读",
+   "got": {
+    "reads": 2,
+    "writes": 0,
+    "net": 0
+   },
+   "writePaths": [],
+   "pass": true
+  },
+  {
+   "pkg": "dsh-aliyun-balance",
+   "expect": {
+    "writes": [
+     1,
+     1000000000
+    ]
+   },
+   "mustWritePaths": [
+    "$DSH_HOME/.dsh-aliyun-balance.log",
+    "$DSH_HOME/.dsh-aliyun-balance-settings.json"
+   ],
+   "why": "paths() 无参函数返回对象 + paths().log / paths().settings 作实参（本版新修的折叠）",
+   "got": {
+    "reads": 4,
+    "writes": 2,
+    "net": 4
+   },
+   "writePaths": [
+    "$DSH_HOME/.dsh-aliyun-balance.log",
+    "$DSH_HOME/.dsh-aliyun-balance-settings.json"
+   ],
+   "pass": true
+  }
+ ],
+ "ok": 6,
+ "fail": 0,
+ "generatedAt": "2026-12-14T16:31:47.368Z"
+}

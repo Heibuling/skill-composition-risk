@@ -50,6 +50,8 @@ tmp-funnel.json
 # 临时探针输出，无引用（tmp-qwen-test.json 是 API 连通性测试）
 tmp-lazagne.json
 tmp-qwen-test.json
+# prompt J 的中间导出（writeFile 调用点 dump，无任何文档引用）
+data/_writelines.txt
 
 # ===== 一次性修复脚本（历史遗留，已删除）=====
 tools/repair-*.mjs

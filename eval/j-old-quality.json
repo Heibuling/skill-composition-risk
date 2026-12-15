@@ -1,0 +1,3100 @@
+{
+ "totals": {
+  "oldPoints": 311,
+  "oldPath": 63,
+  "oldFull": 7,
+  "oldBase": 50,
+  "oldContent": 6,
+  "newPoints": 289,
+  "newPath": 35
+ },
+ "perPkg": [
+  {
+   "npm": "@tomowang/dsh-tui",
+   "old": 2,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 2,
+   "newPath": 0
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "old": 95,
+   "oldOp": 26,
+   "oldFull": 1,
+   "oldBase": 19,
+   "oldContent": 6,
+   "same": 1,
+   "newWrites": 85,
+   "newPath": 10
+  },
+  {
+   "npm": "dsh-aliyun-balance",
+   "old": 2,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 2,
+   "newPath": 2
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "old": 12,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 12,
+   "newPath": 0
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "old": 15,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 15,
+   "newPath": 3
+  },
+  {
+   "npm": "dsh-autotier",
+   "old": 0,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 0,
+   "newPath": 0
+  },
+  {
+   "npm": "@model-go/dsh-modelgo-provider",
+   "old": 4,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 4,
+   "newPath": 0
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "old": 7,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 7,
+   "newPath": 0
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "old": 8,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 8,
+   "newPath": 0
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "old": 7,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 7,
+   "newPath": 0
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "old": 12,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 13,
+   "newPath": 2
+  },
+  {
+   "npm": "@swimmwatch/dsh-tool-search",
+   "old": 3,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 3,
+   "newPath": 0
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "old": 16,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 16,
+   "newPath": 4
+  },
+  {
+   "npm": "dsh-better-plugin-updater",
+   "old": 4,
+   "oldOp": 2,
+   "oldFull": 1,
+   "oldBase": 1,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 3,
+   "newPath": 0
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "old": 7,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 7,
+   "newPath": 0
+  },
+  {
+   "npm": "@loveandbeepbrother/dsh-tts-service",
+   "old": 3,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 3,
+   "newPath": 0
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "old": 12,
+   "oldOp": 3,
+   "oldFull": 0,
+   "oldBase": 3,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 12,
+   "newPath": 6
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "old": 6,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 6,
+   "newPath": 0
+  },
+  {
+   "npm": "dsh-cc-switch",
+   "old": 5,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 5,
+   "newPath": 0
+  },
+  {
+   "npm": "@trmquang93/dsh-claude-code-account",
+   "old": 5,
+   "oldOp": 1,
+   "oldFull": 0,
+   "oldBase": 1,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 5,
+   "newPath": 0
+  },
+  {
+   "npm": "dsh-kumquat",
+   "old": 31,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 43,
+   "newPath": 4
+  },
+  {
+   "npm": "dsh-vision-pro-bridge",
+   "old": 3,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 3,
+   "newPath": 2
+  },
+  {
+   "npm": "dsh-image-router",
+   "old": 2,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 2,
+   "newPath": 0
+  },
+  {
+   "npm": "dsh-risk-guard",
+   "old": 5,
+   "oldOp": 0,
+   "oldFull": 0,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 5,
+   "newPath": 0
+  },
+  {
+   "npm": "dsh-jev-auto-approve",
+   "old": 2,
+   "oldOp": 1,
+   "oldFull": 1,
+   "oldBase": 0,
+   "oldContent": 0,
+   "same": 1,
+   "newWrites": 2,
+   "newPath": 2
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "old": 43,
+   "oldOp": 30,
+   "oldFull": 4,
+   "oldBase": 26,
+   "oldContent": 0,
+   "same": 0,
+   "newWrites": 19,
+   "newPath": 0
+  }
+ ],
+ "rows": [
+  {
+   "npm": "@tomowang/dsh-tui",
+   "file": "lib__promptHistory.js",
+   "line": 58,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dirname(path), { recursive: true });"
+  },
+  {
+   "npm": "@tomowang/dsh-tui",
+   "file": "lib__promptHistory.js",
+   "line": 59,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await appendFile(path, `${JSON.stringify(line)}\\n`, 'utf8');"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 98,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(dest, Buffer.from(await res.arrayBuffer()))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 134,
+   "oldPath": "LICENSE-Hack.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(join(work, 'LICENSE-Hack.txt'), readFileSync(join(work, 'hack', 'LICENSE.md'"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 141,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(preparePy, `"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 180,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(renamePy, `"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 206,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(outDir, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 207,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "copyFileSync(subset, join(outDir, 'dsh-tui-pi-nerd.ttf'))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 208,
+   "oldPath": "LICENSE-Hack.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'LICENSE-Hack.txt'), join(outDir, 'LICENSE-Hack.txt'))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 208,
+   "oldPath": "LICENSE-Hack.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'LICENSE-Hack.txt'), join(outDir, 'LICENSE-Hack.txt'))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 209,
+   "oldPath": "LICENSE-NerdFonts.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'LICENSE-NerdFonts.txt'), join(outDir, 'LICENSE-NerdFonts.txt'))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 209,
+   "oldPath": "LICENSE-NerdFonts.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'LICENSE-NerdFonts.txt'), join(outDir, 'LICENSE-NerdFonts.txt'))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 210,
+   "oldPath": "OFL-NotoSansSymbols.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'OFL-NotoSansSymbols.txt'), join(outDir, 'LICENSE-NotoSansSymbols."
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 210,
+   "oldPath": "LICENSE-NotoSansSymbols.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'OFL-NotoSansSymbols.txt'), join(outDir, 'LICENSE-NotoSansSymbols."
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 211,
+   "oldPath": "OFL-NotoSansSymbols2.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'OFL-NotoSansSymbols2.txt'), join(outDir, 'LICENSE-NotoSansSymbols"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "assets__fonts-gen.mjs",
+   "line": 211,
+   "oldPath": "LICENSE-NotoSansSymbols2.txt",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "copyFileSync(join(work, 'OFL-NotoSansSymbols2.txt'), join(outDir, 'LICENSE-NotoSansSymbols"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "bin__onboard-core.mjs",
+   "line": 317,
+   "oldPath": "pnpm-workspace.yaml",
+   "cls": "basename",
+   "prov": "const-fold",
+   "snippet": "writeFileSync(workspace, text.replaceAll('set this to true or false', 'true'))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "bin__onboard-core.mjs",
+   "line": 323,
+   "oldPath": "pnpm-workspace.yaml",
+   "cls": "basename",
+   "prov": "const-fold",
+   "snippet": "writeFileSync(workspace, `${text.replace(/\\n*$/, '\\n')}${block}\\n`)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__agent-manager.js",
+   "line": 56,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(targetDir, { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__agent-manager.js",
+   "line": 57,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(join(targetDir, entry.name), readFileSync(join(legacyDir, entry.name)));"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__agent-manager.js",
+   "line": 231,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(path, lines.join(eol));"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__agent-manager.js",
+   "line": 267,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(targetDir, { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__agent-manager.js",
+   "line": 290,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(join(targetDir, `${agent.meta.name}.md`), renderAgentMarkdown(agent.meta, ag"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__append-system.js",
+   "line": 162,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__append-system.js",
+   "line": 175,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(tmp, content, 'utf8');"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__append-system.js",
+   "line": 176,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(tmp, path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__append-system.js",
+   "line": 181,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(tmp);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__hotkeys.js",
+   "line": 169,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(path, JSON.stringify(existing, null, 2) + '\\n');"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__index.js",
+   "line": 620,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "void mkdir(dir, { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__index.js",
+   "line": 621,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "void writeFile(join(dir, `dsh-workflow.${process.pid}.cycle.signal`), 'next');"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__index.js",
+   "line": 1912,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(target), { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__index.js",
+   "line": 1913,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(target, events.map(event => JSON.stringify(event)).join('\\n') + '\\n');"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__live-widgets.js",
+   "line": 618,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(join(dir, name), { force: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__log-repair.js",
+   "line": 141,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(logPath, backupPath);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__log-repair.js",
+   "line": 143,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(repairedPath, logPath);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__log-repair.js",
+   "line": 149,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(backupPath, logPath);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__model-profiles.js",
+   "line": 161,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__model-profiles.js",
+   "line": 162,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tmp, body);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__model-profiles.js",
+   "line": 163,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__model-profiles.js",
+   "line": 168,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(tmp, { force: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__model-profiles.js",
+   "line": 360,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(path, `${profileName}\\n`);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__model-profiles.js",
+   "line": 426,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__preflight-projcache.js",
+   "line": 109,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.writeFileSync(backupPathFor(file), text);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__preflight-projcache.js",
+   "line": 112,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.writeFileSync(tmp, migrated);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__preflight-projcache.js",
+   "line": 113,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.renameSync(tmp, file);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__retention.js",
+   "line": 350,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(doomed[i]);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__retention.js",
+   "line": 437,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(candidate.dir, { recursive: true, force: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills-manager.js",
+   "line": 80,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(dest);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills-manager.js",
+   "line": 118,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(destMd);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills-manager.js",
+   "line": 126,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(destBundle);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills-manager.js",
+   "line": 487,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(curatedDir, { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills.js",
+   "line": 355,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tmp, out);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills.js",
+   "line": 356,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__skills.js",
+   "line": 362,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(tmp, { force: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__usage.js",
+   "line": 104,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__usage.js",
+   "line": 105,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tmp, JSON.stringify(doc));"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__usage.js",
+   "line": 106,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__usage.js",
+   "line": 113,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(tmp, { force: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__workspace-presets.js",
+   "line": 87,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dirname(path), { recursive: true });"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__workspace-presets.js",
+   "line": 89,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tmp, `${JSON.stringify(doc, null, 2)}\\n`);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "lib__workspace-presets.js",
+   "line": 90,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, path);"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__dev-upgrade.mjs",
+   "line": 262,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tmp, content)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__dev-upgrade.mjs",
+   "line": 263,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, filePath)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__dev-upgrade.mjs",
+   "line": 268,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(tmp, { force: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 98,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 99,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "copyFileSync(FONT_SRC, join(dir, FONT_FILE))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 104,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 105,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "copyFileSync(FONT_SRC, join(dir, FONT_FILE))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 122,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if (!existsSync(backup)) copyFileSync(path, backup)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 125,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(path, changed)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__install-font.mjs",
+   "line": 129,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try { copyFileSync(backup, path) } catch { /* best effort */ }"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__link-dsh-closure.mjs",
+   "line": 89,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(scopeDir, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__link-dsh-closure.mjs",
+   "line": 97,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(target, { recursive: true, force: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__repair-session-log.mjs",
+   "line": 170,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(outPathTmp, Buffer.concat(parts))"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__repair-session-log.mjs",
+   "line": 240,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "else writeFileSync(tmpPath, body)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__repair-session-log.mjs",
+   "line": 241,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmpPath, outPath)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 48,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(profile, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 76,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(work, { recursive: true, force: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 92,
+   "oldPath": "cordis.yml",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.yml'), '# dsh profile root — empty; the tree is c"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 92,
+   "oldPath": "# dsh profile root — empty; the tree is composed from the bundle patches/n[]/n",
+   "cls": "content",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.yml'), '# dsh profile root — empty; the tree is c"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 93,
+   "oldPath": "cordis.patch.yml",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.patch.yml'), '# scratch smoke profile: no extra p"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 93,
+   "oldPath": "# scratch smoke profile: no extra patch layer/n[]/n",
+   "cls": "content",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.patch.yml'), '# scratch smoke profile: no extra p"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 94,
+   "oldPath": "pnpm-workspace.yaml",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'pnpm-workspace.yaml'), 'packages:\\n  - .\\n\\nnodeLinker: "
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 94,
+   "oldPath": "packages:/n  - ./n/nnodeLinker: hoisted/nautoInstallPeers: false/n",
+   "cls": "content",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'pnpm-workspace.yaml'), 'packages:\\n  - .\\n\\nnodeLinker: "
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot-pty.mjs",
+   "line": 95,
+   "oldPath": "package.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'package.json'), JSON.stringify({"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 46,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(profile, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 63,
+   "oldPath": "cordis.yml",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.yml'), '# dsh profile root — empty; the tree is c"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 63,
+   "oldPath": "# dsh profile root — empty; the tree is composed from the bundle patches/n[]/n",
+   "cls": "content",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.yml'), '# dsh profile root — empty; the tree is c"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 64,
+   "oldPath": "cordis.patch.yml",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.patch.yml'), '# scratch smoke profile: no extra p"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 64,
+   "oldPath": "# scratch smoke profile: no extra patch layer/n[]/n",
+   "cls": "content",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'cordis.patch.yml'), '# scratch smoke profile: no extra p"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 65,
+   "oldPath": "pnpm-workspace.yaml",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'pnpm-workspace.yaml'), 'packages:\\n  - .\\n\\nnodeLinker: "
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 65,
+   "oldPath": "packages:/n  - ./n/nnodeLinker: hoisted/nautoInstallPeers: false/n",
+   "cls": "content",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'pnpm-workspace.yaml'), 'packages:\\n  - .\\n\\nnodeLinker: "
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 66,
+   "oldPath": "package.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "writeFileSync(path.join(profile, 'package.json'), JSON.stringify({"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 109,
+   "oldPath": "/tmp/smoke-dump-fail.txt",
+   "cls": "full",
+   "prov": "literal",
+   "snippet": "writeFileSync('/tmp/smoke-dump-fail.txt', ["
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 128,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(sessionsDir, { recursive: true })"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 134,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(path.join(sessionsDir, legacyName), legacyOriginal)"
+  },
+  {
+   "npm": "@aiwayds/dsh-tui-pi",
+   "file": "scripts__smoke-boot.mjs",
+   "line": 217,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(work, { recursive: true, force: true })"
+  },
+  {
+   "npm": "dsh-aliyun-balance",
+   "file": "lib__index.js",
+   "line": 59,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.writeFileSync(file, lines.join('\\n') + '\\n', 'utf8')"
+  },
+  {
+   "npm": "dsh-aliyun-balance",
+   "file": "lib__index.js",
+   "line": 123,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.writeFileSync(file, JSON.stringify(value), 'utf8')"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 4107,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(dir, { recursive: true, force: true });"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 4147,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true, mode: 448 });"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 4148,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "writeFileSync("
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 6684,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname3(path), { recursive: true });"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 6686,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(tmp, text, \"utf8\");"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 6687,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(tmp, path);"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 8226,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "mkdirSync2(dirname5(path), { recursive: true });"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 8228,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "writeFileSync2(tmp, text, \"utf8\");"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 8229,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, path);"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 8396,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir2(dirname6(path), { recursive: true });"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 8398,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await writeFile2(tmp, text, \"utf8\");"
+  },
+  {
+   "npm": "dsh-loop-engine",
+   "file": "lib__index.js",
+   "line": 8399,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await rename2(tmp, path);"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__chat-answer-fix.mjs",
+   "line": 137,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(file, text)"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__chat-answer-fix.mjs",
+   "line": 160,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(join(outDir, 'assets'), { recursive: true, force: true })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__fs-view.mjs",
+   "line": 93,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true, mode: 0o700 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__fs-view.mjs",
+   "line": 95,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "copyFileSync(path, copy)"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__fs-view.mjs",
+   "line": 110,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(join(copy, '..'), { recursive: true, force: true })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__log.mjs",
+   "line": 34,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try { await rm(backup, { force: true }) } catch {}"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__log.mjs",
+   "line": 36,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(filePath, backup)"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__log.mjs",
+   "line": 52,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dir, { recursive: true, mode: 0o700 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__log.mjs",
+   "line": 61,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await appendFile(target, line, { mode: 0o600 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__secret-files.mjs",
+   "line": 34,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true, mode: 0o700 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__secret-files.mjs",
+   "line": 37,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(file, NOTE_TEXT, { mode: 0o444 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__session-tmp.mjs",
+   "line": 109,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if (now - statSync(dir).mtimeMs > staleHours * 3_600_000) { rmSync(dir, { recursive: true,"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__session-tmp.mjs",
+   "line": 128,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(base, { recursive: true, mode: 0o700 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__session-tmp.mjs",
+   "line": 129,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true, mode: 0o700 })"
+  },
+  {
+   "npm": "@herenfor/dsh-tune",
+   "file": "plugins__session-tmp.mjs",
+   "line": 210,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "for (const dir of created) rmSync(dir, { recursive: true, force: true })"
+  },
+  {
+   "npm": "@model-go/dsh-modelgo-provider",
+   "file": "lib__catalog.js",
+   "line": 155,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.mkdirSync(this.cacheDir, { recursive: true });"
+  },
+  {
+   "npm": "@model-go/dsh-modelgo-provider",
+   "file": "lib__catalog.js",
+   "line": 157,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.writeFileSync(tmp, JSON.stringify({ baseURL: site.baseURL, key: this.keyDigest(apiKey),"
+  },
+  {
+   "npm": "@model-go/dsh-modelgo-provider",
+   "file": "lib__catalog.js",
+   "line": 158,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "fs.renameSync(tmp, file);"
+  },
+  {
+   "npm": "@model-go/dsh-modelgo-provider",
+   "file": "lib__catalog.js",
+   "line": 164,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if (file) fs.rmSync(file, { force: true });"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 75,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try { mkdirSync(dir, { recursive: true }) } catch { /* ignore */ }"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 119,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if (mode != null) writeFileSync(tmp, text, { encoding: 'utf8', mode })"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 120,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "else writeFileSync(tmp, text, 'utf8')"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 121,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, path)"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 125,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try { unlinkSync(tmp) } catch { /* ignore */ }"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 143,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "appendFileSync(path, line, 'utf8')"
+  },
+  {
+   "npm": "@dnalec/dsh-auto-approve",
+   "file": "src__util.mjs",
+   "line": 252,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "appendFileSync(eventsPath, JSON.stringify(ev) + '\\n', 'utf8')"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__legacy-auto-settings.mjs",
+   "line": 56,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(directory, { recursive: true })"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__legacy-auto-settings.mjs",
+   "line": 61,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tempPath, `${JSON.stringify(document, null, 2)}\\n`, { encoding: 'utf8', mode"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__legacy-auto-settings.mjs",
+   "line": 62,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tempPath, path)"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__legacy-auto-settings.mjs",
+   "line": 65,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "try { unlinkSync(tempPath) } catch { /* temp file was never created */ }"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__manual-outcome.mjs",
+   "line": 163,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tempPath, path_)"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__manual-outcome.mjs",
+   "line": 173,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "try { unlinkSync(tempPath) } catch { /* nothing to clean */ }"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__manual-outcome.mjs",
+   "line": 178,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(directory, { recursive: true })"
+  },
+  {
+   "npm": "@iasiv5/dsh-quota-watch",
+   "file": "src__core__manual-outcome.mjs",
+   "line": 186,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "unlinkSync(path)"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__atomic-json.mjs",
+   "line": 53,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rename: (from, to) => renameSync(from, to),"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__atomic-json.mjs",
+   "line": 55,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "remove: (path) => unlinkSync(path),"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__catalog.mjs",
+   "line": 256,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try { unlinkSync(probe); } catch { /* 探针可能未创建成功 */ }"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__host.mjs",
+   "line": 395,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(scope.dataDir, { recursive: true });"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__refresh-service.mjs",
+   "line": 103,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(scope.dataDir, { recursive: true });"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__state.mjs",
+   "line": 65,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(path, `${path}.corrupt-${Date.now()}`);"
+  },
+  {
+   "npm": "@inventec/dsh-copilot-auth",
+   "file": "src__state.mjs",
+   "line": 89,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(scope.dataDir, { recursive: true });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 65,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(this.root, { recursive: true });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 88,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await Promise.all([rm(pair.pdf, { force: true }), rm(pair.json, { force: true })]);"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 99,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(orphanPath, { force: true });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 128,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(this.root, { recursive: true });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 129,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(pdfPath, bytes, { flag: \"wx\", mode: 0o600 });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 131,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(metaPath, `${JSON.stringify(metadata)}\\n`, { encoding: \"utf8\", flag: \"wx\","
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pdf-store.js",
+   "line": 133,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(pdfPath, { force: true });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pipeline.js",
+   "line": 109,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.path), { recursive: true, mode: 448 });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pipeline.js",
+   "line": 118,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.path), { recursive: true, mode: 448 });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pipeline.js",
+   "line": 130,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.path), { recursive: true, mode: 448 });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__pipeline.js",
+   "line": 138,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.path), { recursive: true, mode: 448 });"
+  },
+  {
+   "npm": "@icedcola/dsh-provider-veark",
+   "file": "lib__policy.js",
+   "line": 80,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.path), { recursive: true, mode: 448 });"
+  },
+  {
+   "npm": "@swimmwatch/dsh-tool-search",
+   "file": "dist__src__core__embeddings__definition-vector-cache.js",
+   "line": 61,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.path), { recursive: true, mode: 0o700 });"
+  },
+  {
+   "npm": "@swimmwatch/dsh-tool-search",
+   "file": "dist__src__core__embeddings__definition-vector-cache.js",
+   "line": 63,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(temporaryPath, `${JSON.stringify({"
+  },
+  {
+   "npm": "@swimmwatch/dsh-tool-search",
+   "file": "dist__src__core__embeddings__definition-vector-cache.js",
+   "line": 68,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(temporaryPath, this.path);"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 435,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(assetsRoot, { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 438,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(ignorePath, `${prefix}${missing.join(\"\\n\")}"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 446,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(ignorePath);"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 451,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(ignorePath, previous, \"utf8\");"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 464,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir2(L1_ISOLATED_HOME, { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 571,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir3(join5(path, \"..\"), { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 575,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await writeFile2(path, `${JSON.stringify(body)}"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1006,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir4(dirname(configPath), { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1007,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await writeFile3("
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1077,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await unlink2(configPath);"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1597,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir5(NPM_CACHE_DIR, { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1736,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir5(PACK_DEST_DIR, { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1737,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await rm(packedTarballPath(pack.filename), { force: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1857,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await mkdir5(NPMRC_ROOT, { recursive: true });"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1860,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "await writeFile4(npmrcPath, NPMRC_BODY, \"utf8\");"
+  },
+  {
+   "npm": "dsh-plugin-deploy",
+   "file": "lib__index.js",
+   "line": 1931,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(npmrcDir, { recursive: true, force: true });"
+  },
+  {
+   "npm": "dsh-better-plugin-updater",
+   "file": "dist__prewarm.js",
+   "line": 64,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(path, text, { mode: 0o600 });"
+  },
+  {
+   "npm": "dsh-better-plugin-updater",
+   "file": "dist__prewarm.js",
+   "line": 93,
+   "oldPath": "package.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "await writeFile(join(scratch, 'package.json'), `{\"name\":\"${projectName}\",\"version\":\"0.0.0\""
+  },
+  {
+   "npm": "dsh-better-plugin-updater",
+   "file": "dist__prewarm.js",
+   "line": 93,
+   "oldPath": "${projectName}",
+   "cls": "full",
+   "prov": "literal",
+   "snippet": "await writeFile(join(scratch, 'package.json'), `{\"name\":\"${projectName}\",\"version\":\"0.0.0\""
+  },
+  {
+   "npm": "dsh-better-plugin-updater",
+   "file": "dist__prewarm.js",
+   "line": 106,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(scratch, { recursive: true, force: true }).catch(() => undefined);"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__mp-client__token.js",
+   "line": 84,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(this.cacheFile), { recursive: true });"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__mp-client__token.js",
+   "line": 87,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(temp, JSON.stringify(entry), { encoding: 'utf-8', mode: 0o600 });"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__mp-client__token.js",
+   "line": 88,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(temp, this.cacheFile);"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__tools__api.js",
+   "line": 196,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "literal",
+   "snippet": "await writeFile(`${htmlPath}.submitted.html`, content, 'utf-8').catch(() => undefined);"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__tools__render.js",
+   "line": 145,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(outputRoot, { recursive: true });"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__tools__render.js",
+   "line": 148,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(htmlPath, result.html, 'utf-8');"
+  },
+  {
+   "npm": "dsh-wechat-mp",
+   "file": "lib__tools__render.js",
+   "line": 149,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(previewPath, previewDocument(result.html, title), 'utf-8');"
+  },
+  {
+   "npm": "@loveandbeepbrother/dsh-tts-service",
+   "file": "src__say.js",
+   "line": 148,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(join(audioDir, entry.name), { recursive: true, force: true })"
+  },
+  {
+   "npm": "@loveandbeepbrother/dsh-tts-service",
+   "file": "src__say.js",
+   "line": 196,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "@loveandbeepbrother/dsh-tts-service",
+   "file": "src__say.js",
+   "line": 198,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(file, wavOf(pcm, sampleRate, channels))"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__anchor.js",
+   "line": 54,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__anchor.js",
+   "line": 55,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "writeFileSync("
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__local-backend.js",
+   "line": 255,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(tmp, content, 'utf8')"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__local-backend.js",
+   "line": 256,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(tmp, targetKey)"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__local-backend.js",
+   "line": 258,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(tmp, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__machine-store.js",
+   "line": 63,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dirname(path), { recursive: true })"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__machine-store.js",
+   "line": 64,
+   "oldPath": "machines.json",
+   "cls": "basename",
+   "prov": "const-fold",
+   "snippet": "writeFileSync(path, key.toString('hex') + '\\n', { encoding: 'utf8', mode: 0o600 })"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__machine-store.js",
+   "line": 141,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dirname(path), { recursive: true })"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__machine-store.js",
+   "line": 142,
+   "oldPath": "machines.json",
+   "cls": "basename",
+   "prov": "const-fold",
+   "snippet": "writeFileSync(path, JSON.stringify({ machines: machines.map(encryptMachineSecrets) }, null"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__registry.js",
+   "line": 33,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try { mkdirSync(root, { recursive: true }) } catch {}"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__registry.js",
+   "line": 34,
+   "oldPath": "anchors.json",
+   "cls": "basename",
+   "prov": "const-fold",
+   "snippet": "writeFileSync(anchorsPath(), JSON.stringify(anchors, null, 2) + '\\n', 'utf8')"
+  },
+  {
+   "npm": "@januory/dsh-remote-workspaces",
+   "file": "src__transport.js",
+   "line": 1619,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "async writeFile(path, content) {"
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "file": "lib__balance.js",
+   "line": 244,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await fsp.mkdir(path.dirname(stateFile), { recursive: true })"
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "file": "lib__balance.js",
+   "line": 246,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await fsp.writeFile(temp, JSON.stringify({ version: STATE_VERSION, observations }), 'utf8'"
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "file": "lib__balance.js",
+   "line": 247,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await fsp.rename(temp, stateFile)"
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "file": "lib__sessions.js",
+   "line": 491,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await fsp.mkdir(path.dirname(cacheFile), { recursive: true })"
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "file": "lib__sessions.js",
+   "line": 500,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await fsp.writeFile(temp, payload, 'utf8')"
+  },
+  {
+   "npm": "dsh-zrc-usage",
+   "file": "lib__sessions.js",
+   "line": 501,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await fsp.rename(temp, cacheFile)"
+  },
+  {
+   "npm": "dsh-cc-switch",
+   "file": "dsh__ccswitch.js",
+   "line": 61,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "copyFileSync(dbPath, target)"
+  },
+  {
+   "npm": "dsh-cc-switch",
+   "file": "dsh__ccswitch.js",
+   "line": 65,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "literal",
+   "snippet": "copyFileSync(`${dbPath}${suffix}`, `${target}${suffix}`)"
+  },
+  {
+   "npm": "dsh-cc-switch",
+   "file": "dsh__state.js",
+   "line": 46,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(path.dirname(file), { recursive: true })"
+  },
+  {
+   "npm": "dsh-cc-switch",
+   "file": "dsh__state.js",
+   "line": 48,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(tmp, `${JSON.stringify(payload, null, 2)}\\n`, 'utf8')"
+  },
+  {
+   "npm": "dsh-cc-switch",
+   "file": "dsh__state.js",
+   "line": 49,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "renameSync(tmp, file)"
+  },
+  {
+   "npm": "@trmquang93/dsh-claude-code-account",
+   "file": "accounts.js",
+   "line": 50,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(file), { recursive: true })"
+  },
+  {
+   "npm": "@trmquang93/dsh-claude-code-account",
+   "file": "accounts.js",
+   "line": 52,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(temp, `${JSON.stringify(state, null, 2)}\\n`, { mode: 0o600 })"
+  },
+  {
+   "npm": "@trmquang93/dsh-claude-code-account",
+   "file": "accounts.js",
+   "line": 53,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(temp, file)"
+  },
+  {
+   "npm": "@trmquang93/dsh-claude-code-account",
+   "file": "sync.js",
+   "line": 432,
+   "oldPath": ".credentials.json",
+   "cls": "basename",
+   "prov": "const-fold",
+   "snippet": "await writeFile(credentialFile, text, { mode: 0o600 })"
+  },
+  {
+   "npm": "@trmquang93/dsh-claude-code-account",
+   "file": "sync.js",
+   "line": 597,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(credentialFile)"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 81,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(dest), { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 86,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if (offset === 0) await rm(partPath, { force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 95,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(partPath, { force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 186,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(partPath, { force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 233,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "const out = createWriteStream(partPath, { flags: offset > 0 ? 'a' : 'w' })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 324,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(from, to)"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 329,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(to, { force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__download.js",
+   "line": 330,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(from, to)"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__exec.js",
+   "line": 68,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(workDir, { recursive: true, force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__extract.js",
+   "line": 175,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(opts.destDir, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__extract.js",
+   "line": 193,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(root, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__extract.js",
+   "line": 257,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__extract.js",
+   "line": 286,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(dir, { recursive: true, force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__extract.js",
+   "line": 318,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(path, { recursive: true, force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__binary__install.js",
+   "line": 236,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "rmSync(archivePath, { force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__client__build.js",
+   "line": 310,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "writeFileSync(outputPath, source, 'utf8')"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__platform__darwin.js",
+   "line": 20,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__platform__linux.js",
+   "line": 20,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__platform__win32.js",
+   "line": 23,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dir, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__runner.js",
+   "line": 215,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "void rm(stdoutPath, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__runner.js",
+   "line": 216,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "void rm(stderrPath, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__runner.js",
+   "line": 230,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "void rm(stdoutPath, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__runner.js",
+   "line": 231,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "void rm(stderrPath, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__engine__runner.js",
+   "line": 277,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(file, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__host__upload.js",
+   "line": 27,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(bucket, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__host__upload.js",
+   "line": 35,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "const out = createWriteStream(dest)"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__verify__evidence.js",
+   "line": 36,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(absoluteDir, { recursive: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__verify__evidence.js",
+   "line": 59,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(temp, { force: true }).catch(() => {})"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__verify__evidence.js",
+   "line": 74,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(from, to)"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__verify__evidence.js",
+   "line": 77,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rm(to, { force: true })"
+  },
+  {
+   "npm": "dsh-kumquat",
+   "file": "src__verify__evidence.js",
+   "line": 78,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(from, to)"
+  },
+  {
+   "npm": "dsh-vision-pro-bridge",
+   "file": "lib__index.js",
+   "line": 57,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "unknown",
+   "snippet": "appendFileSync("
+  },
+  {
+   "npm": "dsh-vision-pro-bridge",
+   "file": "lib__index.js",
+   "line": 81,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(IMAGE_DIR, { recursive: true })"
+  },
+  {
+   "npm": "dsh-vision-pro-bridge",
+   "file": "lib__index.js",
+   "line": 82,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(path, bytes, { flag: 'wx' })"
+  },
+  {
+   "npm": "dsh-image-router",
+   "file": "lib__index.js",
+   "line": 595,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "mkdirSync(dirname(target), { recursive: true })"
+  },
+  {
+   "npm": "dsh-image-router",
+   "file": "lib__index.js",
+   "line": 598,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "appendFileSync(target, `${new Date().toISOString()} ${line}\\n`)"
+  },
+  {
+   "npm": "dsh-risk-guard",
+   "file": "lib__recorder.js",
+   "line": 42,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(this.dir, { recursive: true });"
+  },
+  {
+   "npm": "dsh-risk-guard",
+   "file": "lib__recorder.js",
+   "line": 51,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await appendFile(file, line, 'utf8');"
+  },
+  {
+   "npm": "dsh-risk-guard",
+   "file": "lib__recorder.js",
+   "line": 56,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await pipeline(createReadStream(file), createGzip(), createWriteStream(archivePath));"
+  },
+  {
+   "npm": "dsh-risk-guard",
+   "file": "lib__recorder.js",
+   "line": 57,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(file).catch(() => undefined);"
+  },
+  {
+   "npm": "dsh-risk-guard",
+   "file": "lib__recorder.js",
+   "line": 71,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await unlink(join(this.dir, file)).catch(() => undefined);"
+  },
+  {
+   "npm": "dsh-jev-auto-approve",
+   "file": "lib__index.js",
+   "line": 360,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(file), { recursive: true });"
+  },
+  {
+   "npm": "dsh-jev-auto-approve",
+   "file": "lib__index.js",
+   "line": 361,
+   "oldPath": "~/.dsh/jev-auto-approve.jsonl",
+   "cls": "full",
+   "prov": "const-fold",
+   "snippet": "await appendFile(file, `${JSON.stringify({ ts: new Date().toISOString(), ...entry })}\\n`, "
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": "connection.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "await writeFile(join(dirname(a),\"connection.json\"),JSON.stringify({at:(new Date).toISOStri"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await mkdir(dirname(r),{recursive:true})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if(o&&o.size>s){await rename(r,r+\".1\").then(()=>C.delete(`${e}:rotate`),()=>reportLogWrite"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "if(o&&o.size>s){await rename(r,r+\".1\").then(()=>C.delete(`${e}:rotate`),()=>reportLogWrite"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try{await mkdir(dirname(a),{recursive:true})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": "diagnostics.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "await writeFile(join(dirname(a),\"diagnostics.json\"),JSON.stringify({...S,credentialsVerifi"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "Q=Q.catch(()=>{}).then(async()=>{await mkdir(dirname(a),{recursive:true})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(a+\".tmp\",t,{mode:384})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge.js",
+   "line": 6,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(a+\".tmp\",a)"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "node:fs/promises",
+   "cls": "full",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "activity.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "unauthorized.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "diagnostics.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "connection.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "node:fs/promises",
+   "cls": "full",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "activity.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "unauthorized.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "diagnostics.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "connection.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "node:fs/promises",
+   "cls": "full",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "activity.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "unauthorized.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "diagnostics.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "connection.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "node:fs/promises",
+   "cls": "full",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "activity.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "unauthorized.log",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "diagnostics.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "connection.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__bridge__storage.js",
+   "line": 6,
+   "oldPath": "state.json",
+   "cls": "basename",
+   "prov": "literal",
+   "snippet": "import{copyFile,lstat,mkdir,mkdtemp,readdir,rename,rm}from\"node:fs/promises\";import{dirnam"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__feishu.js",
+   "line": 4,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await writeFile(c,n)"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__feishu.js",
+   "line": 4,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "return checkResponse(await im(e).message.reply({path:{message_id:t},data:{msg_type:r,conte"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__startup-notification.js",
+   "line": 4,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "throw e}}async function saveState(e,t){await mkdir(dirname(e),{recursive:true,mode:448})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__startup-notification.js",
+   "line": 4,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "try{await writeFile(n,JSON.stringify(t),{mode:384,flag:\"wx\"})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__startup-notification.js",
+   "line": 4,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(n,e)}catch(e){await rm(n,{force:true}).catch(()=>{})"
+  },
+  {
+   "npm": "@fsyyft-ai/dsh-feishu-bridge",
+   "file": "dist__startup-notification.js",
+   "line": 4,
+   "oldPath": null,
+   "cls": "null",
+   "prov": "param",
+   "snippet": "await rename(n,e)}catch(e){await rm(n,{force:true}).catch(()=>{})"
+  }
+ ]
+}

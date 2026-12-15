@@ -1,0 +1,71 @@
+{
+ "side": "A",
+ "total": 400,
+ "ok": 385,
+ "cached": 367,
+ "fail": 15,
+ "fails": [
+  {
+   "pkg": "dsh-mech-workbench",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-vibe-math",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-harness-one",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-bash-native",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-ptc-plus",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@sshirkit/dsh-orchestrator",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-agent-team-presets",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-expert",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@paicat1/dsh-screenshot",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "roundtable-bots",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-compressor",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-research-suite",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-voice-bridge",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "@luosuqwq/dsh-ui-appearance",
+   "error": "tarball The operation was aborted due to timeout"
+  },
+  {
+   "pkg": "dsh-mianyin-cat-queen",
+   "error": "tarball The operation was aborted due to timeout"
+  }
+ ],
+ "elapsedSec": 682,
+ "generatedAt": "2026-12-14T15:48:28.999Z"
+}

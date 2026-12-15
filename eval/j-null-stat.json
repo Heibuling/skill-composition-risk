@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-14T16:20:17.213Z",
+  "cand": "eval/j-candidates.json",
+  "sample": "eval/j-sample.json",
+  "aNpm": 400,
+  "withJs": 385,
+  "missing": 15,
+  "elapsedSec": 54
+ },
+ "packagesTotal": 400,
+ "packagesWithJs": 385,
+ "packagesWithWritePath": 152,
+ "packageRate": 0.3948051948051948,
+ "writePoints": 4704,
+ "nullPoints": 4106,
+ "pathPoints": 598,
+ "pointRate": 0.12712585034013604,
+ "byProvenance": {
+  "param": 3053,
+  "unknown": 1045,
+  "const-fold": 600,
+  "literal": 6
+ },
+ "nullShapes": [
+  [
+   "id",
+   2786
+  ],
+  [
+   "id(id, id)",
+   273
+  ],
+  [
+   "id(id)",
+   232
+  ],
+  [
+   "id.id",
+   211
+  ],
+  [
+   "id.id(id, id)",
+   188
+  ],
+  [
+   "id.id(id)",
+   113
+  ],
+  [
+   "id(id, id, id)",
+   53
+  ],
+  [
+   "id(id.id)",
+   24
+  ],
+  [
+   "id(id.id, id)",
+   20
+  ],
+  [
+   "id.id.id",
+   19
+  ],
+  [
+   "id.id(id, id, id)",
+   17
+  ],
+  [
+   "id(id(id, id, id))",
+   14
+  ],
+  [
+   "id.id(id(id))",
+   13
+  ],
+  [
+   "id(id, id.id)",
+   11
+  ],
+  [
+   "id()",
+   11
+  ],
+  [
+   "id.id(id.id)",
+   10
+  ],
+  [
+   "id.id(id.id, id)",
+   9
+  ],
+  [
+   "id + id",
+   8
+  ],
+  [
+   "id id(id, id.id.id)",
+   8
+  ],
+  [
+   "id(id.id.id)",
+   8
+  ],
+  [
+   "id(id, id.id, id)",
+   7
+  ],
+  [
+   "id.id(id.id(id, id))",
+   5
+  ],
+  [
+   "id.id(id, id, id, id)",
+   5
+  ],
+  [
+   "id.#id",
+   4
+  ],
+  [
+   "id.id(id.id(id))",
+   3
+  ],
+  [
+   "id(id(id), id)",
+   3
+  ],
+  [
+   "id(id.id,id)",
+   3
+  ],
+  [
+   "id.id(id, id.id + id)",
+   2
+  ],
+  [
+   "id[id]",
+   2
+  ],
+  [
+   "id(id, id, id, id)",
+   2
+  ],
+  [
+   "...",
+   2
+  ],
+  [
+   "id(id(), id)",
+   2
+  ],
+  [
+   "id(id,id)",
+   2
+  ],
+  [
+   "id.id(id.id(id.id))",
+   2
+  ],
+  [
+   "id.id()",
+   2
+  ],
+  [
+   "id.id(id.id, id, id)",
+   2
+  ],
+  [
+   "id(id.id(id), id)",
+   1
+  ],
+  [
+   "id(id, id + id)",
+   1
+  ],
+  [
+   "id(id.id, id[id].id)",
+   1
+  ],
+  [
+   "id(id) ? id : id",
+   1
+  ]
+ ]
+}
